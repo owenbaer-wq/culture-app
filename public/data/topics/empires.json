@@ -1,0 +1,1813 @@
+{
+ "id": "empires",
+ "title": "Major empires",
+ "description": "The great empires, how they rose and why they fell",
+ "schema": "card-v1",
+ "units": [
+  {
+   "id": "persian",
+   "title": "Achaemenid Persia",
+   "order": 1,
+   "cards": [
+    {
+     "id": "empires-persian-01",
+     "topic": "empires",
+     "unit": "persian",
+     "unit_title": "Achaemenid Persia",
+     "order": 1,
+     "type": "fact",
+     "title": "The first superpower",
+     "body": "Founded by Cyrus the Great around 550 BC, the Achaemenid Empire stretched from Egypt to India and held perhaps 40% of the world's people.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:ancient",
+      "country:IR"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+     "confidence": "check"
+    },
+    {
+     "id": "empires-persian-02",
+     "topic": "empires",
+     "unit": "persian",
+     "unit_title": "Achaemenid Persia",
+     "order": 2,
+     "type": "fact",
+     "title": "Tolerant rule",
+     "body": "Cyrus let conquered peoples keep their religions; the Bible praises him for letting Jews return to Jerusalem.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:ancient",
+      "country:IR"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-persian-03",
+     "topic": "empires",
+     "unit": "persian",
+     "unit_title": "Achaemenid Persia",
+     "order": 3,
+     "type": "fact",
+     "title": "Royal Road",
+     "body": "A 2,700 km road with relay stations let messages cross the empire in about a week.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:ancient",
+      "country:IR"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-persian-04",
+     "topic": "empires",
+     "unit": "persian",
+     "unit_title": "Achaemenid Persia",
+     "order": 4,
+     "type": "fact",
+     "title": "Fall",
+     "body": "Alexander the Great conquered it in 330 BC.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:ancient",
+      "country:IR"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-persian-05",
+     "topic": "empires",
+     "unit": "persian",
+     "unit_title": "Achaemenid Persia",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Achaemenid Persia",
+     "body": "",
+     "question": "Who founded the Achaemenid Empire?",
+     "options": [
+      "Darius I",
+      "Cyrus the Great",
+      "Xerxes",
+      "Alexander"
+     ],
+     "answer": "Cyrus the Great",
+     "explanation": "Around 550 BC.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:ancient",
+      "country:IR",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-persian-06",
+     "topic": "empires",
+     "unit": "persian",
+     "unit_title": "Achaemenid Persia",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Achaemenid Persia",
+     "body": "",
+     "question": "Who conquered Persia in 330 BC?",
+     "options": [
+      "Hannibal",
+      "Genghis Khan",
+      "Julius Caesar",
+      "Alexander the Great"
+     ],
+     "answer": "Alexander the Great",
+     "explanation": "He burned Persepolis.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:ancient",
+      "country:IR",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "roman",
+   "title": "Roman Empire",
+   "order": 2,
+   "cards": [
+    {
+     "id": "empires-roman-01",
+     "topic": "empires",
+     "unit": "roman",
+     "unit_title": "Roman Empire",
+     "order": 1,
+     "type": "fact",
+     "title": "From republic to empire",
+     "body": "Rome was a republic for nearly 500 years before Augustus became emperor in 27 BC.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:classical",
+      "country:IT"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Roman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-roman-02",
+     "topic": "empires",
+     "unit": "roman",
+     "unit_title": "Roman Empire",
+     "order": 2,
+     "type": "fact",
+     "title": "Pax Romana",
+     "body": "About 200 years of relative peace let trade and cities flourish across the Mediterranean.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:classical",
+      "country:IT"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Roman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-roman-03",
+     "topic": "empires",
+     "unit": "roman",
+     "unit_title": "Roman Empire",
+     "order": 3,
+     "type": "fact",
+     "title": "Engineering",
+     "body": "Romans built aqueducts, roads and concrete domes; the Pantheon's dome is still the largest unreinforced concrete dome.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:classical",
+      "country:IT"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Roman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-roman-04",
+     "topic": "empires",
+     "unit": "roman",
+     "unit_title": "Roman Empire",
+     "order": 4,
+     "type": "fact",
+     "title": "Split and fall",
+     "body": "The empire split into West and East; the West fell in 476, the East lasted until 1453.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:classical",
+      "country:IT"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Roman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-roman-05",
+     "topic": "empires",
+     "unit": "roman",
+     "unit_title": "Roman Empire",
+     "order": 5,
+     "type": "fact",
+     "title": "Legacy",
+     "body": "Latin became Romance languages, Roman law shaped legal systems, and the Catholic Church grew from Rome.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:classical",
+      "country:IT"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Roman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-roman-06",
+     "topic": "empires",
+     "unit": "roman",
+     "unit_title": "Roman Empire",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Roman Empire",
+     "body": "",
+     "question": "When did the Western Roman Empire fall?",
+     "options": [
+      "800",
+      "1453",
+      "27 BC",
+      "476"
+     ],
+     "answer": "476",
+     "explanation": "The last emperor was deposed.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:classical",
+      "country:IT",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Roman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-roman-07",
+     "topic": "empires",
+     "unit": "roman",
+     "unit_title": "Roman Empire",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Roman Empire",
+     "body": "",
+     "question": "What is the Pantheon famous for?",
+     "options": [
+      "The biggest arena",
+      "The tallest tower",
+      "The first church",
+      "The largest unreinforced concrete dome"
+     ],
+     "answer": "The largest unreinforced concrete dome",
+     "explanation": "Built around 125 AD.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:classical",
+      "country:IT",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Roman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-roman-08",
+     "topic": "empires",
+     "unit": "roman",
+     "unit_title": "Roman Empire",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: Roman Empire",
+     "body": "",
+     "question": "What was the long peace called?",
+     "options": [
+      "Pax Romana",
+      "Pax Mongolica",
+      "Pax Britannica",
+      "Pax Americana"
+     ],
+     "answer": "Pax Romana",
+     "explanation": "About 200 years.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:classical",
+      "country:IT",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Roman_Empire",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "han-tang",
+   "title": "Chinese dynasties",
+   "order": 3,
+   "cards": [
+    {
+     "id": "empires-han-tang-01",
+     "topic": "empires",
+     "unit": "han-tang",
+     "unit_title": "Chinese dynasties",
+     "order": 1,
+     "type": "fact",
+     "title": "Qin unifies",
+     "body": "Qin Shi Huang unified China in 221 BC, standardising writing, coins and axle widths.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:CN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-han-tang-02",
+     "topic": "empires",
+     "unit": "han-tang",
+     "unit_title": "Chinese dynasties",
+     "order": 2,
+     "type": "fact",
+     "title": "Han",
+     "body": "The Han dynasty set the model for Chinese government, with Confucian officials.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:CN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-han-tang-03",
+     "topic": "empires",
+     "unit": "han-tang",
+     "unit_title": "Chinese dynasties",
+     "order": 3,
+     "type": "fact",
+     "title": "Tang",
+     "body": "The Tang (618–907) was a cosmopolitan golden age; Chang'an may have been the world's largest city.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:CN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-han-tang-04",
+     "topic": "empires",
+     "unit": "han-tang",
+     "unit_title": "Chinese dynasties",
+     "order": 4,
+     "type": "fact",
+     "title": "Ming",
+     "body": "The Ming (1368–1644) built most of the Great Wall seen today and sent Zheng He's treasure fleets as far as Africa.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:CN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-han-tang-05",
+     "topic": "empires",
+     "unit": "han-tang",
+     "unit_title": "Chinese dynasties",
+     "order": 5,
+     "type": "fact",
+     "title": "Qing",
+     "body": "The last dynasty, the Qing, fell in 1912.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:CN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-han-tang-06",
+     "topic": "empires",
+     "unit": "han-tang",
+     "unit_title": "Chinese dynasties",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Chinese dynasties",
+     "body": "",
+     "question": "Which dynasty sent Zheng He's fleets?",
+     "options": [
+      "Tang",
+      "Ming",
+      "Han",
+      "Qing"
+     ],
+     "answer": "Ming",
+     "explanation": "Between 1405 and 1433.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:CN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-han-tang-07",
+     "topic": "empires",
+     "unit": "han-tang",
+     "unit_title": "Chinese dynasties",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Chinese dynasties",
+     "body": "",
+     "question": "When did China's last dynasty fall?",
+     "options": [
+      "1800",
+      "1912",
+      "1949",
+      "1644"
+     ],
+     "answer": "1912",
+     "explanation": "The Qing ended.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:CN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-han-tang-08",
+     "topic": "empires",
+     "unit": "han-tang",
+     "unit_title": "Chinese dynasties",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: Chinese dynasties",
+     "body": "",
+     "question": "Which dynasty was a cosmopolitan golden age?",
+     "options": [
+      "Yuan",
+      "Ming",
+      "Qin",
+      "Tang"
+     ],
+     "answer": "Tang",
+     "explanation": "Chang'an was huge.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:CN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "islamic",
+   "title": "Islamic caliphates",
+   "order": 4,
+   "cards": [
+    {
+     "id": "empires-islamic-01",
+     "topic": "empires",
+     "unit": "islamic",
+     "unit_title": "Islamic caliphates",
+     "order": 1,
+     "type": "fact",
+     "title": "Rapid expansion",
+     "body": "Within a century of 632, the caliphate stretched from Spain to Central Asia.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "religion:islam"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Caliphate",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-islamic-02",
+     "topic": "empires",
+     "unit": "islamic",
+     "unit_title": "Islamic caliphates",
+     "order": 2,
+     "type": "fact",
+     "title": "Umayyads and Abbasids",
+     "body": "The Umayyads ruled from Damascus; the Abbasids moved the capital to Baghdad in 762.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "religion:islam"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Caliphate",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-islamic-03",
+     "topic": "empires",
+     "unit": "islamic",
+     "unit_title": "Islamic caliphates",
+     "order": 3,
+     "type": "fact",
+     "title": "House of Wisdom",
+     "body": "Baghdad's scholars translated Greek works and advanced algebra; \"algorithm\" comes from al-Khwarizmi.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "religion:islam"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Caliphate",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-islamic-04",
+     "topic": "empires",
+     "unit": "islamic",
+     "unit_title": "Islamic caliphates",
+     "order": 4,
+     "type": "fact",
+     "title": "Fall of Baghdad",
+     "body": "The Mongols sacked Baghdad in 1258.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "religion:islam"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Caliphate",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-islamic-05",
+     "topic": "empires",
+     "unit": "islamic",
+     "unit_title": "Islamic caliphates",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Islamic caliphates",
+     "body": "",
+     "question": "Where did the Abbasids move the capital?",
+     "options": [
+      "Damascus",
+      "Baghdad",
+      "Mecca",
+      "Cairo"
+     ],
+     "answer": "Baghdad",
+     "explanation": "In 762.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "religion:islam",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Caliphate",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-islamic-06",
+     "topic": "empires",
+     "unit": "islamic",
+     "unit_title": "Islamic caliphates",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Islamic caliphates",
+     "body": "",
+     "question": "Which word comes from al-Khwarizmi?",
+     "options": [
+      "Algebra",
+      "Alchemy",
+      "Algorithm",
+      "Alcohol"
+     ],
+     "answer": "Algorithm",
+     "explanation": "His name became \"algorithm\".",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "religion:islam",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Caliphate",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-islamic-07",
+     "topic": "empires",
+     "unit": "islamic",
+     "unit_title": "Islamic caliphates",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Islamic caliphates",
+     "body": "",
+     "question": "Who sacked Baghdad in 1258?",
+     "options": [
+      "Ottomans",
+      "Mongols",
+      "Persians",
+      "Crusaders"
+     ],
+     "answer": "Mongols",
+     "explanation": "Ending the Abbasid golden age.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "religion:islam",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Caliphate",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "mongol",
+   "title": "Mongol Empire",
+   "order": 5,
+   "cards": [
+    {
+     "id": "empires-mongol-01",
+     "topic": "empires",
+     "unit": "mongol",
+     "unit_title": "Mongol Empire",
+     "order": 1,
+     "type": "fact",
+     "title": "Genghis Khan",
+     "body": "Temüjin united the Mongol tribes and became Genghis Khan in 1206.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:medieval",
+      "country:MN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mongol_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-mongol-02",
+     "topic": "empires",
+     "unit": "mongol",
+     "unit_title": "Mongol Empire",
+     "order": 2,
+     "type": "fact",
+     "title": "Largest land empire",
+     "body": "At its height the empire covered about 24 million km², from Korea to Hungary.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:medieval",
+      "country:MN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mongol_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-mongol-03",
+     "topic": "empires",
+     "unit": "mongol",
+     "unit_title": "Mongol Empire",
+     "order": 3,
+     "type": "fact",
+     "title": "Pax Mongolica",
+     "body": "Safe trade routes let Marco Polo reach China.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:medieval",
+      "country:MN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mongol_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-mongol-04",
+     "topic": "empires",
+     "unit": "mongol",
+     "unit_title": "Mongol Empire",
+     "order": 4,
+     "type": "fact",
+     "title": "Divided",
+     "body": "The empire split into khanates, including Kublai Khan's Yuan dynasty in China.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:medieval",
+      "country:MN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mongol_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-mongol-05",
+     "topic": "empires",
+     "unit": "mongol",
+     "unit_title": "Mongol Empire",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Mongol Empire",
+     "body": "",
+     "question": "Who became Genghis Khan in 1206?",
+     "options": [
+      "Batu",
+      "Temüjin",
+      "Kublai",
+      "Ögedei"
+     ],
+     "answer": "Temüjin",
+     "explanation": "He united the tribes.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:medieval",
+      "country:MN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mongol_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-mongol-06",
+     "topic": "empires",
+     "unit": "mongol",
+     "unit_title": "Mongol Empire",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Mongol Empire",
+     "body": "",
+     "question": "Which dynasty did Kublai Khan found?",
+     "options": [
+      "Song",
+      "Ming",
+      "Yuan",
+      "Tang"
+     ],
+     "answer": "Yuan",
+     "explanation": "In China.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:medieval",
+      "country:MN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mongol_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-mongol-07",
+     "topic": "empires",
+     "unit": "mongol",
+     "unit_title": "Mongol Empire",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Mongol Empire",
+     "body": "",
+     "question": "How far did the Mongol Empire stretch?",
+     "options": [
+      "From Egypt to Japan",
+      "From Korea to Hungary",
+      "From Russia to Africa",
+      "From Spain to India"
+     ],
+     "answer": "From Korea to Hungary",
+     "explanation": "About 24 million km².",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:medieval",
+      "country:MN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mongol_Empire",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "ottoman",
+   "title": "Ottoman Empire",
+   "order": 6,
+   "cards": [
+    {
+     "id": "empires-ottoman-01",
+     "topic": "empires",
+     "unit": "ottoman",
+     "unit_title": "Ottoman Empire",
+     "order": 1,
+     "type": "fact",
+     "title": "Rise",
+     "body": "Founded around 1299 by Osman I, it took Constantinople in 1453.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:TR"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-ottoman-02",
+     "topic": "empires",
+     "unit": "ottoman",
+     "unit_title": "Ottoman Empire",
+     "order": 2,
+     "type": "fact",
+     "title": "Suleiman",
+     "body": "Under Suleiman the Magnificent (1520–1566) it reached its peak.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:TR"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-ottoman-03",
+     "topic": "empires",
+     "unit": "ottoman",
+     "unit_title": "Ottoman Empire",
+     "order": 3,
+     "type": "fact",
+     "title": "Sick man of Europe",
+     "body": "It declined in the 1800s and collapsed after WWI.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:TR"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-ottoman-04",
+     "topic": "empires",
+     "unit": "ottoman",
+     "unit_title": "Ottoman Empire",
+     "order": 4,
+     "type": "fact",
+     "title": "Successor states",
+     "body": "Over 40 countries were once part of it, from Algeria to Iraq.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:TR"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-ottoman-05",
+     "topic": "empires",
+     "unit": "ottoman",
+     "unit_title": "Ottoman Empire",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Ottoman Empire",
+     "body": "",
+     "question": "Who founded the Ottoman Empire?",
+     "options": [
+      "Mehmed II",
+      "Suleiman",
+      "Atatürk",
+      "Osman I"
+     ],
+     "answer": "Osman I",
+     "explanation": "Around 1299.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:TR",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-ottoman-06",
+     "topic": "empires",
+     "unit": "ottoman",
+     "unit_title": "Ottoman Empire",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Ottoman Empire",
+     "body": "",
+     "question": "Who led the Ottomans at their peak?",
+     "options": [
+      "Mehmed II",
+      "Selim I",
+      "Osman I",
+      "Suleiman the Magnificent"
+     ],
+     "answer": "Suleiman the Magnificent",
+     "explanation": "1520–1566.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:TR",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-ottoman-07",
+     "topic": "empires",
+     "unit": "ottoman",
+     "unit_title": "Ottoman Empire",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Ottoman Empire",
+     "body": "",
+     "question": "When did the Ottoman Empire end?",
+     "options": [
+      "1453",
+      "1918",
+      "1922",
+      "1876"
+     ],
+     "answer": "1922",
+     "explanation": "After WWI.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:TR",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "spanish-portuguese",
+   "title": "Spanish and Portuguese empires",
+   "order": 7,
+   "cards": [
+    {
+     "id": "empires-spanish-portuguese-01",
+     "topic": "empires",
+     "unit": "spanish-portuguese",
+     "unit_title": "Spanish and Portuguese empires",
+     "order": 1,
+     "type": "fact",
+     "title": "Treaty of Tordesillas",
+     "body": "In 1494 Spain and Portugal divided the non-European world between them.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-spanish-portuguese-02",
+     "topic": "empires",
+     "unit": "spanish-portuguese",
+     "unit_title": "Spanish and Portuguese empires",
+     "order": 2,
+     "type": "fact",
+     "title": "Silver",
+     "body": "American silver from Potosí and Mexico flowed to Spain and on to China.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-spanish-portuguese-03",
+     "topic": "empires",
+     "unit": "spanish-portuguese",
+     "unit_title": "Spanish and Portuguese empires",
+     "order": 3,
+     "type": "fact",
+     "title": "Sun never sets",
+     "body": "Under Philip II, Spain was the first empire on which \"the sun never set\".",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-spanish-portuguese-04",
+     "topic": "empires",
+     "unit": "spanish-portuguese",
+     "unit_title": "Spanish and Portuguese empires",
+     "order": 4,
+     "type": "fact",
+     "title": "Independence",
+     "body": "Most of Spanish America became independent in the 1810s–1820s.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-spanish-portuguese-05",
+     "topic": "empires",
+     "unit": "spanish-portuguese",
+     "unit_title": "Spanish and Portuguese empires",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Spanish and Portuguese empires",
+     "body": "",
+     "question": "Which treaty divided the world between Spain and Portugal?",
+     "options": [
+      "Paris",
+      "Tordesillas",
+      "Utrecht",
+      "Westphalia"
+     ],
+     "answer": "Tordesillas",
+     "explanation": "In 1494.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-spanish-portuguese-06",
+     "topic": "empires",
+     "unit": "spanish-portuguese",
+     "unit_title": "Spanish and Portuguese empires",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Spanish and Portuguese empires",
+     "body": "",
+     "question": "Where did Spain's silver come from?",
+     "options": [
+      "Potosí and Mexico",
+      "China",
+      "Africa",
+      "Spain itself"
+     ],
+     "answer": "Potosí and Mexico",
+     "explanation": "It flowed to Asia.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-spanish-portuguese-07",
+     "topic": "empires",
+     "unit": "spanish-portuguese",
+     "unit_title": "Spanish and Portuguese empires",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Spanish and Portuguese empires",
+     "body": "",
+     "question": "When did most Spanish colonies in America become independent?",
+     "options": [
+      "1700s",
+      "1810s–1820s",
+      "1600s",
+      "1900s"
+     ],
+     "answer": "1810s–1820s",
+     "explanation": "Led by Bolívar and others.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "british",
+   "title": "British Empire",
+   "order": 8,
+   "cards": [
+    {
+     "id": "empires-british-01",
+     "topic": "empires",
+     "unit": "british",
+     "unit_title": "British Empire",
+     "order": 1,
+     "type": "fact",
+     "title": "Biggest ever",
+     "body": "By 1920 the empire covered about a quarter of the world's land and a fifth of its people.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:GB"
+     ],
+     "source": "https://en.wikipedia.org/wiki/British_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-british-02",
+     "topic": "empires",
+     "unit": "british",
+     "unit_title": "British Empire",
+     "order": 2,
+     "type": "fact",
+     "title": "Trade and conquest",
+     "body": "Companies like the East India Company built much of it.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:GB"
+     ],
+     "source": "https://en.wikipedia.org/wiki/British_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-british-03",
+     "topic": "empires",
+     "unit": "british",
+     "unit_title": "British Empire",
+     "order": 3,
+     "type": "fact",
+     "title": "India",
+     "body": "India was \"the jewel in the crown\" until 1947.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:GB"
+     ],
+     "source": "https://en.wikipedia.org/wiki/British_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-british-04",
+     "topic": "empires",
+     "unit": "british",
+     "unit_title": "British Empire",
+     "order": 4,
+     "type": "fact",
+     "title": "Decline",
+     "body": "Most colonies became independent after WWII; Hong Kong returned to China in 1997.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:GB"
+     ],
+     "source": "https://en.wikipedia.org/wiki/British_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-british-05",
+     "topic": "empires",
+     "unit": "british",
+     "unit_title": "British Empire",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: British Empire",
+     "body": "",
+     "question": "How much land did the British Empire cover?",
+     "options": [
+      "About a third",
+      "About a quarter",
+      "About half",
+      "About a tenth"
+     ],
+     "answer": "About a quarter",
+     "explanation": "The largest empire ever.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:GB",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/British_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-british-06",
+     "topic": "empires",
+     "unit": "british",
+     "unit_title": "British Empire",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: British Empire",
+     "body": "",
+     "question": "When did India become independent?",
+     "options": [
+      "1947",
+      "1960",
+      "1857",
+      "1919"
+     ],
+     "answer": "1947",
+     "explanation": "Partition created Pakistan.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:GB",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/British_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-british-07",
+     "topic": "empires",
+     "unit": "british",
+     "unit_title": "British Empire",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: British Empire",
+     "body": "",
+     "question": "Which company built much of the empire in India?",
+     "options": [
+      "East India Company",
+      "Hudson's Bay Company",
+      "VOC",
+      "Royal Africa Company"
+     ],
+     "answer": "East India Company",
+     "explanation": "It ruled India until 1858.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:GB",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/British_Empire",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "inca-aztec",
+   "title": "Inca and Aztec empires",
+   "order": 9,
+   "cards": [
+    {
+     "id": "empires-inca-aztec-01",
+     "topic": "empires",
+     "unit": "inca-aztec",
+     "unit_title": "Inca and Aztec empires",
+     "order": 1,
+     "type": "fact",
+     "title": "Aztecs",
+     "body": "The Aztec capital Tenochtitlan was among the largest cities in the world in 1500.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "region:americas"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Inca_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-inca-aztec-02",
+     "topic": "empires",
+     "unit": "inca-aztec",
+     "unit_title": "Inca and Aztec empires",
+     "order": 2,
+     "type": "fact",
+     "title": "Inca",
+     "body": "The Inca Empire ran along the Andes with 40,000 km of roads, but no writing; they recorded data on knotted cords called quipu.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "region:americas"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Inca_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-inca-aztec-03",
+     "topic": "empires",
+     "unit": "inca-aztec",
+     "unit_title": "Inca and Aztec empires",
+     "order": 3,
+     "type": "fact",
+     "title": "Conquest",
+     "body": "Small Spanish forces, helped by Indigenous allies and smallpox, conquered both within decades.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "region:americas"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Inca_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-inca-aztec-04",
+     "topic": "empires",
+     "unit": "inca-aztec",
+     "unit_title": "Inca and Aztec empires",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Inca and Aztec empires",
+     "body": "",
+     "question": "What did the Inca use to record data?",
+     "options": [
+      "Clay tablets",
+      "Stone carvings",
+      "Paper",
+      "Quipu (knotted cords)"
+     ],
+     "answer": "Quipu (knotted cords)",
+     "explanation": "They had no writing.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "region:americas",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Inca_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-inca-aztec-05",
+     "topic": "empires",
+     "unit": "inca-aztec",
+     "unit_title": "Inca and Aztec empires",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Inca and Aztec empires",
+     "body": "",
+     "question": "What helped the Spanish conquer the Aztecs and Inca?",
+     "options": [
+      "Ships only",
+      "Smallpox and Indigenous allies",
+      "Larger armies",
+      "Better weather"
+     ],
+     "answer": "Smallpox and Indigenous allies",
+     "explanation": "Disease killed millions.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "region:americas",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Inca_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-inca-aztec-06",
+     "topic": "empires",
+     "unit": "inca-aztec",
+     "unit_title": "Inca and Aztec empires",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Inca and Aztec empires",
+     "body": "",
+     "question": "Where was the Aztec capital?",
+     "options": [
+      "Tikal",
+      "Cusco",
+      "Tenochtitlan",
+      "Teotihuacan"
+     ],
+     "answer": "Tenochtitlan",
+     "explanation": "Today's Mexico City.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "region:americas",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Inca_Empire",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "mughal",
+   "title": "Mughal Empire",
+   "order": 10,
+   "cards": [
+    {
+     "id": "empires-mughal-01",
+     "topic": "empires",
+     "unit": "mughal",
+     "unit_title": "Mughal Empire",
+     "order": 1,
+     "type": "fact",
+     "title": "Babur",
+     "body": "Babur founded the Mughal Empire in 1526.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:IN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mughal_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-mughal-02",
+     "topic": "empires",
+     "unit": "mughal",
+     "unit_title": "Mughal Empire",
+     "order": 2,
+     "type": "fact",
+     "title": "Akbar",
+     "body": "Akbar promoted religious tolerance.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:IN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mughal_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-mughal-03",
+     "topic": "empires",
+     "unit": "mughal",
+     "unit_title": "Mughal Empire",
+     "order": 3,
+     "type": "fact",
+     "title": "Taj Mahal",
+     "body": "Shah Jahan built the Taj Mahal for his wife Mumtaz Mahal.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:IN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mughal_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-mughal-04",
+     "topic": "empires",
+     "unit": "mughal",
+     "unit_title": "Mughal Empire",
+     "order": 4,
+     "type": "fact",
+     "title": "Decline",
+     "body": "The empire weakened in the 1700s; Britain ended it in 1857.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:IN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mughal_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-mughal-05",
+     "topic": "empires",
+     "unit": "mughal",
+     "unit_title": "Mughal Empire",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Mughal Empire",
+     "body": "",
+     "question": "Who founded the Mughal Empire?",
+     "options": [
+      "Akbar",
+      "Shah Jahan",
+      "Babur",
+      "Aurangzeb"
+     ],
+     "answer": "Babur",
+     "explanation": "In 1526.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:IN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mughal_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-mughal-06",
+     "topic": "empires",
+     "unit": "mughal",
+     "unit_title": "Mughal Empire",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Mughal Empire",
+     "body": "",
+     "question": "Who built the Taj Mahal?",
+     "options": [
+      "Babur",
+      "Shah Jahan",
+      "Akbar",
+      "Humayun"
+     ],
+     "answer": "Shah Jahan",
+     "explanation": "For his wife.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:IN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mughal_Empire",
+     "confidence": "high"
+    },
+    {
+     "id": "empires-mughal-07",
+     "topic": "empires",
+     "unit": "mughal",
+     "unit_title": "Mughal Empire",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Mughal Empire",
+     "body": "",
+     "question": "Which Mughal ruler was famous for tolerance?",
+     "options": [
+      "Jahangir",
+      "Aurangzeb",
+      "Akbar",
+      "Babur"
+     ],
+     "answer": "Akbar",
+     "explanation": "He hosted interfaith debates.",
+     "difficulty": 2,
+     "tags": [
+      "topic:empires",
+      "theme:empires",
+      "country:IN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mughal_Empire",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

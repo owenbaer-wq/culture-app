@@ -1,0 +1,773 @@
+{
+ "id": "music-history",
+ "title": "Music history",
+ "description": "From chant to streaming",
+ "schema": "card-v1",
+ "units": [
+  {
+   "id": "early",
+   "title": "Early music",
+   "order": 1,
+   "cards": [
+    {
+     "id": "music-history-early-01",
+     "topic": "music-history",
+     "unit": "early",
+     "unit_title": "Early music",
+     "order": 1,
+     "type": "fact",
+     "title": "Gregorian chant",
+     "body": "Medieval monks sang plainchant; notation developed in the 900s.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Medieval_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-early-02",
+     "topic": "music-history",
+     "unit": "early",
+     "unit_title": "Early music",
+     "order": 2,
+     "type": "fact",
+     "title": "Polyphony",
+     "body": "Multiple melodies at once developed in Notre-Dame around 1200.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Medieval_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-early-03",
+     "topic": "music-history",
+     "unit": "early",
+     "unit_title": "Early music",
+     "order": 3,
+     "type": "question",
+     "title": "Recall: Early music",
+     "body": "",
+     "question": "What is Gregorian chant?",
+     "options": [
+      "Opera",
+      "Medieval plainchant",
+      "Folk song",
+      "A dance"
+     ],
+     "answer": "Medieval plainchant",
+     "explanation": "Sung by monks.",
+     "difficulty": 2,
+     "tags": [
+      "topic:music-history",
+      "theme:music",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Medieval_music",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "baroque-classical",
+   "title": "Baroque and Classical",
+   "order": 2,
+   "cards": [
+    {
+     "id": "music-history-baroque-classical-01",
+     "topic": "music-history",
+     "unit": "baroque-classical",
+     "unit_title": "Baroque and Classical",
+     "order": 1,
+     "type": "fact",
+     "title": "Bach",
+     "body": "J. S. Bach mastered counterpoint in the Baroque era.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_period_(music)",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-baroque-classical-02",
+     "topic": "music-history",
+     "unit": "baroque-classical",
+     "unit_title": "Baroque and Classical",
+     "order": 2,
+     "type": "fact",
+     "title": "Vivaldi",
+     "body": "Vivaldi wrote \"The Four Seasons\".",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_period_(music)",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-baroque-classical-03",
+     "topic": "music-history",
+     "unit": "baroque-classical",
+     "unit_title": "Baroque and Classical",
+     "order": 3,
+     "type": "fact",
+     "title": "Mozart",
+     "body": "Mozart wrote over 600 works before dying at 35.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_period_(music)",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-baroque-classical-04",
+     "topic": "music-history",
+     "unit": "baroque-classical",
+     "unit_title": "Baroque and Classical",
+     "order": 4,
+     "type": "fact",
+     "title": "Beethoven",
+     "body": "Beethoven composed while deaf, including the Ninth Symphony.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_period_(music)",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-baroque-classical-05",
+     "topic": "music-history",
+     "unit": "baroque-classical",
+     "unit_title": "Baroque and Classical",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Baroque and Classical",
+     "body": "",
+     "question": "Who wrote \"The Four Seasons\"?",
+     "options": [
+      "Handel",
+      "Mozart",
+      "Bach",
+      "Vivaldi"
+     ],
+     "answer": "Vivaldi",
+     "explanation": "Around 1720.",
+     "difficulty": 2,
+     "tags": [
+      "topic:music-history",
+      "theme:music",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_period_(music)",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-baroque-classical-06",
+     "topic": "music-history",
+     "unit": "baroque-classical",
+     "unit_title": "Baroque and Classical",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Baroque and Classical",
+     "body": "",
+     "question": "Which composer went deaf?",
+     "options": [
+      "Schubert",
+      "Haydn",
+      "Mozart",
+      "Beethoven"
+     ],
+     "answer": "Beethoven",
+     "explanation": "He wrote the Ninth Symphony deaf.",
+     "difficulty": 2,
+     "tags": [
+      "topic:music-history",
+      "theme:music",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_period_(music)",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-baroque-classical-07",
+     "topic": "music-history",
+     "unit": "baroque-classical",
+     "unit_title": "Baroque and Classical",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Baroque and Classical",
+     "body": "",
+     "question": "How old was Mozart when he died?",
+     "options": [
+      "25",
+      "35",
+      "70",
+      "50"
+     ],
+     "answer": "35",
+     "explanation": "In 1791.",
+     "difficulty": 2,
+     "tags": [
+      "topic:music-history",
+      "theme:music",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_period_(music)",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "romantic",
+   "title": "Romantic era",
+   "order": 3,
+   "cards": [
+    {
+     "id": "music-history-romantic-01",
+     "topic": "music-history",
+     "unit": "romantic",
+     "unit_title": "Romantic era",
+     "order": 1,
+     "type": "fact",
+     "title": "Emotion",
+     "body": "Romantic composers emphasised emotion and nationalism.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Romantic_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-romantic-02",
+     "topic": "music-history",
+     "unit": "romantic",
+     "unit_title": "Romantic era",
+     "order": 2,
+     "type": "fact",
+     "title": "Chopin",
+     "body": "Chopin wrote poetic piano music.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Romantic_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-romantic-03",
+     "topic": "music-history",
+     "unit": "romantic",
+     "unit_title": "Romantic era",
+     "order": 3,
+     "type": "fact",
+     "title": "Tchaikovsky",
+     "body": "Tchaikovsky wrote \"Swan Lake\" and \"The Nutcracker\".",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Romantic_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-romantic-04",
+     "topic": "music-history",
+     "unit": "romantic",
+     "unit_title": "Romantic era",
+     "order": 4,
+     "type": "fact",
+     "title": "Wagner",
+     "body": "Wagner's operas were enormous; the \"Ring\" cycle lasts about 15 hours.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Romantic_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-romantic-05",
+     "topic": "music-history",
+     "unit": "romantic",
+     "unit_title": "Romantic era",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Romantic era",
+     "body": "",
+     "question": "Who wrote \"The Nutcracker\"?",
+     "options": [
+      "Wagner",
+      "Tchaikovsky",
+      "Chopin",
+      "Brahms"
+     ],
+     "answer": "Tchaikovsky",
+     "explanation": "In 1892.",
+     "difficulty": 2,
+     "tags": [
+      "topic:music-history",
+      "theme:music",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Romantic_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-romantic-06",
+     "topic": "music-history",
+     "unit": "romantic",
+     "unit_title": "Romantic era",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Romantic era",
+     "body": "",
+     "question": "How long is Wagner's Ring cycle?",
+     "options": [
+      "30 hours",
+      "2 hours",
+      "5 hours",
+      "About 15 hours"
+     ],
+     "answer": "About 15 hours",
+     "explanation": "Four operas.",
+     "difficulty": 2,
+     "tags": [
+      "topic:music-history",
+      "theme:music",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Romantic_music",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "jazz-blues",
+   "title": "Blues and jazz",
+   "order": 4,
+   "cards": [
+    {
+     "id": "music-history-jazz-blues-01",
+     "topic": "music-history",
+     "unit": "jazz-blues",
+     "unit_title": "Blues and jazz",
+     "order": 1,
+     "type": "fact",
+     "title": "Blues",
+     "body": "The blues grew from African American communities in the Mississippi Delta.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Jazz",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-jazz-blues-02",
+     "topic": "music-history",
+     "unit": "jazz-blues",
+     "unit_title": "Blues and jazz",
+     "order": 2,
+     "type": "fact",
+     "title": "Jazz",
+     "body": "Jazz was born in New Orleans; Louis Armstrong made it famous.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Jazz",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-jazz-blues-03",
+     "topic": "music-history",
+     "unit": "jazz-blues",
+     "unit_title": "Blues and jazz",
+     "order": 3,
+     "type": "fact",
+     "title": "Bebop",
+     "body": "Charlie Parker and Dizzy Gillespie created bebop in the 1940s.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Jazz",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-jazz-blues-04",
+     "topic": "music-history",
+     "unit": "jazz-blues",
+     "unit_title": "Blues and jazz",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Blues and jazz",
+     "body": "",
+     "question": "Where was jazz born?",
+     "options": [
+      "New Orleans",
+      "Memphis",
+      "Chicago",
+      "New York"
+     ],
+     "answer": "New Orleans",
+     "explanation": "Around 1900.",
+     "difficulty": 2,
+     "tags": [
+      "topic:music-history",
+      "theme:music",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Jazz",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-jazz-blues-05",
+     "topic": "music-history",
+     "unit": "jazz-blues",
+     "unit_title": "Blues and jazz",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Blues and jazz",
+     "body": "",
+     "question": "Who created bebop?",
+     "options": [
+      "Louis Armstrong",
+      "Charlie Parker and Dizzy Gillespie",
+      "Duke Ellington",
+      "Miles Davis"
+     ],
+     "answer": "Charlie Parker and Dizzy Gillespie",
+     "explanation": "In the 1940s.",
+     "difficulty": 2,
+     "tags": [
+      "topic:music-history",
+      "theme:music",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Jazz",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "rock-pop",
+   "title": "Rock and pop",
+   "order": 5,
+   "cards": [
+    {
+     "id": "music-history-rock-pop-01",
+     "topic": "music-history",
+     "unit": "rock-pop",
+     "unit_title": "Rock and pop",
+     "order": 1,
+     "type": "fact",
+     "title": "Rock and roll",
+     "body": "Elvis Presley and Chuck Berry brought rock and roll in the 1950s.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Rock_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-rock-pop-02",
+     "topic": "music-history",
+     "unit": "rock-pop",
+     "unit_title": "Rock and pop",
+     "order": 2,
+     "type": "fact",
+     "title": "British invasion",
+     "body": "The Beatles conquered America in 1964.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Rock_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-rock-pop-03",
+     "topic": "music-history",
+     "unit": "rock-pop",
+     "unit_title": "Rock and pop",
+     "order": 3,
+     "type": "fact",
+     "title": "MTV",
+     "body": "MTV launched in 1981, making music videos essential.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Rock_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-rock-pop-04",
+     "topic": "music-history",
+     "unit": "rock-pop",
+     "unit_title": "Rock and pop",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Rock and pop",
+     "body": "",
+     "question": "Which band led the British Invasion?",
+     "options": [
+      "The Rolling Stones",
+      "The Who",
+      "Queen",
+      "The Beatles"
+     ],
+     "answer": "The Beatles",
+     "explanation": "In 1964.",
+     "difficulty": 2,
+     "tags": [
+      "topic:music-history",
+      "theme:music",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Rock_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-rock-pop-05",
+     "topic": "music-history",
+     "unit": "rock-pop",
+     "unit_title": "Rock and pop",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Rock and pop",
+     "body": "",
+     "question": "When did MTV launch?",
+     "options": [
+      "1981",
+      "1971",
+      "1965",
+      "1991"
+     ],
+     "answer": "1981",
+     "explanation": "With \"Video Killed the Radio Star\".",
+     "difficulty": 2,
+     "tags": [
+      "topic:music-history",
+      "theme:music",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Rock_music",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "hiphop-global",
+   "title": "Hip hop and global pop",
+   "order": 6,
+   "cards": [
+    {
+     "id": "music-history-hiphop-global-01",
+     "topic": "music-history",
+     "unit": "hiphop-global",
+     "unit_title": "Hip hop and global pop",
+     "order": 1,
+     "type": "fact",
+     "title": "Hip hop",
+     "body": "Hip hop began at a 1973 Bronx party by DJ Kool Herc.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hip_hop_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-hiphop-global-02",
+     "topic": "music-history",
+     "unit": "hiphop-global",
+     "unit_title": "Hip hop and global pop",
+     "order": 2,
+     "type": "fact",
+     "title": "Global sounds",
+     "body": "Reggae, K-pop, Afrobeats and reggaeton went global.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hip_hop_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-hiphop-global-03",
+     "topic": "music-history",
+     "unit": "hiphop-global",
+     "unit_title": "Hip hop and global pop",
+     "order": 3,
+     "type": "fact",
+     "title": "Streaming",
+     "body": "Streaming became the main way people listen to music in the late 2010s.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:music-history",
+      "theme:music"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hip_hop_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-hiphop-global-04",
+     "topic": "music-history",
+     "unit": "hiphop-global",
+     "unit_title": "Hip hop and global pop",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Hip hop and global pop",
+     "body": "",
+     "question": "Who is credited with starting hip hop?",
+     "options": [
+      "DJ Kool Herc",
+      "Grandmaster Flash",
+      "Run-DMC",
+      "Dr. Dre"
+     ],
+     "answer": "DJ Kool Herc",
+     "explanation": "In 1973.",
+     "difficulty": 2,
+     "tags": [
+      "topic:music-history",
+      "theme:music",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hip_hop_music",
+     "confidence": "high"
+    },
+    {
+     "id": "music-history-hiphop-global-05",
+     "topic": "music-history",
+     "unit": "hiphop-global",
+     "unit_title": "Hip hop and global pop",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Hip hop and global pop",
+     "body": "",
+     "question": "Which genre comes from South Korea?",
+     "options": [
+      "J-pop",
+      "Reggaeton",
+      "Afrobeats",
+      "K-pop"
+     ],
+     "answer": "K-pop",
+     "explanation": "BTS made it global.",
+     "difficulty": 2,
+     "tags": [
+      "topic:music-history",
+      "theme:music",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hip_hop_music",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

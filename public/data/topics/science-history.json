@@ -1,0 +1,1125 @@
+{
+ "id": "science-history",
+ "title": "Science and invention",
+ "description": "How we figured out the world, and the inventions that changed it",
+ "schema": "card-v1",
+ "units": [
+  {
+   "id": "ancient-science",
+   "title": "Ancient science",
+   "order": 1,
+   "cards": [
+    {
+     "id": "science-history-ancient-science-01",
+     "topic": "science-history",
+     "unit": "ancient-science",
+     "unit_title": "Ancient science",
+     "order": 1,
+     "type": "fact",
+     "title": "Babylonian maths",
+     "body": "Babylonians used base-60 maths; that's why we have 60 minutes and 360 degrees.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/History_of_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-ancient-science-02",
+     "topic": "science-history",
+     "unit": "ancient-science",
+     "unit_title": "Ancient science",
+     "order": 2,
+     "type": "fact",
+     "title": "Eratosthenes",
+     "body": "Around 240 BC Eratosthenes measured Earth's circumference using shadows, getting remarkably close.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/History_of_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-ancient-science-03",
+     "topic": "science-history",
+     "unit": "ancient-science",
+     "unit_title": "Ancient science",
+     "order": 3,
+     "type": "fact",
+     "title": "Archimedes",
+     "body": "Archimedes discovered buoyancy and supposedly shouted \"Eureka!\" in his bath.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/History_of_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-ancient-science-04",
+     "topic": "science-history",
+     "unit": "ancient-science",
+     "unit_title": "Ancient science",
+     "order": 4,
+     "type": "fact",
+     "title": "Zero",
+     "body": "Indian mathematicians, notably Brahmagupta in 628, developed zero as a number.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/History_of_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-ancient-science-05",
+     "topic": "science-history",
+     "unit": "ancient-science",
+     "unit_title": "Ancient science",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Ancient science",
+     "body": "",
+     "question": "Why do we have 60 minutes in an hour?",
+     "options": [
+      "Egyptian sundials",
+      "Roman law",
+      "Babylonian base-60 maths",
+      "Greek music"
+     ],
+     "answer": "Babylonian base-60 maths",
+     "explanation": "Babylonians counted in sixties.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/History_of_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-ancient-science-06",
+     "topic": "science-history",
+     "unit": "ancient-science",
+     "unit_title": "Ancient science",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Ancient science",
+     "body": "",
+     "question": "Who measured Earth's circumference around 240 BC?",
+     "options": [
+      "Eratosthenes",
+      "Ptolemy",
+      "Archimedes",
+      "Pythagoras"
+     ],
+     "answer": "Eratosthenes",
+     "explanation": "Using shadows in Egypt.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/History_of_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-ancient-science-07",
+     "topic": "science-history",
+     "unit": "ancient-science",
+     "unit_title": "Ancient science",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Ancient science",
+     "body": "",
+     "question": "Where was zero developed as a number?",
+     "options": [
+      "Egypt",
+      "China",
+      "Greece",
+      "India"
+     ],
+     "answer": "India",
+     "explanation": "Brahmagupta wrote rules for it.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/History_of_science",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "scientific-revolution",
+   "title": "Scientific Revolution",
+   "order": 2,
+   "cards": [
+    {
+     "id": "science-history-scientific-revolution-01",
+     "topic": "science-history",
+     "unit": "scientific-revolution",
+     "unit_title": "Scientific Revolution",
+     "order": 1,
+     "type": "fact",
+     "title": "Copernicus",
+     "body": "In 1543 Copernicus put the Sun at the center.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-scientific-revolution-02",
+     "topic": "science-history",
+     "unit": "scientific-revolution",
+     "unit_title": "Scientific Revolution",
+     "order": 2,
+     "type": "fact",
+     "title": "Galileo",
+     "body": "Galileo's telescope found Jupiter's moons; the Church put him on trial in 1633.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-scientific-revolution-03",
+     "topic": "science-history",
+     "unit": "scientific-revolution",
+     "unit_title": "Scientific Revolution",
+     "order": 3,
+     "type": "fact",
+     "title": "Newton",
+     "body": "Newton's 1687 Principia explained gravity and motion.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-scientific-revolution-04",
+     "topic": "science-history",
+     "unit": "scientific-revolution",
+     "unit_title": "Scientific Revolution",
+     "order": 4,
+     "type": "fact",
+     "title": "Microscope",
+     "body": "Van Leeuwenhoek first saw bacteria in the 1670s.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-scientific-revolution-05",
+     "topic": "science-history",
+     "unit": "scientific-revolution",
+     "unit_title": "Scientific Revolution",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Scientific Revolution",
+     "body": "",
+     "question": "Who put the Sun at the center in 1543?",
+     "options": [
+      "Copernicus",
+      "Kepler",
+      "Galileo",
+      "Newton"
+     ],
+     "answer": "Copernicus",
+     "explanation": "In \"On the Revolutions\".",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-scientific-revolution-06",
+     "topic": "science-history",
+     "unit": "scientific-revolution",
+     "unit_title": "Scientific Revolution",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Scientific Revolution",
+     "body": "",
+     "question": "What did Galileo discover?",
+     "options": [
+      "Bacteria",
+      "Electricity",
+      "Jupiter's moons",
+      "Gravity"
+     ],
+     "answer": "Jupiter's moons",
+     "explanation": "Using a telescope.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-scientific-revolution-07",
+     "topic": "science-history",
+     "unit": "scientific-revolution",
+     "unit_title": "Scientific Revolution",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Scientific Revolution",
+     "body": "",
+     "question": "Who first saw bacteria?",
+     "options": [
+      "Pasteur",
+      "Hooke",
+      "Van Leeuwenhoek",
+      "Darwin"
+     ],
+     "answer": "Van Leeuwenhoek",
+     "explanation": "In the 1670s.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "19th-century",
+   "title": "19th-century breakthroughs",
+   "order": 3,
+   "cards": [
+    {
+     "id": "science-history-19th-century-01",
+     "topic": "science-history",
+     "unit": "19th-century",
+     "unit_title": "19th-century breakthroughs",
+     "order": 1,
+     "type": "fact",
+     "title": "Evolution",
+     "body": "Darwin's 1859 \"On the Origin of Species\" explained natural selection.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/19th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-19th-century-02",
+     "topic": "science-history",
+     "unit": "19th-century",
+     "unit_title": "19th-century breakthroughs",
+     "order": 2,
+     "type": "fact",
+     "title": "Germs",
+     "body": "Pasteur and Koch proved germs cause disease.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/19th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-19th-century-03",
+     "topic": "science-history",
+     "unit": "19th-century",
+     "unit_title": "19th-century breakthroughs",
+     "order": 3,
+     "type": "fact",
+     "title": "Periodic table",
+     "body": "Mendeleev's 1869 table predicted undiscovered elements.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/19th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-19th-century-04",
+     "topic": "science-history",
+     "unit": "19th-century",
+     "unit_title": "19th-century breakthroughs",
+     "order": 4,
+     "type": "fact",
+     "title": "Electricity",
+     "body": "Faraday and Maxwell explained electromagnetism.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/19th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-19th-century-05",
+     "topic": "science-history",
+     "unit": "19th-century",
+     "unit_title": "19th-century breakthroughs",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: 19th-century breakthroughs",
+     "body": "",
+     "question": "Who published \"On the Origin of Species\"?",
+     "options": [
+      "Mendel",
+      "Lamarck",
+      "Wallace",
+      "Darwin"
+     ],
+     "answer": "Darwin",
+     "explanation": "In 1859.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/19th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-19th-century-06",
+     "topic": "science-history",
+     "unit": "19th-century",
+     "unit_title": "19th-century breakthroughs",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: 19th-century breakthroughs",
+     "body": "",
+     "question": "Who created the periodic table?",
+     "options": [
+      "Curie",
+      "Lavoisier",
+      "Mendeleev",
+      "Dalton"
+     ],
+     "answer": "Mendeleev",
+     "explanation": "In 1869.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/19th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-19th-century-07",
+     "topic": "science-history",
+     "unit": "19th-century",
+     "unit_title": "19th-century breakthroughs",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: 19th-century breakthroughs",
+     "body": "",
+     "question": "Who proved germs cause disease?",
+     "options": [
+      "Newton and Hooke",
+      "Pasteur and Koch",
+      "Faraday and Maxwell",
+      "Darwin and Mendel"
+     ],
+     "answer": "Pasteur and Koch",
+     "explanation": "In the 1860s–80s.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/19th_century_in_science",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "20th-century",
+   "title": "20th-century science",
+   "order": 4,
+   "cards": [
+    {
+     "id": "science-history-20th-century-01",
+     "topic": "science-history",
+     "unit": "20th-century",
+     "unit_title": "20th-century science",
+     "order": 1,
+     "type": "fact",
+     "title": "Relativity",
+     "body": "Einstein's 1905 and 1915 theories reshaped space and time.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/20th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-20th-century-02",
+     "topic": "science-history",
+     "unit": "20th-century",
+     "unit_title": "20th-century science",
+     "order": 2,
+     "type": "fact",
+     "title": "Marie Curie",
+     "body": "Curie won Nobel Prizes in two different sciences.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/20th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-20th-century-03",
+     "topic": "science-history",
+     "unit": "20th-century",
+     "unit_title": "20th-century science",
+     "order": 3,
+     "type": "fact",
+     "title": "Penicillin",
+     "body": "Fleming discovered penicillin in 1928.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/20th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-20th-century-04",
+     "topic": "science-history",
+     "unit": "20th-century",
+     "unit_title": "20th-century science",
+     "order": 4,
+     "type": "fact",
+     "title": "DNA",
+     "body": "The double helix structure was found in 1953, using Rosalind Franklin's data.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/20th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-20th-century-05",
+     "topic": "science-history",
+     "unit": "20th-century",
+     "unit_title": "20th-century science",
+     "order": 5,
+     "type": "fact",
+     "title": "Big Bang",
+     "body": "Evidence in the 1960s confirmed the universe began about 13.8 billion years ago.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/20th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-20th-century-06",
+     "topic": "science-history",
+     "unit": "20th-century",
+     "unit_title": "20th-century science",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: 20th-century science",
+     "body": "",
+     "question": "Who won Nobel Prizes in two sciences?",
+     "options": [
+      "Bohr",
+      "Linus Pauling",
+      "Marie Curie",
+      "Einstein"
+     ],
+     "answer": "Marie Curie",
+     "explanation": "Physics and chemistry.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/20th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-20th-century-07",
+     "topic": "science-history",
+     "unit": "20th-century",
+     "unit_title": "20th-century science",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: 20th-century science",
+     "body": "",
+     "question": "Who discovered penicillin?",
+     "options": [
+      "Alexander Fleming",
+      "Edward Jenner",
+      "Jonas Salk",
+      "Louis Pasteur"
+     ],
+     "answer": "Alexander Fleming",
+     "explanation": "In 1928.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/20th_century_in_science",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-20th-century-08",
+     "topic": "science-history",
+     "unit": "20th-century",
+     "unit_title": "20th-century science",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: 20th-century science",
+     "body": "",
+     "question": "Whose X-ray data revealed DNA's structure?",
+     "options": [
+      "Lise Meitner",
+      "Barbara McClintock",
+      "Marie Curie",
+      "Rosalind Franklin"
+     ],
+     "answer": "Rosalind Franklin",
+     "explanation": "Used by Watson and Crick.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/20th_century_in_science",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "inventions",
+   "title": "Inventions that changed life",
+   "order": 5,
+   "cards": [
+    {
+     "id": "science-history-inventions-01",
+     "topic": "science-history",
+     "unit": "inventions",
+     "unit_title": "Inventions that changed life",
+     "order": 1,
+     "type": "fact",
+     "title": "Wheel",
+     "body": "The wheel appeared in Mesopotamia around 3500 BC.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Timeline_of_historic_inventions",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-inventions-02",
+     "topic": "science-history",
+     "unit": "inventions",
+     "unit_title": "Inventions that changed life",
+     "order": 2,
+     "type": "fact",
+     "title": "Printing press",
+     "body": "Gutenberg's press, around 1440.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Timeline_of_historic_inventions",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-inventions-03",
+     "topic": "science-history",
+     "unit": "inventions",
+     "unit_title": "Inventions that changed life",
+     "order": 3,
+     "type": "fact",
+     "title": "Steam engine",
+     "body": "Watt's improved steam engine (1769) powered industry.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Timeline_of_historic_inventions",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-inventions-04",
+     "topic": "science-history",
+     "unit": "inventions",
+     "unit_title": "Inventions that changed life",
+     "order": 4,
+     "type": "fact",
+     "title": "Electric light",
+     "body": "Edison and Swan made practical light bulbs around 1879.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Timeline_of_historic_inventions",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-inventions-05",
+     "topic": "science-history",
+     "unit": "inventions",
+     "unit_title": "Inventions that changed life",
+     "order": 5,
+     "type": "fact",
+     "title": "Telephone",
+     "body": "Bell patented the telephone in 1876.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Timeline_of_historic_inventions",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-inventions-06",
+     "topic": "science-history",
+     "unit": "inventions",
+     "unit_title": "Inventions that changed life",
+     "order": 6,
+     "type": "fact",
+     "title": "Internet",
+     "body": "ARPANET began in 1969; the Web came in 1991.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Timeline_of_historic_inventions",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-inventions-07",
+     "topic": "science-history",
+     "unit": "inventions",
+     "unit_title": "Inventions that changed life",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Inventions that changed life",
+     "body": "",
+     "question": "Who invented the World Wide Web?",
+     "options": [
+      "Vint Cerf",
+      "Tim Berners-Lee",
+      "Steve Jobs",
+      "Bill Gates"
+     ],
+     "answer": "Tim Berners-Lee",
+     "explanation": "In 1989–1991.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Timeline_of_historic_inventions",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-inventions-08",
+     "topic": "science-history",
+     "unit": "inventions",
+     "unit_title": "Inventions that changed life",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: Inventions that changed life",
+     "body": "",
+     "question": "Who patented the telephone?",
+     "options": [
+      "Tesla",
+      "Alexander Graham Bell",
+      "Marconi",
+      "Edison"
+     ],
+     "answer": "Alexander Graham Bell",
+     "explanation": "In 1876.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Timeline_of_historic_inventions",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-inventions-09",
+     "topic": "science-history",
+     "unit": "inventions",
+     "unit_title": "Inventions that changed life",
+     "order": 9,
+     "type": "question",
+     "title": "Recall: Inventions that changed life",
+     "body": "",
+     "question": "Where did the wheel first appear?",
+     "options": [
+      "China",
+      "Mesopotamia",
+      "Egypt",
+      "India"
+     ],
+     "answer": "Mesopotamia",
+     "explanation": "Around 3500 BC.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Timeline_of_historic_inventions",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "title": "Space age",
+   "order": 6,
+   "cards": [
+    {
+     "id": "science-history-space-01",
+     "topic": "science-history",
+     "unit": "space",
+     "unit_title": "Space age",
+     "order": 1,
+     "type": "fact",
+     "title": "Sputnik",
+     "body": "The USSR launched Sputnik in 1957.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Space_Race",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-space-02",
+     "topic": "science-history",
+     "unit": "space",
+     "unit_title": "Space age",
+     "order": 2,
+     "type": "fact",
+     "title": "Gagarin",
+     "body": "Yuri Gagarin became the first human in space in 1961.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Space_Race",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-space-03",
+     "topic": "science-history",
+     "unit": "space",
+     "unit_title": "Space age",
+     "order": 3,
+     "type": "fact",
+     "title": "Moon",
+     "body": "Apollo 11 landed on the Moon on 20 July 1969.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Space_Race",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-space-04",
+     "topic": "science-history",
+     "unit": "space",
+     "unit_title": "Space age",
+     "order": 4,
+     "type": "fact",
+     "title": "Telescopes",
+     "body": "Hubble (1990) and James Webb (2021) revealed deep space.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:science-history",
+      "theme:science"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Space_Race",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-space-05",
+     "topic": "science-history",
+     "unit": "space",
+     "unit_title": "Space age",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Space age",
+     "body": "",
+     "question": "Who was the first human in space?",
+     "options": [
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "Valentina Tereshkova",
+      "John Glenn"
+     ],
+     "answer": "Yuri Gagarin",
+     "explanation": "In 1961.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Space_Race",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-space-06",
+     "topic": "science-history",
+     "unit": "space",
+     "unit_title": "Space age",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Space age",
+     "body": "",
+     "question": "When did Apollo 11 land on the Moon?",
+     "options": [
+      "1957",
+      "1972",
+      "1961",
+      "1969"
+     ],
+     "answer": "1969",
+     "explanation": "20 July.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Space_Race",
+     "confidence": "high"
+    },
+    {
+     "id": "science-history-space-07",
+     "topic": "science-history",
+     "unit": "space",
+     "unit_title": "Space age",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Space age",
+     "body": "",
+     "question": "What was the first artificial satellite?",
+     "options": [
+      "Vostok",
+      "Sputnik",
+      "Telstar",
+      "Explorer"
+     ],
+     "answer": "Sputnik",
+     "explanation": "Launched in 1957.",
+     "difficulty": 2,
+     "tags": [
+      "topic:science-history",
+      "theme:science",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Space_Race",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

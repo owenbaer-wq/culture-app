@@ -1,0 +1,773 @@
+{
+ "id": "economics",
+ "title": "Economics basics",
+ "description": "How economies work, in plain language",
+ "schema": "card-v1",
+ "units": [
+  {
+   "id": "basics",
+   "title": "Supply, demand and markets",
+   "order": 1,
+   "cards": [
+    {
+     "id": "economics-basics-01",
+     "topic": "economics",
+     "unit": "basics",
+     "unit_title": "Supply, demand and markets",
+     "order": 1,
+     "type": "fact",
+     "title": "Supply and demand",
+     "body": "Prices rise when demand exceeds supply and fall when supply exceeds demand.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Supply_and_demand",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-basics-02",
+     "topic": "economics",
+     "unit": "basics",
+     "unit_title": "Supply, demand and markets",
+     "order": 2,
+     "type": "fact",
+     "title": "Opportunity cost",
+     "body": "The true cost of anything is what you give up to get it.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Supply_and_demand",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-basics-03",
+     "topic": "economics",
+     "unit": "basics",
+     "unit_title": "Supply, demand and markets",
+     "order": 3,
+     "type": "fact",
+     "title": "Invisible hand",
+     "body": "Adam Smith (1776) argued self-interest in markets can benefit society.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Supply_and_demand",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-basics-04",
+     "topic": "economics",
+     "unit": "basics",
+     "unit_title": "Supply, demand and markets",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Supply, demand and markets",
+     "body": "",
+     "question": "What is opportunity cost?",
+     "options": [
+      "Tax",
+      "What you give up",
+      "The price tag",
+      "Profit"
+     ],
+     "answer": "What you give up",
+     "explanation": "The next-best alternative.",
+     "difficulty": 2,
+     "tags": [
+      "topic:economics",
+      "theme:economics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Supply_and_demand",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-basics-05",
+     "topic": "economics",
+     "unit": "basics",
+     "unit_title": "Supply, demand and markets",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Supply, demand and markets",
+     "body": "",
+     "question": "Who wrote about the \"invisible hand\"?",
+     "options": [
+      "Friedman",
+      "Adam Smith",
+      "Keynes",
+      "Karl Marx"
+     ],
+     "answer": "Adam Smith",
+     "explanation": "In \"The Wealth of Nations\".",
+     "difficulty": 2,
+     "tags": [
+      "topic:economics",
+      "theme:economics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Supply_and_demand",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "gdp-growth",
+   "title": "GDP and growth",
+   "order": 2,
+   "cards": [
+    {
+     "id": "economics-gdp-growth-01",
+     "topic": "economics",
+     "unit": "gdp-growth",
+     "unit_title": "GDP and growth",
+     "order": 1,
+     "type": "fact",
+     "title": "GDP",
+     "body": "GDP measures the value of everything a country produces in a year.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Gross_domestic_product",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-gdp-growth-02",
+     "topic": "economics",
+     "unit": "gdp-growth",
+     "unit_title": "GDP and growth",
+     "order": 2,
+     "type": "fact",
+     "title": "PPP",
+     "body": "Purchasing power parity adjusts for local prices.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Gross_domestic_product",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-gdp-growth-03",
+     "topic": "economics",
+     "unit": "gdp-growth",
+     "unit_title": "GDP and growth",
+     "order": 3,
+     "type": "fact",
+     "title": "Per capita",
+     "body": "GDP per person shows average living standards.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Gross_domestic_product",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-gdp-growth-04",
+     "topic": "economics",
+     "unit": "gdp-growth",
+     "unit_title": "GDP and growth",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: GDP and growth",
+     "body": "",
+     "question": "What does GDP measure?",
+     "options": [
+      "Value of a country's output",
+      "Government debt",
+      "Population",
+      "Exports only"
+     ],
+     "answer": "Value of a country's output",
+     "explanation": "Usually per year.",
+     "difficulty": 2,
+     "tags": [
+      "topic:economics",
+      "theme:economics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Gross_domestic_product",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-gdp-growth-05",
+     "topic": "economics",
+     "unit": "gdp-growth",
+     "unit_title": "GDP and growth",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: GDP and growth",
+     "body": "",
+     "question": "What does PPP adjust for?",
+     "options": [
+      "Local prices",
+      "Exchange rates only",
+      "Inflation only",
+      "Population"
+     ],
+     "answer": "Local prices",
+     "explanation": "Purchasing power parity.",
+     "difficulty": 2,
+     "tags": [
+      "topic:economics",
+      "theme:economics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Gross_domestic_product",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "title": "Money, inflation and central banks",
+   "order": 3,
+   "cards": [
+    {
+     "id": "economics-money-01",
+     "topic": "economics",
+     "unit": "money",
+     "unit_title": "Money, inflation and central banks",
+     "order": 1,
+     "type": "fact",
+     "title": "Inflation",
+     "body": "Inflation is the general rise in prices over time.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Inflation",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-money-02",
+     "topic": "economics",
+     "unit": "money",
+     "unit_title": "Money, inflation and central banks",
+     "order": 2,
+     "type": "fact",
+     "title": "Central banks",
+     "body": "Central banks raise interest rates to cool inflation.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Inflation",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-money-03",
+     "topic": "economics",
+     "unit": "money",
+     "unit_title": "Money, inflation and central banks",
+     "order": 3,
+     "type": "fact",
+     "title": "Hyperinflation",
+     "body": "Zimbabwe and Weimar Germany saw prices double daily.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Inflation",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-money-04",
+     "topic": "economics",
+     "unit": "money",
+     "unit_title": "Money, inflation and central banks",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Money, inflation and central banks",
+     "body": "",
+     "question": "How do central banks fight inflation?",
+     "options": [
+      "Print money",
+      "Cut taxes",
+      "Lower rates",
+      "Raise interest rates"
+     ],
+     "answer": "Raise interest rates",
+     "explanation": "Higher rates cool spending.",
+     "difficulty": 2,
+     "tags": [
+      "topic:economics",
+      "theme:economics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Inflation",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-money-05",
+     "topic": "economics",
+     "unit": "money",
+     "unit_title": "Money, inflation and central banks",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Money, inflation and central banks",
+     "body": "",
+     "question": "What is hyperinflation?",
+     "options": [
+      "Extremely rapid price rises",
+      "A recession",
+      "Falling prices",
+      "Stable prices"
+     ],
+     "answer": "Extremely rapid price rises",
+     "explanation": "Like Zimbabwe in 2008.",
+     "difficulty": 2,
+     "tags": [
+      "topic:economics",
+      "theme:economics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Inflation",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "title": "Trade",
+   "order": 4,
+   "cards": [
+    {
+     "id": "economics-trade-01",
+     "topic": "economics",
+     "unit": "trade",
+     "unit_title": "Trade",
+     "order": 1,
+     "type": "fact",
+     "title": "Comparative advantage",
+     "body": "Ricardo showed both countries gain from trade by specialising.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Comparative_advantage",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-trade-02",
+     "topic": "economics",
+     "unit": "trade",
+     "unit_title": "Trade",
+     "order": 2,
+     "type": "fact",
+     "title": "Tariffs",
+     "body": "Tariffs are taxes on imports.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Comparative_advantage",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-trade-03",
+     "topic": "economics",
+     "unit": "trade",
+     "unit_title": "Trade",
+     "order": 3,
+     "type": "fact",
+     "title": "WTO",
+     "body": "The WTO sets global trade rules.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Comparative_advantage",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-trade-04",
+     "topic": "economics",
+     "unit": "trade",
+     "unit_title": "Trade",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Trade",
+     "body": "",
+     "question": "Who described comparative advantage?",
+     "options": [
+      "Marx",
+      "David Ricardo",
+      "Adam Smith",
+      "Keynes"
+     ],
+     "answer": "David Ricardo",
+     "explanation": "In 1817.",
+     "difficulty": 2,
+     "tags": [
+      "topic:economics",
+      "theme:economics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Comparative_advantage",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-trade-05",
+     "topic": "economics",
+     "unit": "trade",
+     "unit_title": "Trade",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Trade",
+     "body": "",
+     "question": "What is a tariff?",
+     "options": [
+      "A trade deal",
+      "A subsidy",
+      "A tax on imports",
+      "A currency"
+     ],
+     "answer": "A tax on imports",
+     "explanation": "Raises import prices.",
+     "difficulty": 2,
+     "tags": [
+      "topic:economics",
+      "theme:economics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Comparative_advantage",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "systems",
+   "title": "Economic systems",
+   "order": 5,
+   "cards": [
+    {
+     "id": "economics-systems-01",
+     "topic": "economics",
+     "unit": "systems",
+     "unit_title": "Economic systems",
+     "order": 1,
+     "type": "fact",
+     "title": "Capitalism",
+     "body": "Private ownership and markets.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Economic_system",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-systems-02",
+     "topic": "economics",
+     "unit": "systems",
+     "unit_title": "Economic systems",
+     "order": 2,
+     "type": "fact",
+     "title": "Socialism",
+     "body": "Collective ownership.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Economic_system",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-systems-03",
+     "topic": "economics",
+     "unit": "systems",
+     "unit_title": "Economic systems",
+     "order": 3,
+     "type": "fact",
+     "title": "Mixed economies",
+     "body": "Most countries mix both.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Economic_system",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-systems-04",
+     "topic": "economics",
+     "unit": "systems",
+     "unit_title": "Economic systems",
+     "order": 4,
+     "type": "fact",
+     "title": "Keynes",
+     "body": "Keynes argued governments should spend in recessions.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Economic_system",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-systems-05",
+     "topic": "economics",
+     "unit": "systems",
+     "unit_title": "Economic systems",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Economic systems",
+     "body": "",
+     "question": "Who argued governments should spend in recessions?",
+     "options": [
+      "Hayek",
+      "Keynes",
+      "Friedman",
+      "Smith"
+     ],
+     "answer": "Keynes",
+     "explanation": "During the 1930s.",
+     "difficulty": 2,
+     "tags": [
+      "topic:economics",
+      "theme:economics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Economic_system",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-systems-06",
+     "topic": "economics",
+     "unit": "systems",
+     "unit_title": "Economic systems",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Economic systems",
+     "body": "",
+     "question": "What do most countries have?",
+     "options": [
+      "Mixed economies",
+      "Barter",
+      "Pure capitalism",
+      "Pure socialism"
+     ],
+     "answer": "Mixed economies",
+     "explanation": "A blend.",
+     "difficulty": 2,
+     "tags": [
+      "topic:economics",
+      "theme:economics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Economic_system",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "crises",
+   "title": "Crises",
+   "order": 6,
+   "cards": [
+    {
+     "id": "economics-crises-01",
+     "topic": "economics",
+     "unit": "crises",
+     "unit_title": "Crises",
+     "order": 1,
+     "type": "fact",
+     "title": "1929",
+     "body": "The Wall Street Crash began the Great Depression.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Financial_crisis",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-crises-02",
+     "topic": "economics",
+     "unit": "crises",
+     "unit_title": "Crises",
+     "order": 2,
+     "type": "fact",
+     "title": "2008",
+     "body": "US housing loans triggered a global financial crisis.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Financial_crisis",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-crises-03",
+     "topic": "economics",
+     "unit": "crises",
+     "unit_title": "Crises",
+     "order": 3,
+     "type": "fact",
+     "title": "Bubbles",
+     "body": "Tulip mania (1637) is a famous early bubble.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:economics",
+      "theme:economics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Financial_crisis",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-crises-04",
+     "topic": "economics",
+     "unit": "crises",
+     "unit_title": "Crises",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Crises",
+     "body": "",
+     "question": "What triggered the 2008 crisis?",
+     "options": [
+      "War",
+      "Oil",
+      "US housing loans",
+      "Tech stocks"
+     ],
+     "answer": "US housing loans",
+     "explanation": "Subprime mortgages.",
+     "difficulty": 2,
+     "tags": [
+      "topic:economics",
+      "theme:economics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Financial_crisis",
+     "confidence": "high"
+    },
+    {
+     "id": "economics-crises-05",
+     "topic": "economics",
+     "unit": "crises",
+     "unit_title": "Crises",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Crises",
+     "body": "",
+     "question": "Which flower caused an early bubble?",
+     "options": [
+      "Lilies",
+      "Orchids",
+      "Tulips",
+      "Roses"
+     ],
+     "answer": "Tulips",
+     "explanation": "In 1637 Netherlands.",
+     "difficulty": 2,
+     "tags": [
+      "topic:economics",
+      "theme:economics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Financial_crisis",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

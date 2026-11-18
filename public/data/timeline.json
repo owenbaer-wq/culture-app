@@ -1,0 +1,5289 @@
+{
+ "schema": "timeline-v1",
+ "note": "Years BC are negative. \"approximate\" marks estimated dates. source is a Wikipedia search link for the event.",
+ "events": [
+  {
+   "id": "ev-bc300000-homo-sapiens-appear",
+   "year": -300000,
+   "year_label": "300,000 BC",
+   "title": "Homo sapiens appear",
+   "description": "The oldest known Homo sapiens fossils, from Jebel Irhoud in Morocco, date to about 300,000 years ago.",
+   "countries": [
+    "MA"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "prehistory",
+   "approximate": true,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Homo%20sapiens%20appear"
+  },
+  {
+   "id": "ev-bc70000-humans-leave-africa",
+   "year": -70000,
+   "year_label": "70,000 BC",
+   "title": "Humans leave Africa",
+   "description": "Modern humans begin spreading out of Africa across Asia and beyond, roughly 70,000–60,000 years ago.",
+   "countries": [],
+   "topics": [
+    "world-history"
+   ],
+   "era": "prehistory",
+   "approximate": true,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Humans%20leave%20Africa"
+  },
+  {
+   "id": "ev-bc65000-people-reach-australia",
+   "year": -65000,
+   "year_label": "65,000 BC",
+   "title": "People reach Australia",
+   "description": "Ancestors of Aboriginal Australians arrive, by at least 50,000–65,000 years ago.",
+   "countries": [
+    "AU"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "prehistory",
+   "approximate": true,
+   "confidence": "check",
+   "source": "https://en.wikipedia.org/w/index.php?search=People%20reach%20Australia"
+  },
+  {
+   "id": "ev-bc40000-neanderthals-die-out",
+   "year": -40000,
+   "year_label": "40,000 BC",
+   "title": "Neanderthals die out",
+   "description": "The last Neanderthals disappear from Europe around 40,000 years ago.",
+   "countries": [],
+   "topics": [
+    "world-history"
+   ],
+   "era": "prehistory",
+   "approximate": true,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Neanderthals%20die%20out"
+  },
+  {
+   "id": "ev-bc36000-chauvet-cave-paintings",
+   "year": -36000,
+   "year_label": "36,000 BC",
+   "title": "Chauvet cave paintings",
+   "description": "Some of the oldest known cave art is painted in southern France.",
+   "countries": [
+    "FR"
+   ],
+   "topics": [
+    "art-history"
+   ],
+   "era": "prehistory",
+   "approximate": true,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Chauvet%20cave%20paintings"
+  },
+  {
+   "id": "ev-bc17000-lascaux-cave-paintings",
+   "year": -17000,
+   "year_label": "17,000 BC",
+   "title": "Lascaux cave paintings",
+   "description": "Hundreds of animals are painted in the Lascaux cave in France.",
+   "countries": [
+    "FR"
+   ],
+   "topics": [
+    "art-history"
+   ],
+   "era": "prehistory",
+   "approximate": true,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Lascaux%20cave%20paintings"
+  },
+  {
+   "id": "ev-bc15000-people-reach-the-americas",
+   "year": -15000,
+   "year_label": "15,000 BC",
+   "title": "People reach the Americas",
+   "description": "Humans cross from Asia into the Americas, at least 15,000 years ago.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "prehistory",
+   "approximate": true,
+   "confidence": "check",
+   "source": "https://en.wikipedia.org/w/index.php?search=People%20reach%20the%20Americas"
+  },
+  {
+   "id": "ev-bc9600-g-bekli-tepe-built",
+   "year": -9600,
+   "year_label": "9,600 BC",
+   "title": "Göbekli Tepe built",
+   "description": "Massive carved pillars are raised in Turkey, the oldest known monumental site.",
+   "countries": [
+    "TR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "prehistory",
+   "approximate": true,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=G%C3%B6bekli%20Tepe%20built"
+  },
+  {
+   "id": "ev-bc9000-farming-begins",
+   "year": -9000,
+   "year_label": "9,000 BC",
+   "title": "Farming begins",
+   "description": "Wheat and barley are domesticated in the Fertile Crescent.",
+   "countries": [
+    "IQ",
+    "SY",
+    "TR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "prehistory",
+   "approximate": true,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Farming%20begins"
+  },
+  {
+   "id": "ev-bc7000-rice-farming-in-china",
+   "year": -7000,
+   "year_label": "7,000 BC",
+   "title": "Rice farming in China",
+   "description": "Rice is domesticated along the Yangtze River.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "prehistory",
+   "approximate": true,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Rice%20farming%20in%20China"
+  },
+  {
+   "id": "ev-bc7000-atalh-y-k-flourishes",
+   "year": -7000,
+   "year_label": "7,000 BC",
+   "title": "Çatalhöyük flourishes",
+   "description": "One of the first large towns grows in Anatolia.",
+   "countries": [
+    "TR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "prehistory",
+   "approximate": true,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=%C3%87atalh%C3%B6y%C3%BCk%20flourishes"
+  },
+  {
+   "id": "ev-bc3500-the-wheel",
+   "year": -3500,
+   "year_label": "3,500 BC",
+   "title": "The wheel",
+   "description": "Wheels appear in Mesopotamia and neighbouring regions.",
+   "countries": [
+    "IQ"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "prehistory",
+   "approximate": true,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=The%20wheel"
+  },
+  {
+   "id": "ev-bc3200-writing-invented",
+   "year": -3200,
+   "year_label": "3,200 BC",
+   "title": "Writing invented",
+   "description": "Sumerians develop cuneiform writing in Mesopotamia.",
+   "countries": [
+    "IQ"
+   ],
+   "topics": [
+    "world-history",
+    "science-history"
+   ],
+   "era": "ancient",
+   "approximate": true,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Writing%20invented"
+  },
+  {
+   "id": "ev-bc3100-egypt-unified",
+   "year": -3100,
+   "year_label": "3,100 BC",
+   "title": "Egypt unified",
+   "description": "King Narmer unites Upper and Lower Egypt.",
+   "countries": [
+    "EG"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "ancient",
+   "approximate": true,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Egypt%20unified"
+  },
+  {
+   "id": "ev-bc3000-stonehenge-begun",
+   "year": -3000,
+   "year_label": "3,000 BC",
+   "title": "Stonehenge begun",
+   "description": "The first stage of Stonehenge is built in England.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Stonehenge%20begun"
+  },
+  {
+   "id": "ev-bc2600-indus-cities",
+   "year": -2600,
+   "year_label": "2,600 BC",
+   "title": "Indus cities",
+   "description": "Harappa and Mohenjo-daro flourish in the Indus Valley.",
+   "countries": [
+    "PK",
+    "IN"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Indus%20cities"
+  },
+  {
+   "id": "ev-bc2560-great-pyramid-built",
+   "year": -2560,
+   "year_label": "2,560 BC",
+   "title": "Great Pyramid built",
+   "description": "The Great Pyramid of Giza is completed for Pharaoh Khufu.",
+   "countries": [
+    "EG"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Great%20Pyramid%20built"
+  },
+  {
+   "id": "ev-bc2334-akkadian-empire",
+   "year": -2334,
+   "year_label": "2,334 BC",
+   "title": "Akkadian Empire",
+   "description": "Sargon of Akkad founds what is often called the first empire.",
+   "countries": [
+    "IQ"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Akkadian%20Empire"
+  },
+  {
+   "id": "ev-bc2100-epic-of-gilgamesh",
+   "year": -2100,
+   "year_label": "2,100 BC",
+   "title": "Epic of Gilgamesh",
+   "description": "The oldest great work of literature takes shape in Mesopotamia.",
+   "countries": [
+    "IQ"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "ancient",
+   "approximate": true,
+   "confidence": "check",
+   "source": "https://en.wikipedia.org/w/index.php?search=Epic%20of%20Gilgamesh"
+  },
+  {
+   "id": "ev-bc1754-code-of-hammurabi",
+   "year": -1754,
+   "year_label": "1,754 BC",
+   "title": "Code of Hammurabi",
+   "description": "Babylon's king inscribes one of the earliest law codes.",
+   "countries": [
+    "IQ"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Code%20of%20Hammurabi"
+  },
+  {
+   "id": "ev-bc1600-shang-dynasty",
+   "year": -1600,
+   "year_label": "1,600 BC",
+   "title": "Shang dynasty",
+   "description": "China's first dynasty with written records begins.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "world-history",
+    "empires"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Shang%20dynasty"
+  },
+  {
+   "id": "ev-bc1550-egypt-s-new-kingdom",
+   "year": -1550,
+   "year_label": "1,550 BC",
+   "title": "Egypt's New Kingdom",
+   "description": "Egypt's most powerful era begins, the age of Ramses and Tutankhamun.",
+   "countries": [
+    "EG"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Egypt%27s%20New%20Kingdom"
+  },
+  {
+   "id": "ev-bc1500-vedas-composed",
+   "year": -1500,
+   "year_label": "1,500 BC",
+   "title": "Vedas composed",
+   "description": "The earliest Hindu scriptures are composed in India.",
+   "countries": [
+    "IN"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Vedas%20composed"
+  },
+  {
+   "id": "ev-bc1332-tutankhamun-becomes-pharaoh",
+   "year": -1332,
+   "year_label": "1,332 BC",
+   "title": "Tutankhamun becomes pharaoh",
+   "description": "The boy king takes the throne; his tomb is found intact in 1922.",
+   "countries": [
+    "EG"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Tutankhamun%20becomes%20pharaoh"
+  },
+  {
+   "id": "ev-bc1200-olmec-civilisation",
+   "year": -1200,
+   "year_label": "1,200 BC",
+   "title": "Olmec civilisation",
+   "description": "The Olmecs build the first major civilisation of Mesoamerica.",
+   "countries": [
+    "MX"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Olmec%20civilisation"
+  },
+  {
+   "id": "ev-bc1177-bronze-age-collapse",
+   "year": -1177,
+   "year_label": "1,177 BC",
+   "title": "Bronze Age collapse",
+   "description": "Many Mediterranean civilisations collapse within decades.",
+   "countries": [
+    "GR",
+    "EG",
+    "TR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Bronze%20Age%20collapse"
+  },
+  {
+   "id": "ev-bc1000-kingdom-of-david",
+   "year": -1000,
+   "year_label": "1,000 BC",
+   "title": "Kingdom of David",
+   "description": "The united kingdom of Israel forms, traditionally under David.",
+   "countries": [
+    "IL"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "ancient",
+   "approximate": true,
+   "confidence": "check",
+   "source": "https://en.wikipedia.org/w/index.php?search=Kingdom%20of%20David"
+  },
+  {
+   "id": "ev-bc814-carthage-founded",
+   "year": -814,
+   "year_label": "814 BC",
+   "title": "Carthage founded",
+   "description": "Phoenicians from Tyre found Carthage in North Africa.",
+   "countries": [
+    "TN",
+    "LB"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Carthage%20founded"
+  },
+  {
+   "id": "ev-bc776-first-olympic-games",
+   "year": -776,
+   "year_label": "776 BC",
+   "title": "First Olympic Games",
+   "description": "The first recorded Olympics are held at Olympia, Greece.",
+   "countries": [
+    "GR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=First%20Olympic%20Games"
+  },
+  {
+   "id": "ev-bc753-rome-founded",
+   "year": -753,
+   "year_label": "753 BC",
+   "title": "Rome founded",
+   "description": "Rome's legendary founding by Romulus.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Rome%20founded"
+  },
+  {
+   "id": "ev-bc563-buddha-born",
+   "year": -563,
+   "year_label": "563 BC",
+   "title": "Buddha born",
+   "description": "Siddhartha Gautama is born in Lumbini (traditional date; many scholars favour about 480 BC).",
+   "countries": [
+    "NP"
+   ],
+   "topics": [
+    "religions",
+    "philosophy"
+   ],
+   "era": "ancient",
+   "approximate": true,
+   "confidence": "check",
+   "source": "https://en.wikipedia.org/w/index.php?search=Buddha%20born"
+  },
+  {
+   "id": "ev-bc551-confucius-born",
+   "year": -551,
+   "year_label": "551 BC",
+   "title": "Confucius born",
+   "description": "The Chinese philosopher Confucius is born.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "philosophy"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Confucius%20born"
+  },
+  {
+   "id": "ev-bc550-persian-empire-founded",
+   "year": -550,
+   "year_label": "550 BC",
+   "title": "Persian Empire founded",
+   "description": "Cyrus the Great founds the Achaemenid Empire.",
+   "countries": [
+    "IR"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Persian%20Empire%20founded"
+  },
+  {
+   "id": "ev-bc509-roman-republic",
+   "year": -509,
+   "year_label": "509 BC",
+   "title": "Roman Republic",
+   "description": "Romans expel their last king and found a republic.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Roman%20Republic"
+  },
+  {
+   "id": "ev-bc508-athenian-democracy",
+   "year": -508,
+   "year_label": "508 BC",
+   "title": "Athenian democracy",
+   "description": "Cleisthenes' reforms create democracy in Athens.",
+   "countries": [
+    "GR"
+   ],
+   "topics": [
+    "world-history",
+    "philosophy"
+   ],
+   "era": "ancient",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Athenian%20democracy"
+  },
+  {
+   "id": "ev-bc490-battle-of-marathon",
+   "year": -490,
+   "year_label": "490 BC",
+   "title": "Battle of Marathon",
+   "description": "Athens defeats a Persian invasion.",
+   "countries": [
+    "GR",
+    "IR"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Battle%20of%20Marathon"
+  },
+  {
+   "id": "ev-bc480-battle-of-salamis",
+   "year": -480,
+   "year_label": "480 BC",
+   "title": "Battle of Salamis",
+   "description": "Greek ships defeat the Persian navy.",
+   "countries": [
+    "GR",
+    "IR"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Battle%20of%20Salamis"
+  },
+  {
+   "id": "ev-bc431-peloponnesian-war",
+   "year": -431,
+   "year_label": "431 BC",
+   "title": "Peloponnesian War",
+   "description": "Athens and Sparta begin a 27-year war.",
+   "countries": [
+    "GR"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Peloponnesian%20War"
+  },
+  {
+   "id": "ev-bc399-socrates-executed",
+   "year": -399,
+   "year_label": "399 BC",
+   "title": "Socrates executed",
+   "description": "Athens sentences Socrates to death.",
+   "countries": [
+    "GR"
+   ],
+   "topics": [
+    "philosophy"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Socrates%20executed"
+  },
+  {
+   "id": "ev-bc387-plato-s-academy",
+   "year": -387,
+   "year_label": "387 BC",
+   "title": "Plato's Academy",
+   "description": "Plato founds the Academy in Athens.",
+   "countries": [
+    "GR"
+   ],
+   "topics": [
+    "philosophy"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Plato%27s%20Academy"
+  },
+  {
+   "id": "ev-bc334-alexander-invades-persia",
+   "year": -334,
+   "year_label": "334 BC",
+   "title": "Alexander invades Persia",
+   "description": "Alexander the Great begins his conquest of the Persian Empire.",
+   "countries": [
+    "GR",
+    "IR"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Alexander%20invades%20Persia"
+  },
+  {
+   "id": "ev-bc323-alexander-dies",
+   "year": -323,
+   "year_label": "323 BC",
+   "title": "Alexander dies",
+   "description": "Alexander dies in Babylon at 32; his empire splits.",
+   "countries": [
+    "IQ",
+    "GR"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Alexander%20dies"
+  },
+  {
+   "id": "ev-bc322-maurya-empire",
+   "year": -322,
+   "year_label": "322 BC",
+   "title": "Maurya Empire",
+   "description": "Chandragupta Maurya founds India's first large empire.",
+   "countries": [
+    "IN"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Maurya%20Empire"
+  },
+  {
+   "id": "ev-bc268-ashoka-s-reign",
+   "year": -268,
+   "year_label": "268 BC",
+   "title": "Ashoka's reign",
+   "description": "Emperor Ashoka rules India and spreads Buddhism.",
+   "countries": [
+    "IN"
+   ],
+   "topics": [
+    "religions",
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Ashoka%27s%20reign"
+  },
+  {
+   "id": "ev-bc240-eratosthenes-measures-earth",
+   "year": -240,
+   "year_label": "240 BC",
+   "title": "Eratosthenes measures Earth",
+   "description": "He estimates Earth's circumference accurately.",
+   "countries": [
+    "EG"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Eratosthenes%20measures%20Earth"
+  },
+  {
+   "id": "ev-bc221-china-unified",
+   "year": -221,
+   "year_label": "221 BC",
+   "title": "China unified",
+   "description": "Qin Shi Huang becomes China's first emperor.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=China%20unified"
+  },
+  {
+   "id": "ev-bc218-hannibal-crosses-the-alps",
+   "year": -218,
+   "year_label": "218 BC",
+   "title": "Hannibal crosses the Alps",
+   "description": "Carthage's general invades Italy with elephants.",
+   "countries": [
+    "TN",
+    "IT"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Hannibal%20crosses%20the%20Alps"
+  },
+  {
+   "id": "ev-bc206-han-dynasty",
+   "year": -206,
+   "year_label": "206 BC",
+   "title": "Han dynasty",
+   "description": "The Han dynasty begins its 400-year rule.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Han%20dynasty"
+  },
+  {
+   "id": "ev-bc146-carthage-destroyed",
+   "year": -146,
+   "year_label": "146 BC",
+   "title": "Carthage destroyed",
+   "description": "Rome destroys Carthage and Corinth.",
+   "countries": [
+    "TN",
+    "GR"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Carthage%20destroyed"
+  },
+  {
+   "id": "ev-bc130-silk-road-opens",
+   "year": -130,
+   "year_label": "130 BC",
+   "title": "Silk Road opens",
+   "description": "Han China's contacts with Central Asia open the Silk Road.",
+   "countries": [
+    "CN",
+    "UZ"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "classical",
+   "approximate": true,
+   "confidence": "check",
+   "source": "https://en.wikipedia.org/w/index.php?search=Silk%20Road%20opens"
+  },
+  {
+   "id": "ev-bc44-julius-caesar-assassinated",
+   "year": -44,
+   "year_label": "44 BC",
+   "title": "Julius Caesar assassinated",
+   "description": "Caesar is killed in the Roman Senate on the Ides of March.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Julius%20Caesar%20assassinated"
+  },
+  {
+   "id": "ev-bc31-battle-of-actium",
+   "year": -31,
+   "year_label": "31 BC",
+   "title": "Battle of Actium",
+   "description": "Octavian defeats Antony and Cleopatra.",
+   "countries": [
+    "IT",
+    "EG"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Battle%20of%20Actium"
+  },
+  {
+   "id": "ev-bc27-roman-empire-begins",
+   "year": -27,
+   "year_label": "27 BC",
+   "title": "Roman Empire begins",
+   "description": "Octavian becomes Augustus, the first emperor.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Roman%20Empire%20begins"
+  },
+  {
+   "id": "ev-bc4-jesus-born",
+   "year": -4,
+   "year_label": "4 BC",
+   "title": "Jesus born",
+   "description": "Jesus of Nazareth is born, probably around 6–4 BC.",
+   "countries": [
+    "IL"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "classical",
+   "approximate": true,
+   "confidence": "check",
+   "source": "https://en.wikipedia.org/w/index.php?search=Jesus%20born"
+  },
+  {
+   "id": "ev-30-crucifixion-of-jesus",
+   "year": 30,
+   "year_label": "30 AD",
+   "title": "Crucifixion of Jesus",
+   "description": "Jesus is crucified in Jerusalem around 30–33 AD.",
+   "countries": [
+    "IL"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "classical",
+   "approximate": true,
+   "confidence": "check",
+   "source": "https://en.wikipedia.org/w/index.php?search=Crucifixion%20of%20Jesus"
+  },
+  {
+   "id": "ev-70-temple-destroyed",
+   "year": 70,
+   "year_label": "70 AD",
+   "title": "Temple destroyed",
+   "description": "Rome destroys the Second Temple in Jerusalem.",
+   "countries": [
+    "IL"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Temple%20destroyed"
+  },
+  {
+   "id": "ev-79-vesuvius-buries-pompeii",
+   "year": 79,
+   "year_label": "79 AD",
+   "title": "Vesuvius buries Pompeii",
+   "description": "An eruption buries Pompeii and Herculaneum.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Vesuvius%20buries%20Pompeii"
+  },
+  {
+   "id": "ev-105-paper",
+   "year": 105,
+   "year_label": "105 AD",
+   "title": "Paper",
+   "description": "Cai Lun refines paper-making in Han China.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Paper"
+  },
+  {
+   "id": "ev-117-roman-empire-at-its-height",
+   "year": 117,
+   "year_label": "117 AD",
+   "title": "Roman Empire at its height",
+   "description": "Under Trajan, Rome reaches its greatest extent.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Roman%20Empire%20at%20its%20height"
+  },
+  {
+   "id": "ev-220-han-dynasty-falls",
+   "year": 220,
+   "year_label": "220 AD",
+   "title": "Han dynasty falls",
+   "description": "China splits into the Three Kingdoms.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Han%20dynasty%20falls"
+  },
+  {
+   "id": "ev-250-maya-classic-period",
+   "year": 250,
+   "year_label": "250 AD",
+   "title": "Maya Classic period",
+   "description": "Maya cities like Tikal flourish.",
+   "countries": [
+    "GT",
+    "MX"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "classical",
+   "approximate": true,
+   "confidence": "check",
+   "source": "https://en.wikipedia.org/w/index.php?search=Maya%20Classic%20period"
+  },
+  {
+   "id": "ev-301-armenia-adopts-christianity",
+   "year": 301,
+   "year_label": "301 AD",
+   "title": "Armenia adopts Christianity",
+   "description": "The first state to make Christianity official.",
+   "countries": [
+    "AM"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Armenia%20adopts%20Christianity"
+  },
+  {
+   "id": "ev-313-edict-of-milan",
+   "year": 313,
+   "year_label": "313 AD",
+   "title": "Edict of Milan",
+   "description": "Constantine legalises Christianity in the Roman Empire.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Edict%20of%20Milan"
+  },
+  {
+   "id": "ev-330-constantinople-founded",
+   "year": 330,
+   "year_label": "330 AD",
+   "title": "Constantinople founded",
+   "description": "Constantine makes Byzantium his new capital.",
+   "countries": [
+    "TR"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Constantinople%20founded"
+  },
+  {
+   "id": "ev-380-christianity-rome-s-state-religion",
+   "year": 380,
+   "year_label": "380 AD",
+   "title": "Christianity Rome's state religion",
+   "description": "Theodosius makes Christianity official.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Christianity%20Rome%27s%20state%20religion"
+  },
+  {
+   "id": "ev-410-rome-sacked",
+   "year": 410,
+   "year_label": "410 AD",
+   "title": "Rome sacked",
+   "description": "The Visigoths sack Rome.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Rome%20sacked"
+  },
+  {
+   "id": "ev-476-western-roman-empire-falls",
+   "year": 476,
+   "year_label": "476 AD",
+   "title": "Western Roman Empire falls",
+   "description": "The last western emperor is deposed.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "empires",
+    "world-history"
+   ],
+   "era": "classical",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Western%20Roman%20Empire%20falls"
+  },
+  {
+   "id": "ev-527-justinian",
+   "year": 527,
+   "year_label": "527 AD",
+   "title": "Justinian",
+   "description": "Justinian rules Byzantium and builds the Hagia Sophia.",
+   "countries": [
+    "TR"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Justinian"
+  },
+  {
+   "id": "ev-570-muhammad-born",
+   "year": 570,
+   "year_label": "570 AD",
+   "title": "Muhammad born",
+   "description": "The Prophet Muhammad is born in Mecca.",
+   "countries": [
+    "SA"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Muhammad%20born"
+  },
+  {
+   "id": "ev-610-first-revelation",
+   "year": 610,
+   "year_label": "610 AD",
+   "title": "First revelation",
+   "description": "Muhammad receives his first revelation, Islamic tradition says.",
+   "countries": [
+    "SA"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=First%20revelation"
+  },
+  {
+   "id": "ev-618-tang-dynasty",
+   "year": 618,
+   "year_label": "618 AD",
+   "title": "Tang dynasty",
+   "description": "China's cosmopolitan golden age begins.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Tang%20dynasty"
+  },
+  {
+   "id": "ev-622-the-hijra",
+   "year": 622,
+   "year_label": "622 AD",
+   "title": "The Hijra",
+   "description": "Muhammad moves to Medina; year 1 of the Islamic calendar.",
+   "countries": [
+    "SA"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=The%20Hijra"
+  },
+  {
+   "id": "ev-632-muhammad-dies",
+   "year": 632,
+   "year_label": "632 AD",
+   "title": "Muhammad dies",
+   "description": "The caliphate begins.",
+   "countries": [
+    "SA"
+   ],
+   "topics": [
+    "religions",
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Muhammad%20dies"
+  },
+  {
+   "id": "ev-711-muslims-enter-spain",
+   "year": 711,
+   "year_label": "711 AD",
+   "title": "Muslims enter Spain",
+   "description": "Umayyad forces conquer most of Iberia.",
+   "countries": [
+    "ES",
+    "MA"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Muslims%20enter%20Spain"
+  },
+  {
+   "id": "ev-732-battle-of-tours",
+   "year": 732,
+   "year_label": "732 AD",
+   "title": "Battle of Tours",
+   "description": "Franks halt Umayyad expansion in France.",
+   "countries": [
+    "FR"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Battle%20of%20Tours"
+  },
+  {
+   "id": "ev-762-baghdad-founded",
+   "year": 762,
+   "year_label": "762 AD",
+   "title": "Baghdad founded",
+   "description": "The Abbasids found Baghdad as their capital.",
+   "countries": [
+    "IQ"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Baghdad%20founded"
+  },
+  {
+   "id": "ev-793-viking-raids-begin",
+   "year": 793,
+   "year_label": "793 AD",
+   "title": "Viking raids begin",
+   "description": "Vikings raid Lindisfarne in England.",
+   "countries": [
+    "GB",
+    "NO",
+    "DK"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Viking%20raids%20begin"
+  },
+  {
+   "id": "ev-800-charlemagne-crowned",
+   "year": 800,
+   "year_label": "800 AD",
+   "title": "Charlemagne crowned",
+   "description": "The pope crowns Charlemagne emperor.",
+   "countries": [
+    "FR",
+    "DE"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Charlemagne%20crowned"
+  },
+  {
+   "id": "ev-859-al-qarawiyyin-founded",
+   "year": 859,
+   "year_label": "859 AD",
+   "title": "Al-Qarawiyyin founded",
+   "description": "Fatima al-Fihri founds a mosque and school in Fez, often called the oldest university.",
+   "countries": [
+    "MA"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Al-Qarawiyyin%20founded"
+  },
+  {
+   "id": "ev-868-diamond-sutra-printed",
+   "year": 868,
+   "year_label": "868 AD",
+   "title": "Diamond Sutra printed",
+   "description": "The oldest dated printed book is made in China.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Diamond%20Sutra%20printed"
+  },
+  {
+   "id": "ev-930-althing-founded",
+   "year": 930,
+   "year_label": "930 AD",
+   "title": "Althing founded",
+   "description": "Iceland's parliament meets for the first time.",
+   "countries": [
+    "IS"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Althing%20founded"
+  },
+  {
+   "id": "ev-988-kievan-rus-converts",
+   "year": 988,
+   "year_label": "988 AD",
+   "title": "Kievan Rus' converts",
+   "description": "Vladimir the Great adopts Orthodox Christianity.",
+   "countries": [
+    "UA",
+    "RU"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Kievan%20Rus%27%20converts"
+  },
+  {
+   "id": "ev-1000-vikings-in-america",
+   "year": 1000,
+   "year_label": "1000",
+   "title": "Vikings in America",
+   "description": "Leif Erikson reaches North America.",
+   "countries": [
+    "CA"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Vikings%20in%20America"
+  },
+  {
+   "id": "ev-1054-great-schism",
+   "year": 1054,
+   "year_label": "1054",
+   "title": "Great Schism",
+   "description": "Christianity splits into Catholic and Orthodox churches.",
+   "countries": [
+    "IT",
+    "TR"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Great%20Schism"
+  },
+  {
+   "id": "ev-1066-norman-conquest",
+   "year": 1066,
+   "year_label": "1066",
+   "title": "Norman Conquest",
+   "description": "William of Normandy conquers England.",
+   "countries": [
+    "GB",
+    "FR"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Norman%20Conquest"
+  },
+  {
+   "id": "ev-1088-university-of-bologna",
+   "year": 1088,
+   "year_label": "1088",
+   "title": "University of Bologna",
+   "description": "The oldest university in the Western world is founded.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=University%20of%20Bologna"
+  },
+  {
+   "id": "ev-1096-first-crusade",
+   "year": 1096,
+   "year_label": "1096",
+   "title": "First Crusade",
+   "description": "European Christians launch crusades to the Holy Land.",
+   "countries": [
+    "IL"
+   ],
+   "topics": [
+    "wars",
+    "religions"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=First%20Crusade"
+  },
+  {
+   "id": "ev-1150-angkor-wat-completed",
+   "year": 1150,
+   "year_label": "1150",
+   "title": "Angkor Wat completed",
+   "description": "The Khmer Empire finishes Angkor Wat.",
+   "countries": [
+    "KH"
+   ],
+   "topics": [
+    "art-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Angkor%20Wat%20completed"
+  },
+  {
+   "id": "ev-1192-shogunate-in-japan",
+   "year": 1192,
+   "year_label": "1192",
+   "title": "Shogunate in Japan",
+   "description": "Minamoto no Yoritomo becomes shogun.",
+   "countries": [
+    "JP"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Shogunate%20in%20Japan"
+  },
+  {
+   "id": "ev-1206-genghis-khan",
+   "year": 1206,
+   "year_label": "1206",
+   "title": "Genghis Khan",
+   "description": "Temüjin becomes Genghis Khan and begins the Mongol Empire.",
+   "countries": [
+    "MN"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Genghis%20Khan"
+  },
+  {
+   "id": "ev-1215-magna-carta",
+   "year": 1215,
+   "year_label": "1215",
+   "title": "Magna Carta",
+   "description": "King John agrees to limit royal power.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Magna%20Carta"
+  },
+  {
+   "id": "ev-1235-mali-empire",
+   "year": 1235,
+   "year_label": "1235",
+   "title": "Mali Empire",
+   "description": "Sundiata Keita founds the Mali Empire.",
+   "countries": [
+    "ML"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Mali%20Empire"
+  },
+  {
+   "id": "ev-1258-baghdad-sacked",
+   "year": 1258,
+   "year_label": "1258",
+   "title": "Baghdad sacked",
+   "description": "Mongols destroy Baghdad, ending the Abbasid golden age.",
+   "countries": [
+    "IQ"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Baghdad%20sacked"
+  },
+  {
+   "id": "ev-1271-marco-polo-travels",
+   "year": 1271,
+   "year_label": "1271",
+   "title": "Marco Polo travels",
+   "description": "Marco Polo sets out for China.",
+   "countries": [
+    "IT",
+    "CN"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Marco%20Polo%20travels"
+  },
+  {
+   "id": "ev-1279-yuan-dynasty",
+   "year": 1279,
+   "year_label": "1279",
+   "title": "Yuan dynasty",
+   "description": "Kublai Khan completes the Mongol conquest of China.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Yuan%20dynasty"
+  },
+  {
+   "id": "ev-1299-ottoman-empire-founded",
+   "year": 1299,
+   "year_label": "1299",
+   "title": "Ottoman Empire founded",
+   "description": "Osman I founds the Ottoman state.",
+   "countries": [
+    "TR"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Ottoman%20Empire%20founded"
+  },
+  {
+   "id": "ev-1324-mansa-musa-s-pilgrimage",
+   "year": 1324,
+   "year_label": "1324",
+   "title": "Mansa Musa's pilgrimage",
+   "description": "Mali's king spends so much gold in Cairo that prices fall.",
+   "countries": [
+    "ML",
+    "EG"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Mansa%20Musa%27s%20pilgrimage"
+  },
+  {
+   "id": "ev-1325-tenochtitlan-founded",
+   "year": 1325,
+   "year_label": "1325",
+   "title": "Tenochtitlan founded",
+   "description": "The Aztecs found their capital on a lake island.",
+   "countries": [
+    "MX"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Tenochtitlan%20founded"
+  },
+  {
+   "id": "ev-1337-hundred-years-war",
+   "year": 1337,
+   "year_label": "1337",
+   "title": "Hundred Years' War",
+   "description": "England and France begin a long war.",
+   "countries": [
+    "GB",
+    "FR"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Hundred%20Years%27%20War"
+  },
+  {
+   "id": "ev-1347-black-death",
+   "year": 1347,
+   "year_label": "1347",
+   "title": "Black Death",
+   "description": "Plague reaches Europe and kills a third to half of the population.",
+   "countries": [],
+   "topics": [
+    "world-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Black%20Death"
+  },
+  {
+   "id": "ev-1368-ming-dynasty",
+   "year": 1368,
+   "year_label": "1368",
+   "title": "Ming dynasty",
+   "description": "The Ming drive out the Mongols from China.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Ming%20dynasty"
+  },
+  {
+   "id": "ev-1405-zheng-he-s-voyages",
+   "year": 1405,
+   "year_label": "1405",
+   "title": "Zheng He's voyages",
+   "description": "China's treasure fleets sail to Africa.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Zheng%20He%27s%20voyages"
+  },
+  {
+   "id": "ev-1415-linear-perspective",
+   "year": 1415,
+   "year_label": "1415",
+   "title": "Linear perspective",
+   "description": "Brunelleschi demonstrates linear perspective in Florence.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "art-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Linear%20perspective"
+  },
+  {
+   "id": "ev-1440-printing-press",
+   "year": 1440,
+   "year_label": "1440",
+   "title": "Printing press",
+   "description": "Gutenberg develops movable-type printing.",
+   "countries": [
+    "DE"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Printing%20press"
+  },
+  {
+   "id": "ev-1443-hangul-created",
+   "year": 1443,
+   "year_label": "1443",
+   "title": "Hangul created",
+   "description": "King Sejong creates the Korean alphabet.",
+   "countries": [
+    "KR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "medieval",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Hangul%20created"
+  },
+  {
+   "id": "ev-1453-fall-of-constantinople",
+   "year": 1453,
+   "year_label": "1453",
+   "title": "Fall of Constantinople",
+   "description": "The Ottomans capture Constantinople.",
+   "countries": [
+    "TR"
+   ],
+   "topics": [
+    "empires",
+    "wars"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Fall%20of%20Constantinople"
+  },
+  {
+   "id": "ev-1469-guru-nanak-born",
+   "year": 1469,
+   "year_label": "1469",
+   "title": "Guru Nanak born",
+   "description": "The founder of Sikhism is born.",
+   "countries": [
+    "PK"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Guru%20Nanak%20born"
+  },
+  {
+   "id": "ev-1492-columbus-reaches-the-americas",
+   "year": 1492,
+   "year_label": "1492",
+   "title": "Columbus reaches the Americas",
+   "description": "Columbus lands in the Bahamas; Granada falls to Spain.",
+   "countries": [
+    "BS",
+    "ES"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Columbus%20reaches%20the%20Americas"
+  },
+  {
+   "id": "ev-1494-treaty-of-tordesillas",
+   "year": 1494,
+   "year_label": "1494",
+   "title": "Treaty of Tordesillas",
+   "description": "Spain and Portugal divide the non-European world.",
+   "countries": [
+    "ES",
+    "PT"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Treaty%20of%20Tordesillas"
+  },
+  {
+   "id": "ev-1498-da-gama-reaches-india",
+   "year": 1498,
+   "year_label": "1498",
+   "title": "Da Gama reaches India",
+   "description": "Vasco da Gama sails around Africa to India.",
+   "countries": [
+    "PT",
+    "IN"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Da%20Gama%20reaches%20India"
+  },
+  {
+   "id": "ev-1500-cabral-reaches-brazil",
+   "year": 1500,
+   "year_label": "1500",
+   "title": "Cabral reaches Brazil",
+   "description": "Portugal claims Brazil.",
+   "countries": [
+    "BR",
+    "PT"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Cabral%20reaches%20Brazil"
+  },
+  {
+   "id": "ev-1503-mona-lisa-begun",
+   "year": 1503,
+   "year_label": "1503",
+   "title": "Mona Lisa begun",
+   "description": "Leonardo begins the Mona Lisa.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "art-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Mona%20Lisa%20begun"
+  },
+  {
+   "id": "ev-1508-sistine-chapel-ceiling",
+   "year": 1508,
+   "year_label": "1508",
+   "title": "Sistine Chapel ceiling",
+   "description": "Michelangelo begins painting it.",
+   "countries": [
+    "VA"
+   ],
+   "topics": [
+    "art-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Sistine%20Chapel%20ceiling"
+  },
+  {
+   "id": "ev-1517-reformation",
+   "year": 1517,
+   "year_label": "1517",
+   "title": "Reformation",
+   "description": "Martin Luther posts his 95 Theses.",
+   "countries": [
+    "DE"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Reformation"
+  },
+  {
+   "id": "ev-1519-magellan-s-voyage",
+   "year": 1519,
+   "year_label": "1519",
+   "title": "Magellan's voyage",
+   "description": "Magellan's expedition begins the first circumnavigation.",
+   "countries": [
+    "PT",
+    "ES"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Magellan%27s%20voyage"
+  },
+  {
+   "id": "ev-1521-aztec-empire-falls",
+   "year": 1521,
+   "year_label": "1521",
+   "title": "Aztec Empire falls",
+   "description": "Cortés captures Tenochtitlan.",
+   "countries": [
+    "MX",
+    "ES"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Aztec%20Empire%20falls"
+  },
+  {
+   "id": "ev-1526-mughal-empire",
+   "year": 1526,
+   "year_label": "1526",
+   "title": "Mughal Empire",
+   "description": "Babur founds the Mughal Empire.",
+   "countries": [
+    "IN"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Mughal%20Empire"
+  },
+  {
+   "id": "ev-1532-inca-conquest",
+   "year": 1532,
+   "year_label": "1532",
+   "title": "Inca conquest",
+   "description": "Pizarro captures Atahualpa.",
+   "countries": [
+    "PE",
+    "ES"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Inca%20conquest"
+  },
+  {
+   "id": "ev-1543-copernicus",
+   "year": 1543,
+   "year_label": "1543",
+   "title": "Copernicus",
+   "description": "Copernicus publishes his Sun-centered model.",
+   "countries": [
+    "PL"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Copernicus"
+  },
+  {
+   "id": "ev-1588-spanish-armada",
+   "year": 1588,
+   "year_label": "1588",
+   "title": "Spanish Armada",
+   "description": "England defeats the Spanish Armada.",
+   "countries": [
+    "GB",
+    "ES"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Spanish%20Armada"
+  },
+  {
+   "id": "ev-1600-east-india-company",
+   "year": 1600,
+   "year_label": "1600",
+   "title": "East India Company",
+   "description": "Britain charters the East India Company.",
+   "countries": [
+    "GB",
+    "IN"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=East%20India%20Company"
+  },
+  {
+   "id": "ev-1603-tokugawa-shogunate",
+   "year": 1603,
+   "year_label": "1603",
+   "title": "Tokugawa shogunate",
+   "description": "Japan enters 250 years of peace.",
+   "countries": [
+    "JP"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Tokugawa%20shogunate"
+  },
+  {
+   "id": "ev-1607-jamestown",
+   "year": 1607,
+   "year_label": "1607",
+   "title": "Jamestown",
+   "description": "England's first permanent American colony.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Jamestown"
+  },
+  {
+   "id": "ev-1609-galileo-s-telescope",
+   "year": 1609,
+   "year_label": "1609",
+   "title": "Galileo's telescope",
+   "description": "Galileo turns a telescope to the sky.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Galileo%27s%20telescope"
+  },
+  {
+   "id": "ev-1618-thirty-years-war",
+   "year": 1618,
+   "year_label": "1618",
+   "title": "Thirty Years' War",
+   "description": "A devastating war begins in Central Europe.",
+   "countries": [
+    "DE"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Thirty%20Years%27%20War"
+  },
+  {
+   "id": "ev-1619-enslaved-africans-in-virginia",
+   "year": 1619,
+   "year_label": "1619",
+   "title": "Enslaved Africans in Virginia",
+   "description": "The first enslaved Africans arrive in English Virginia.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Enslaved%20Africans%20in%20Virginia"
+  },
+  {
+   "id": "ev-1632-taj-mahal-begun",
+   "year": 1632,
+   "year_label": "1632",
+   "title": "Taj Mahal begun",
+   "description": "Shah Jahan begins the Taj Mahal.",
+   "countries": [
+    "IN"
+   ],
+   "topics": [
+    "art-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Taj%20Mahal%20begun"
+  },
+  {
+   "id": "ev-1637-tulip-mania",
+   "year": 1637,
+   "year_label": "1637",
+   "title": "Tulip mania",
+   "description": "The Dutch tulip bubble collapses.",
+   "countries": [
+    "NL"
+   ],
+   "topics": [
+    "economics"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Tulip%20mania"
+  },
+  {
+   "id": "ev-1642-english-civil-war",
+   "year": 1642,
+   "year_label": "1642",
+   "title": "English Civil War",
+   "description": "Parliament fights the king.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=English%20Civil%20War"
+  },
+  {
+   "id": "ev-1644-qing-dynasty",
+   "year": 1644,
+   "year_label": "1644",
+   "title": "Qing dynasty",
+   "description": "The Manchu Qing take Beijing.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Qing%20dynasty"
+  },
+  {
+   "id": "ev-1648-peace-of-westphalia",
+   "year": 1648,
+   "year_label": "1648",
+   "title": "Peace of Westphalia",
+   "description": "Ends the Thirty Years' War; birth of state sovereignty.",
+   "countries": [
+    "DE",
+    "NL"
+   ],
+   "topics": [
+    "wars",
+    "international-organizations"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Peace%20of%20Westphalia"
+  },
+  {
+   "id": "ev-1687-newton-s-principia",
+   "year": 1687,
+   "year_label": "1687",
+   "title": "Newton's Principia",
+   "description": "Newton publishes laws of motion and gravity.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Newton%27s%20Principia"
+  },
+  {
+   "id": "ev-1688-glorious-revolution",
+   "year": 1688,
+   "year_label": "1688",
+   "title": "Glorious Revolution",
+   "description": "Parliament becomes supreme in England.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Glorious%20Revolution"
+  },
+  {
+   "id": "ev-1707-great-britain-formed",
+   "year": 1707,
+   "year_label": "1707",
+   "title": "Great Britain formed",
+   "description": "England and Scotland unite.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Great%20Britain%20formed"
+  },
+  {
+   "id": "ev-1712-steam-engine",
+   "year": 1712,
+   "year_label": "1712",
+   "title": "Steam engine",
+   "description": "Newcomen builds a working steam engine.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Steam%20engine"
+  },
+  {
+   "id": "ev-1721-bach-s-brandenburg-concertos",
+   "year": 1721,
+   "year_label": "1721",
+   "title": "Bach's Brandenburg Concertos",
+   "description": "Bach presents his Brandenburg Concertos.",
+   "countries": [
+    "DE"
+   ],
+   "topics": [
+    "music-history"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Bach%27s%20Brandenburg%20Concertos"
+  },
+  {
+   "id": "ev-1740-frederick-the-great",
+   "year": 1740,
+   "year_label": "1740",
+   "title": "Frederick the Great",
+   "description": "Prussia rises.",
+   "countries": [
+    "DE"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "early-modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Frederick%20the%20Great"
+  },
+  {
+   "id": "ev-1755-lisbon-earthquake",
+   "year": 1755,
+   "year_label": "1755",
+   "title": "Lisbon earthquake",
+   "description": "An earthquake and tsunami destroy Lisbon.",
+   "countries": [
+    "PT"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Lisbon%20earthquake"
+  },
+  {
+   "id": "ev-1756-seven-years-war",
+   "year": 1756,
+   "year_label": "1756",
+   "title": "Seven Years' War",
+   "description": "A global war between Britain and France.",
+   "countries": [
+    "GB",
+    "FR"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Seven%20Years%27%20War"
+  },
+  {
+   "id": "ev-1760-industrial-revolution",
+   "year": 1760,
+   "year_label": "1760",
+   "title": "Industrial Revolution",
+   "description": "Factories and steam begin to transform Britain.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "economics",
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Industrial%20Revolution"
+  },
+  {
+   "id": "ev-1762-rousseau-s-social-contract",
+   "year": 1762,
+   "year_label": "1762",
+   "title": "Rousseau's Social Contract",
+   "description": "Rousseau publishes \"The Social Contract\".",
+   "countries": [
+    "FR"
+   ],
+   "topics": [
+    "philosophy"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Rousseau%27s%20Social%20Contract"
+  },
+  {
+   "id": "ev-1769-watt-s-steam-engine",
+   "year": 1769,
+   "year_label": "1769",
+   "title": "Watt's steam engine",
+   "description": "James Watt patents an improved steam engine.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Watt%27s%20steam%20engine"
+  },
+  {
+   "id": "ev-1776-us-declaration-of-independence",
+   "year": 1776,
+   "year_label": "1776",
+   "title": "US Declaration of Independence",
+   "description": "Thirteen colonies declare independence.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=US%20Declaration%20of%20Independence"
+  },
+  {
+   "id": "ev-1776-wealth-of-nations",
+   "year": 1776,
+   "year_label": "1776",
+   "title": "Wealth of Nations",
+   "description": "Adam Smith publishes his economics classic.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "economics"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Wealth%20of%20Nations"
+  },
+  {
+   "id": "ev-1781-kant-s-critique",
+   "year": 1781,
+   "year_label": "1781",
+   "title": "Kant's Critique",
+   "description": "Kant publishes the Critique of Pure Reason.",
+   "countries": [
+    "DE"
+   ],
+   "topics": [
+    "philosophy"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Kant%27s%20Critique"
+  },
+  {
+   "id": "ev-1788-first-fleet-in-australia",
+   "year": 1788,
+   "year_label": "1788",
+   "title": "First Fleet in Australia",
+   "description": "Britain founds a penal colony at Sydney.",
+   "countries": [
+    "AU"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=First%20Fleet%20in%20Australia"
+  },
+  {
+   "id": "ev-1789-french-revolution",
+   "year": 1789,
+   "year_label": "1789",
+   "title": "French Revolution",
+   "description": "The Bastille is stormed.",
+   "countries": [
+    "FR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=French%20Revolution"
+  },
+  {
+   "id": "ev-1791-haitian-revolution",
+   "year": 1791,
+   "year_label": "1791",
+   "title": "Haitian Revolution",
+   "description": "Enslaved people rise up in Saint-Domingue.",
+   "countries": [
+    "HT"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Haitian%20Revolution"
+  },
+  {
+   "id": "ev-1796-smallpox-vaccine",
+   "year": 1796,
+   "year_label": "1796",
+   "title": "Smallpox vaccine",
+   "description": "Edward Jenner tests the first vaccine.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Smallpox%20vaccine"
+  },
+  {
+   "id": "ev-1804-haiti-independent",
+   "year": 1804,
+   "year_label": "1804",
+   "title": "Haiti independent",
+   "description": "Haiti becomes the first Black republic.",
+   "countries": [
+    "HT"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Haiti%20independent"
+  },
+  {
+   "id": "ev-1804-napoleon-crowned",
+   "year": 1804,
+   "year_label": "1804",
+   "title": "Napoleon crowned",
+   "description": "Napoleon becomes emperor of the French.",
+   "countries": [
+    "FR"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Napoleon%20crowned"
+  },
+  {
+   "id": "ev-1807-britain-bans-slave-trade",
+   "year": 1807,
+   "year_label": "1807",
+   "title": "Britain bans slave trade",
+   "description": "Britain abolishes the Atlantic slave trade.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Britain%20bans%20slave%20trade"
+  },
+  {
+   "id": "ev-1810-latin-american-independence",
+   "year": 1810,
+   "year_label": "1810",
+   "title": "Latin American independence",
+   "description": "Wars of independence begin across Spanish America.",
+   "countries": [
+    "MX",
+    "AR",
+    "CO",
+    "VE"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Latin%20American%20independence"
+  },
+  {
+   "id": "ev-1812-napoleon-invades-russia",
+   "year": 1812,
+   "year_label": "1812",
+   "title": "Napoleon invades Russia",
+   "description": "The Grande Armée is destroyed.",
+   "countries": [
+    "RU",
+    "FR"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Napoleon%20invades%20Russia"
+  },
+  {
+   "id": "ev-1815-waterloo",
+   "year": 1815,
+   "year_label": "1815",
+   "title": "Waterloo",
+   "description": "Napoleon is defeated; the Congress of Vienna redraws Europe.",
+   "countries": [
+    "BE",
+    "FR"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Waterloo"
+  },
+  {
+   "id": "ev-1816-argentina-independent",
+   "year": 1816,
+   "year_label": "1816",
+   "title": "Argentina independent",
+   "description": "Argentina declares independence.",
+   "countries": [
+    "AR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Argentina%20independent"
+  },
+  {
+   "id": "ev-1821-mexico-independent",
+   "year": 1821,
+   "year_label": "1821",
+   "title": "Mexico independent",
+   "description": "Mexico wins independence from Spain.",
+   "countries": [
+    "MX"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Mexico%20independent"
+  },
+  {
+   "id": "ev-1822-brazil-independent",
+   "year": 1822,
+   "year_label": "1822",
+   "title": "Brazil independent",
+   "description": "Brazil becomes an independent empire.",
+   "countries": [
+    "BR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Brazil%20independent"
+  },
+  {
+   "id": "ev-1824-beethoven-s-ninth",
+   "year": 1824,
+   "year_label": "1824",
+   "title": "Beethoven's Ninth",
+   "description": "Beethoven premieres his Ninth Symphony.",
+   "countries": [
+    "AT"
+   ],
+   "topics": [
+    "music-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Beethoven%27s%20Ninth"
+  },
+  {
+   "id": "ev-1825-first-public-railway",
+   "year": 1825,
+   "year_label": "1825",
+   "title": "First public railway",
+   "description": "The Stockton and Darlington Railway opens.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=First%20public%20railway"
+  },
+  {
+   "id": "ev-1830-greece-independent",
+   "year": 1830,
+   "year_label": "1830",
+   "title": "Greece independent",
+   "description": "Greece is recognised as independent.",
+   "countries": [
+    "GR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Greece%20independent"
+  },
+  {
+   "id": "ev-1833-slavery-abolished-in-british-empire",
+   "year": 1833,
+   "year_label": "1833",
+   "title": "Slavery abolished in British Empire",
+   "description": "Parliament passes the Slavery Abolition Act.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Slavery%20abolished%20in%20British%20Empire"
+  },
+  {
+   "id": "ev-1839-first-opium-war",
+   "year": 1839,
+   "year_label": "1839",
+   "title": "First Opium War",
+   "description": "Britain fights China over opium.",
+   "countries": [
+    "CN",
+    "GB"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=First%20Opium%20War"
+  },
+  {
+   "id": "ev-1844-telegraph",
+   "year": 1844,
+   "year_label": "1844",
+   "title": "Telegraph",
+   "description": "Morse sends the first long-distance telegraph message.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Telegraph"
+  },
+  {
+   "id": "ev-1848-revolutions-of-1848",
+   "year": 1848,
+   "year_label": "1848",
+   "title": "Revolutions of 1848",
+   "description": "Revolutions sweep Europe; Marx publishes the Communist Manifesto.",
+   "countries": [
+    "FR",
+    "DE"
+   ],
+   "topics": [
+    "philosophy",
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Revolutions%20of%201848"
+  },
+  {
+   "id": "ev-1848-mexican-cession",
+   "year": 1848,
+   "year_label": "1848",
+   "title": "Mexican Cession",
+   "description": "Mexico loses half its territory to the US.",
+   "countries": [
+    "MX",
+    "US"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Mexican%20Cession"
+  },
+  {
+   "id": "ev-1853-japan-opened",
+   "year": 1853,
+   "year_label": "1853",
+   "title": "Japan opened",
+   "description": "US ships force Japan to open to trade.",
+   "countries": [
+    "JP",
+    "US"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Japan%20opened"
+  },
+  {
+   "id": "ev-1857-indian-rebellion",
+   "year": 1857,
+   "year_label": "1857",
+   "title": "Indian Rebellion",
+   "description": "A major uprising leads to direct British rule.",
+   "countries": [
+    "IN"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Indian%20Rebellion"
+  },
+  {
+   "id": "ev-1859-origin-of-species",
+   "year": 1859,
+   "year_label": "1859",
+   "title": "Origin of Species",
+   "description": "Darwin publishes his theory of evolution.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Origin%20of%20Species"
+  },
+  {
+   "id": "ev-1861-italy-unified",
+   "year": 1861,
+   "year_label": "1861",
+   "title": "Italy unified",
+   "description": "The Kingdom of Italy is proclaimed.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Italy%20unified"
+  },
+  {
+   "id": "ev-1861-us-civil-war",
+   "year": 1861,
+   "year_label": "1861",
+   "title": "US Civil War",
+   "description": "The Civil War begins.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=US%20Civil%20War"
+  },
+  {
+   "id": "ev-1865-slavery-abolished-in-us",
+   "year": 1865,
+   "year_label": "1865",
+   "title": "Slavery abolished in US",
+   "description": "The 13th Amendment.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Slavery%20abolished%20in%20US"
+  },
+  {
+   "id": "ev-1867-canada-formed",
+   "year": 1867,
+   "year_label": "1867",
+   "title": "Canada formed",
+   "description": "Canadian Confederation.",
+   "countries": [
+    "CA"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Canada%20formed"
+  },
+  {
+   "id": "ev-1868-meiji-restoration",
+   "year": 1868,
+   "year_label": "1868",
+   "title": "Meiji Restoration",
+   "description": "Japan begins rapid modernisation.",
+   "countries": [
+    "JP"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Meiji%20Restoration"
+  },
+  {
+   "id": "ev-1869-suez-canal-opens",
+   "year": 1869,
+   "year_label": "1869",
+   "title": "Suez Canal opens",
+   "description": "The canal links the Mediterranean and Red Sea.",
+   "countries": [
+    "EG"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Suez%20Canal%20opens"
+  },
+  {
+   "id": "ev-1869-periodic-table",
+   "year": 1869,
+   "year_label": "1869",
+   "title": "Periodic table",
+   "description": "Mendeleev publishes the periodic table.",
+   "countries": [
+    "RU"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Periodic%20table"
+  },
+  {
+   "id": "ev-1871-germany-unified",
+   "year": 1871,
+   "year_label": "1871",
+   "title": "Germany unified",
+   "description": "The German Empire is proclaimed.",
+   "countries": [
+    "DE"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Germany%20unified"
+  },
+  {
+   "id": "ev-1874-first-impressionist-exhibition",
+   "year": 1874,
+   "year_label": "1874",
+   "title": "First Impressionist exhibition",
+   "description": "Monet and friends exhibit in Paris.",
+   "countries": [
+    "FR"
+   ],
+   "topics": [
+    "art-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=First%20Impressionist%20exhibition"
+  },
+  {
+   "id": "ev-1876-telephone",
+   "year": 1876,
+   "year_label": "1876",
+   "title": "Telephone",
+   "description": "Bell patents the telephone.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Telephone"
+  },
+  {
+   "id": "ev-1879-light-bulb",
+   "year": 1879,
+   "year_label": "1879",
+   "title": "Light bulb",
+   "description": "Edison demonstrates a practical light bulb.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Light%20bulb"
+  },
+  {
+   "id": "ev-1884-berlin-conference",
+   "year": 1884,
+   "year_label": "1884",
+   "title": "Berlin Conference",
+   "description": "European powers set rules for dividing Africa.",
+   "countries": [
+    "DE"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Berlin%20Conference"
+  },
+  {
+   "id": "ev-1885-congo-free-state",
+   "year": 1885,
+   "year_label": "1885",
+   "title": "Congo Free State",
+   "description": "Leopold II takes personal control of the Congo.",
+   "countries": [
+    "CD",
+    "BE"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Congo%20Free%20State"
+  },
+  {
+   "id": "ev-1888-brazil-abolishes-slavery",
+   "year": 1888,
+   "year_label": "1888",
+   "title": "Brazil abolishes slavery",
+   "description": "The last country in the Americas to do so.",
+   "countries": [
+    "BR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Brazil%20abolishes%20slavery"
+  },
+  {
+   "id": "ev-1893-women-s-vote-in-new-zealand",
+   "year": 1893,
+   "year_label": "1893",
+   "title": "Women's vote in New Zealand",
+   "description": "The first country to give women the vote.",
+   "countries": [
+    "NZ"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Women%27s%20vote%20in%20New%20Zealand"
+  },
+  {
+   "id": "ev-1895-cinema",
+   "year": 1895,
+   "year_label": "1895",
+   "title": "Cinema",
+   "description": "The Lumière brothers show films in Paris.",
+   "countries": [
+    "FR"
+   ],
+   "topics": [
+    "art-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Cinema"
+  },
+  {
+   "id": "ev-1896-battle-of-adwa",
+   "year": 1896,
+   "year_label": "1896",
+   "title": "Battle of Adwa",
+   "description": "Ethiopia defeats Italy.",
+   "countries": [
+    "ET",
+    "IT"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Battle%20of%20Adwa"
+  },
+  {
+   "id": "ev-1896-modern-olympics",
+   "year": 1896,
+   "year_label": "1896",
+   "title": "Modern Olympics",
+   "description": "The first modern Olympics in Athens.",
+   "countries": [
+    "GR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Modern%20Olympics"
+  },
+  {
+   "id": "ev-1898-spanish-american-war",
+   "year": 1898,
+   "year_label": "1898",
+   "title": "Spanish–American War",
+   "description": "Spain loses Cuba, Puerto Rico and the Philippines.",
+   "countries": [
+    "US",
+    "ES",
+    "CU",
+    "PH"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Spanish%E2%80%93American%20War"
+  },
+  {
+   "id": "ev-1901-australia-federates",
+   "year": 1901,
+   "year_label": "1901",
+   "title": "Australia federates",
+   "description": "The Commonwealth of Australia is formed.",
+   "countries": [
+    "AU"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Australia%20federates"
+  },
+  {
+   "id": "ev-1901-first-nobel-prizes",
+   "year": 1901,
+   "year_label": "1901",
+   "title": "First Nobel Prizes",
+   "description": "The first Nobel Prizes are awarded.",
+   "countries": [
+    "SE"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=First%20Nobel%20Prizes"
+  },
+  {
+   "id": "ev-1903-first-airplane-flight",
+   "year": 1903,
+   "year_label": "1903",
+   "title": "First airplane flight",
+   "description": "The Wright brothers fly at Kitty Hawk.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=First%20airplane%20flight"
+  },
+  {
+   "id": "ev-1905-einstein-s-miracle-year",
+   "year": 1905,
+   "year_label": "1905",
+   "title": "Einstein's miracle year",
+   "description": "Einstein publishes special relativity.",
+   "countries": [
+    "CH",
+    "DE"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Einstein%27s%20miracle%20year"
+  },
+  {
+   "id": "ev-1907-cubism",
+   "year": 1907,
+   "year_label": "1907",
+   "title": "Cubism",
+   "description": "Picasso paints \"Les Demoiselles d'Avignon\".",
+   "countries": [
+    "FR",
+    "ES"
+   ],
+   "topics": [
+    "art-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Cubism"
+  },
+  {
+   "id": "ev-1910-mexican-revolution",
+   "year": 1910,
+   "year_label": "1910",
+   "title": "Mexican Revolution",
+   "description": "A decade of revolution begins.",
+   "countries": [
+    "MX"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Mexican%20Revolution"
+  },
+  {
+   "id": "ev-1911-chinese-revolution",
+   "year": 1911,
+   "year_label": "1911",
+   "title": "Chinese Revolution",
+   "description": "The Qing dynasty is overthrown.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Chinese%20Revolution"
+  },
+  {
+   "id": "ev-1912-titanic-sinks",
+   "year": 1912,
+   "year_label": "1912",
+   "title": "Titanic sinks",
+   "description": "The Titanic sinks on its maiden voyage.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Titanic%20sinks"
+  },
+  {
+   "id": "ev-1914-world-war-i-begins",
+   "year": 1914,
+   "year_label": "1914",
+   "title": "World War I begins",
+   "description": "After Franz Ferdinand's assassination.",
+   "countries": [
+    "BA",
+    "AT",
+    "RS"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=World%20War%20I%20begins"
+  },
+  {
+   "id": "ev-1914-panama-canal-opens",
+   "year": 1914,
+   "year_label": "1914",
+   "title": "Panama Canal opens",
+   "description": "The canal links the Atlantic and Pacific.",
+   "countries": [
+    "PA"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Panama%20Canal%20opens"
+  },
+  {
+   "id": "ev-1915-armenian-genocide",
+   "year": 1915,
+   "year_label": "1915",
+   "title": "Armenian genocide",
+   "description": "Ottoman authorities kill up to 1.5 million Armenians.",
+   "countries": [
+    "AM",
+    "TR"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Armenian%20genocide"
+  },
+  {
+   "id": "ev-1917-russian-revolution",
+   "year": 1917,
+   "year_label": "1917",
+   "title": "Russian Revolution",
+   "description": "The Bolsheviks take power.",
+   "countries": [
+    "RU"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Russian%20Revolution"
+  },
+  {
+   "id": "ev-1918-wwi-ends",
+   "year": 1918,
+   "year_label": "1918",
+   "title": "WWI ends",
+   "description": "Armistice on 11 November.",
+   "countries": [],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=WWI%20ends"
+  },
+  {
+   "id": "ev-1918-spanish-flu",
+   "year": 1918,
+   "year_label": "1918",
+   "title": "Spanish flu",
+   "description": "A pandemic kills perhaps 50 million people.",
+   "countries": [],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Spanish%20flu"
+  },
+  {
+   "id": "ev-1919-treaty-of-versailles",
+   "year": 1919,
+   "year_label": "1919",
+   "title": "Treaty of Versailles",
+   "description": "Peace terms imposed on Germany; League of Nations founded.",
+   "countries": [
+    "FR",
+    "DE"
+   ],
+   "topics": [
+    "wars",
+    "international-organizations"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Treaty%20of%20Versailles"
+  },
+  {
+   "id": "ev-1922-irish-free-state",
+   "year": 1922,
+   "year_label": "1922",
+   "title": "Irish Free State",
+   "description": "Most of Ireland leaves the UK.",
+   "countries": [
+    "IE"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Irish%20Free%20State"
+  },
+  {
+   "id": "ev-1922-soviet-union-formed",
+   "year": 1922,
+   "year_label": "1922",
+   "title": "Soviet Union formed",
+   "description": "The USSR is created.",
+   "countries": [
+    "RU"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Soviet%20Union%20formed"
+  },
+  {
+   "id": "ev-1922-ottoman-empire-ends",
+   "year": 1922,
+   "year_label": "1922",
+   "title": "Ottoman Empire ends",
+   "description": "The sultanate is abolished.",
+   "countries": [
+    "TR"
+   ],
+   "topics": [
+    "empires"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Ottoman%20Empire%20ends"
+  },
+  {
+   "id": "ev-1923-republic-of-turkey",
+   "year": 1923,
+   "year_label": "1923",
+   "title": "Republic of Turkey",
+   "description": "Atatürk founds modern Turkey.",
+   "countries": [
+    "TR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Republic%20of%20Turkey"
+  },
+  {
+   "id": "ev-1928-penicillin",
+   "year": 1928,
+   "year_label": "1928",
+   "title": "Penicillin",
+   "description": "Fleming discovers penicillin.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Penicillin"
+  },
+  {
+   "id": "ev-1929-wall-street-crash",
+   "year": 1929,
+   "year_label": "1929",
+   "title": "Wall Street Crash",
+   "description": "The Great Depression begins.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "economics"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Wall%20Street%20Crash"
+  },
+  {
+   "id": "ev-1932-saudi-arabia-founded",
+   "year": 1932,
+   "year_label": "1932",
+   "title": "Saudi Arabia founded",
+   "description": "Ibn Saud unifies the kingdom.",
+   "countries": [
+    "SA"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Saudi%20Arabia%20founded"
+  },
+  {
+   "id": "ev-1933-hitler-takes-power",
+   "year": 1933,
+   "year_label": "1933",
+   "title": "Hitler takes power",
+   "description": "Hitler becomes German chancellor.",
+   "countries": [
+    "DE"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Hitler%20takes%20power"
+  },
+  {
+   "id": "ev-1936-spanish-civil-war",
+   "year": 1936,
+   "year_label": "1936",
+   "title": "Spanish Civil War",
+   "description": "Franco's rebellion starts a civil war.",
+   "countries": [
+    "ES"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Spanish%20Civil%20War"
+  },
+  {
+   "id": "ev-1937-japan-invades-china",
+   "year": 1937,
+   "year_label": "1937",
+   "title": "Japan invades China",
+   "description": "Full-scale Sino-Japanese War begins.",
+   "countries": [
+    "CN",
+    "JP"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Japan%20invades%20China"
+  },
+  {
+   "id": "ev-1939-world-war-ii-begins",
+   "year": 1939,
+   "year_label": "1939",
+   "title": "World War II begins",
+   "description": "Germany invades Poland.",
+   "countries": [
+    "PL",
+    "DE"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=World%20War%20II%20begins"
+  },
+  {
+   "id": "ev-1941-pearl-harbor",
+   "year": 1941,
+   "year_label": "1941",
+   "title": "Pearl Harbor",
+   "description": "Japan attacks the US.",
+   "countries": [
+    "US",
+    "JP"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Pearl%20Harbor"
+  },
+  {
+   "id": "ev-1942-stalingrad",
+   "year": 1942,
+   "year_label": "1942",
+   "title": "Stalingrad",
+   "description": "A turning point on the Eastern Front begins.",
+   "countries": [
+    "RU"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Stalingrad"
+  },
+  {
+   "id": "ev-1944-d-day",
+   "year": 1944,
+   "year_label": "1944",
+   "title": "D-Day",
+   "description": "Allied forces land in Normandy.",
+   "countries": [
+    "FR"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "modern",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=D-Day"
+  },
+  {
+   "id": "ev-1945-atomic-bombs",
+   "year": 1945,
+   "year_label": "1945",
+   "title": "Atomic bombs",
+   "description": "Hiroshima and Nagasaki are destroyed.",
+   "countries": [
+    "JP"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Atomic%20bombs"
+  },
+  {
+   "id": "ev-1945-united-nations-founded",
+   "year": 1945,
+   "year_label": "1945",
+   "title": "United Nations founded",
+   "description": "The UN Charter comes into force.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=United%20Nations%20founded"
+  },
+  {
+   "id": "ev-1945-wwii-ends",
+   "year": 1945,
+   "year_label": "1945",
+   "title": "WWII ends",
+   "description": "Germany and Japan surrender.",
+   "countries": [],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=WWII%20ends"
+  },
+  {
+   "id": "ev-1947-india-and-pakistan-independent",
+   "year": 1947,
+   "year_label": "1947",
+   "title": "India and Pakistan independent",
+   "description": "Partition of British India.",
+   "countries": [
+    "IN",
+    "PK"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=India%20and%20Pakistan%20independent"
+  },
+  {
+   "id": "ev-1948-israel-founded",
+   "year": 1948,
+   "year_label": "1948",
+   "title": "Israel founded",
+   "description": "The State of Israel is declared.",
+   "countries": [
+    "IL",
+    "PS"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Israel%20founded"
+  },
+  {
+   "id": "ev-1948-universal-declaration-of-human-rights",
+   "year": 1948,
+   "year_label": "1948",
+   "title": "Universal Declaration of Human Rights",
+   "description": "The UN adopts it.",
+   "countries": [],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Universal%20Declaration%20of%20Human%20Rights"
+  },
+  {
+   "id": "ev-1949-people-s-republic-of-china",
+   "year": 1949,
+   "year_label": "1949",
+   "title": "People's Republic of China",
+   "description": "Mao proclaims the PRC.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=People%27s%20Republic%20of%20China"
+  },
+  {
+   "id": "ev-1949-nato-founded",
+   "year": 1949,
+   "year_label": "1949",
+   "title": "NATO founded",
+   "description": "Twelve countries form NATO.",
+   "countries": [
+    "US",
+    "GB",
+    "FR"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=NATO%20founded"
+  },
+  {
+   "id": "ev-1950-korean-war",
+   "year": 1950,
+   "year_label": "1950",
+   "title": "Korean War",
+   "description": "North Korea invades the South.",
+   "countries": [
+    "KR",
+    "KP"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Korean%20War"
+  },
+  {
+   "id": "ev-1953-dna-double-helix",
+   "year": 1953,
+   "year_label": "1953",
+   "title": "DNA double helix",
+   "description": "Watson and Crick describe DNA's structure.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=DNA%20double%20helix"
+  },
+  {
+   "id": "ev-1954-dien-bien-phu",
+   "year": 1954,
+   "year_label": "1954",
+   "title": "Dien Bien Phu",
+   "description": "Vietnam defeats France.",
+   "countries": [
+    "VN",
+    "FR"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Dien%20Bien%20Phu"
+  },
+  {
+   "id": "ev-1955-warsaw-pact",
+   "year": 1955,
+   "year_label": "1955",
+   "title": "Warsaw Pact",
+   "description": "The Soviet bloc forms a military alliance.",
+   "countries": [
+    "RU"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Warsaw%20Pact"
+  },
+  {
+   "id": "ev-1956-suez-crisis",
+   "year": 1956,
+   "year_label": "1956",
+   "title": "Suez Crisis",
+   "description": "Egypt nationalises the canal.",
+   "countries": [
+    "EG",
+    "GB",
+    "FR",
+    "IL"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Suez%20Crisis"
+  },
+  {
+   "id": "ev-1957-ghana-independent",
+   "year": 1957,
+   "year_label": "1957",
+   "title": "Ghana independent",
+   "description": "First sub-Saharan colony to win independence.",
+   "countries": [
+    "GH"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Ghana%20independent"
+  },
+  {
+   "id": "ev-1957-sputnik",
+   "year": 1957,
+   "year_label": "1957",
+   "title": "Sputnik",
+   "description": "The USSR launches the first satellite.",
+   "countries": [
+    "RU"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Sputnik"
+  },
+  {
+   "id": "ev-1957-treaty-of-rome",
+   "year": 1957,
+   "year_label": "1957",
+   "title": "Treaty of Rome",
+   "description": "The European Economic Community is founded.",
+   "countries": [
+    "IT"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Treaty%20of%20Rome"
+  },
+  {
+   "id": "ev-1959-cuban-revolution",
+   "year": 1959,
+   "year_label": "1959",
+   "title": "Cuban Revolution",
+   "description": "Castro takes power.",
+   "countries": [
+    "CU"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Cuban%20Revolution"
+  },
+  {
+   "id": "ev-1960-year-of-africa",
+   "year": 1960,
+   "year_label": "1960",
+   "title": "Year of Africa",
+   "description": "17 African countries become independent.",
+   "countries": [
+    "NG",
+    "CD",
+    "SN"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Year%20of%20Africa"
+  },
+  {
+   "id": "ev-1960-opec-founded",
+   "year": 1960,
+   "year_label": "1960",
+   "title": "OPEC founded",
+   "description": "Oil producers form OPEC in Baghdad.",
+   "countries": [
+    "IQ",
+    "SA",
+    "IR",
+    "KW",
+    "VE"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=OPEC%20founded"
+  },
+  {
+   "id": "ev-1961-gagarin-in-space",
+   "year": 1961,
+   "year_label": "1961",
+   "title": "Gagarin in space",
+   "description": "First human in space.",
+   "countries": [
+    "RU"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Gagarin%20in%20space"
+  },
+  {
+   "id": "ev-1961-berlin-wall-built",
+   "year": 1961,
+   "year_label": "1961",
+   "title": "Berlin Wall built",
+   "description": "East Germany builds the wall.",
+   "countries": [
+    "DE"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Berlin%20Wall%20built"
+  },
+  {
+   "id": "ev-1962-cuban-missile-crisis",
+   "year": 1962,
+   "year_label": "1962",
+   "title": "Cuban Missile Crisis",
+   "description": "The world nears nuclear war.",
+   "countries": [
+    "CU",
+    "US",
+    "RU"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Cuban%20Missile%20Crisis"
+  },
+  {
+   "id": "ev-1963-march-on-washington",
+   "year": 1963,
+   "year_label": "1963",
+   "title": "March on Washington",
+   "description": "Martin Luther King Jr. gives \"I Have a Dream\".",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=March%20on%20Washington"
+  },
+  {
+   "id": "ev-1964-beatles-in-america",
+   "year": 1964,
+   "year_label": "1964",
+   "title": "Beatles in America",
+   "description": "The British Invasion begins.",
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "topics": [
+    "music-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Beatles%20in%20America"
+  },
+  {
+   "id": "ev-1965-singapore-independent",
+   "year": 1965,
+   "year_label": "1965",
+   "title": "Singapore independent",
+   "description": "Singapore leaves Malaysia.",
+   "countries": [
+    "SG"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Singapore%20independent"
+  },
+  {
+   "id": "ev-1966-cultural-revolution",
+   "year": 1966,
+   "year_label": "1966",
+   "title": "Cultural Revolution",
+   "description": "Mao launches the Cultural Revolution.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Cultural%20Revolution"
+  },
+  {
+   "id": "ev-1967-six-day-war",
+   "year": 1967,
+   "year_label": "1967",
+   "title": "Six-Day War",
+   "description": "Israel takes Gaza, the West Bank, Sinai and the Golan.",
+   "countries": [
+    "IL",
+    "EG",
+    "SY",
+    "JO"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Six-Day%20War"
+  },
+  {
+   "id": "ev-1967-asean-founded",
+   "year": 1967,
+   "year_label": "1967",
+   "title": "ASEAN founded",
+   "description": "Five Southeast Asian countries form ASEAN.",
+   "countries": [
+    "ID",
+    "MY",
+    "PH",
+    "SG",
+    "TH"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=ASEAN%20founded"
+  },
+  {
+   "id": "ev-1969-moon-landing",
+   "year": 1969,
+   "year_label": "1969",
+   "title": "Moon landing",
+   "description": "Apollo 11 lands on the Moon.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Moon%20landing"
+  },
+  {
+   "id": "ev-1969-arpanet",
+   "year": 1969,
+   "year_label": "1969",
+   "title": "ARPANET",
+   "description": "The internet's precursor sends its first message.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=ARPANET"
+  },
+  {
+   "id": "ev-1971-bangladesh-independent",
+   "year": 1971,
+   "year_label": "1971",
+   "title": "Bangladesh independent",
+   "description": "After a war with Pakistan.",
+   "countries": [
+    "BD"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Bangladesh%20independent"
+  },
+  {
+   "id": "ev-1973-oil-crisis",
+   "year": 1973,
+   "year_label": "1973",
+   "title": "Oil crisis",
+   "description": "An Arab oil embargo quadruples prices.",
+   "countries": [
+    "SA"
+   ],
+   "topics": [
+    "economics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Oil%20crisis"
+  },
+  {
+   "id": "ev-1973-hip-hop-born",
+   "year": 1973,
+   "year_label": "1973",
+   "title": "Hip hop born",
+   "description": "DJ Kool Herc's party in the Bronx.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "music-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Hip%20hop%20born"
+  },
+  {
+   "id": "ev-1975-vietnam-war-ends",
+   "year": 1975,
+   "year_label": "1975",
+   "title": "Vietnam War ends",
+   "description": "Saigon falls.",
+   "countries": [
+    "VN"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Vietnam%20War%20ends"
+  },
+  {
+   "id": "ev-1975-khmer-rouge",
+   "year": 1975,
+   "year_label": "1975",
+   "title": "Khmer Rouge",
+   "description": "The Khmer Rouge take Cambodia.",
+   "countries": [
+    "KH"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Khmer%20Rouge"
+  },
+  {
+   "id": "ev-1978-china-s-reforms",
+   "year": 1978,
+   "year_label": "1978",
+   "title": "China's reforms",
+   "description": "Deng Xiaoping begins economic reforms.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "economics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=China%27s%20reforms"
+  },
+  {
+   "id": "ev-1979-iranian-revolution",
+   "year": 1979,
+   "year_label": "1979",
+   "title": "Iranian Revolution",
+   "description": "The Shah falls.",
+   "countries": [
+    "IR"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Iranian%20Revolution"
+  },
+  {
+   "id": "ev-1979-soviet-invasion-of-afghanistan",
+   "year": 1979,
+   "year_label": "1979",
+   "title": "Soviet invasion of Afghanistan",
+   "description": "A ten-year war begins.",
+   "countries": [
+    "AF",
+    "RU"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Soviet%20invasion%20of%20Afghanistan"
+  },
+  {
+   "id": "ev-1980-iran-iraq-war",
+   "year": 1980,
+   "year_label": "1980",
+   "title": "Iran–Iraq War",
+   "description": "An eight-year war begins.",
+   "countries": [
+    "IR",
+    "IQ"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Iran%E2%80%93Iraq%20War"
+  },
+  {
+   "id": "ev-1981-mtv-launches",
+   "year": 1981,
+   "year_label": "1981",
+   "title": "MTV launches",
+   "description": "Music television begins.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "music-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=MTV%20launches"
+  },
+  {
+   "id": "ev-1986-chernobyl",
+   "year": 1986,
+   "year_label": "1986",
+   "title": "Chernobyl",
+   "description": "A nuclear disaster in Ukraine.",
+   "countries": [
+    "UA"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Chernobyl"
+  },
+  {
+   "id": "ev-1989-fall-of-the-berlin-wall",
+   "year": 1989,
+   "year_label": "1989",
+   "title": "Fall of the Berlin Wall",
+   "description": "Communism collapses in Eastern Europe.",
+   "countries": [
+    "DE"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Fall%20of%20the%20Berlin%20Wall"
+  },
+  {
+   "id": "ev-1989-tiananmen-square",
+   "year": 1989,
+   "year_label": "1989",
+   "title": "Tiananmen Square",
+   "description": "Protests in Beijing are crushed.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Tiananmen%20Square"
+  },
+  {
+   "id": "ev-1990-german-reunification",
+   "year": 1990,
+   "year_label": "1990",
+   "title": "German reunification",
+   "description": "East and West Germany reunite.",
+   "countries": [
+    "DE"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=German%20reunification"
+  },
+  {
+   "id": "ev-1991-soviet-union-dissolves",
+   "year": 1991,
+   "year_label": "1991",
+   "title": "Soviet Union dissolves",
+   "description": "Fifteen countries emerge.",
+   "countries": [
+    "RU",
+    "UA",
+    "KZ"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Soviet%20Union%20dissolves"
+  },
+  {
+   "id": "ev-1991-gulf-war",
+   "year": 1991,
+   "year_label": "1991",
+   "title": "Gulf War",
+   "description": "A coalition expels Iraq from Kuwait.",
+   "countries": [
+    "KW",
+    "IQ",
+    "US"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Gulf%20War"
+  },
+  {
+   "id": "ev-1991-world-wide-web",
+   "year": 1991,
+   "year_label": "1991",
+   "title": "World Wide Web",
+   "description": "Tim Berners-Lee releases the Web.",
+   "countries": [
+    "CH"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=World%20Wide%20Web"
+  },
+  {
+   "id": "ev-1993-european-union",
+   "year": 1993,
+   "year_label": "1993",
+   "title": "European Union",
+   "description": "The Maastricht Treaty creates the EU.",
+   "countries": [
+    "NL"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=European%20Union"
+  },
+  {
+   "id": "ev-1994-end-of-apartheid",
+   "year": 1994,
+   "year_label": "1994",
+   "title": "End of apartheid",
+   "description": "Mandela becomes South Africa's president.",
+   "countries": [
+    "ZA"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=End%20of%20apartheid"
+  },
+  {
+   "id": "ev-1994-rwandan-genocide",
+   "year": 1994,
+   "year_label": "1994",
+   "title": "Rwandan genocide",
+   "description": "About 800,000 are killed.",
+   "countries": [
+    "RW"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Rwandan%20genocide"
+  },
+  {
+   "id": "ev-1995-wto-founded",
+   "year": 1995,
+   "year_label": "1995",
+   "title": "WTO founded",
+   "description": "The World Trade Organization is created.",
+   "countries": [
+    "CH"
+   ],
+   "topics": [
+    "economics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=WTO%20founded"
+  },
+  {
+   "id": "ev-1997-hong-kong-handover",
+   "year": 1997,
+   "year_label": "1997",
+   "title": "Hong Kong handover",
+   "description": "Hong Kong returns to China.",
+   "countries": [
+    "HK",
+    "GB",
+    "CN"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Hong%20Kong%20handover"
+  },
+  {
+   "id": "ev-1999-euro-launched",
+   "year": 1999,
+   "year_label": "1999",
+   "title": "Euro launched",
+   "description": "The euro is introduced electronically.",
+   "countries": [
+    "DE",
+    "FR"
+   ],
+   "topics": [
+    "economics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Euro%20launched"
+  },
+  {
+   "id": "ev-2001-september-11-attacks",
+   "year": 2001,
+   "year_label": "2001",
+   "title": "September 11 attacks",
+   "description": "Al-Qaeda attacks the US.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=September%2011%20attacks"
+  },
+  {
+   "id": "ev-2001-war-in-afghanistan",
+   "year": 2001,
+   "year_label": "2001",
+   "title": "War in Afghanistan",
+   "description": "US-led forces topple the Taliban.",
+   "countries": [
+    "AF",
+    "US"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=War%20in%20Afghanistan"
+  },
+  {
+   "id": "ev-2002-euro-notes-and-coins",
+   "year": 2002,
+   "year_label": "2002",
+   "title": "Euro notes and coins",
+   "description": "The euro enters everyday use.",
+   "countries": [
+    "DE",
+    "FR",
+    "IT"
+   ],
+   "topics": [
+    "economics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Euro%20notes%20and%20coins"
+  },
+  {
+   "id": "ev-2003-iraq-war",
+   "year": 2003,
+   "year_label": "2003",
+   "title": "Iraq War",
+   "description": "US-led invasion of Iraq.",
+   "countries": [
+    "IQ",
+    "US"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Iraq%20War"
+  },
+  {
+   "id": "ev-2003-human-genome-sequenced",
+   "year": 2003,
+   "year_label": "2003",
+   "title": "Human genome sequenced",
+   "description": "The Human Genome Project is completed.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Human%20genome%20sequenced"
+  },
+  {
+   "id": "ev-2004-eu-enlargement",
+   "year": 2004,
+   "year_label": "2004",
+   "title": "EU enlargement",
+   "description": "Ten countries join the EU.",
+   "countries": [
+    "PL",
+    "CZ",
+    "HU"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=EU%20enlargement"
+  },
+  {
+   "id": "ev-2004-indian-ocean-tsunami",
+   "year": 2004,
+   "year_label": "2004",
+   "title": "Indian Ocean tsunami",
+   "description": "About 230,000 people die.",
+   "countries": [
+    "ID",
+    "LK",
+    "TH"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Indian%20Ocean%20tsunami"
+  },
+  {
+   "id": "ev-2007-iphone-launched",
+   "year": 2007,
+   "year_label": "2007",
+   "title": "iPhone launched",
+   "description": "Smartphones go mainstream.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=iPhone%20launched"
+  },
+  {
+   "id": "ev-2008-financial-crisis",
+   "year": 2008,
+   "year_label": "2008",
+   "title": "Financial crisis",
+   "description": "Lehman Brothers collapses.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "economics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Financial%20crisis"
+  },
+  {
+   "id": "ev-2008-kosovo-independence",
+   "year": 2008,
+   "year_label": "2008",
+   "title": "Kosovo independence",
+   "description": "Kosovo declares independence from Serbia.",
+   "countries": [
+    "XK",
+    "RS"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Kosovo%20independence"
+  },
+  {
+   "id": "ev-2010-arab-spring",
+   "year": 2010,
+   "year_label": "2010",
+   "title": "Arab Spring",
+   "description": "Protests begin in Tunisia.",
+   "countries": [
+    "TN",
+    "EG",
+    "LY",
+    "SY"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Arab%20Spring"
+  },
+  {
+   "id": "ev-2011-south-sudan-independent",
+   "year": 2011,
+   "year_label": "2011",
+   "title": "South Sudan independent",
+   "description": "The world's newest country.",
+   "countries": [
+    "SS"
+   ],
+   "topics": [
+    "world-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=South%20Sudan%20independent"
+  },
+  {
+   "id": "ev-2011-fukushima",
+   "year": 2011,
+   "year_label": "2011",
+   "title": "Fukushima",
+   "description": "An earthquake and tsunami cause a nuclear disaster.",
+   "countries": [
+    "JP"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Fukushima"
+  },
+  {
+   "id": "ev-2012-higgs-boson",
+   "year": 2012,
+   "year_label": "2012",
+   "title": "Higgs boson",
+   "description": "CERN confirms the Higgs boson.",
+   "countries": [
+    "CH"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Higgs%20boson"
+  },
+  {
+   "id": "ev-2014-crimea-annexed",
+   "year": 2014,
+   "year_label": "2014",
+   "title": "Crimea annexed",
+   "description": "Russia annexes Crimea.",
+   "countries": [
+    "UA",
+    "RU"
+   ],
+   "topics": [
+    "wars"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Crimea%20annexed"
+  },
+  {
+   "id": "ev-2015-paris-agreement",
+   "year": 2015,
+   "year_label": "2015",
+   "title": "Paris Agreement",
+   "description": "Countries agree to limit global warming.",
+   "countries": [
+    "FR"
+   ],
+   "topics": [
+    "geopolitics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Paris%20Agreement"
+  },
+  {
+   "id": "ev-2016-brexit-vote",
+   "year": 2016,
+   "year_label": "2016",
+   "title": "Brexit vote",
+   "description": "The UK votes to leave the EU.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "geopolitics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Brexit%20vote"
+  },
+  {
+   "id": "ev-2019-hong-kong-protests",
+   "year": 2019,
+   "year_label": "2019",
+   "title": "Hong Kong protests",
+   "description": "Mass protests against an extradition bill.",
+   "countries": [
+    "HK"
+   ],
+   "topics": [
+    "geopolitics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Hong%20Kong%20protests"
+  },
+  {
+   "id": "ev-2020-covid-19-pandemic",
+   "year": 2020,
+   "year_label": "2020",
+   "title": "COVID-19 pandemic",
+   "description": "A global pandemic shuts down much of the world.",
+   "countries": [
+    "CN"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=COVID-19%20pandemic"
+  },
+  {
+   "id": "ev-2020-brexit",
+   "year": 2020,
+   "year_label": "2020",
+   "title": "Brexit",
+   "description": "The UK leaves the EU.",
+   "countries": [
+    "GB"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Brexit"
+  },
+  {
+   "id": "ev-2021-taliban-return",
+   "year": 2021,
+   "year_label": "2021",
+   "title": "Taliban return",
+   "description": "The Taliban retake Afghanistan.",
+   "countries": [
+    "AF"
+   ],
+   "topics": [
+    "geopolitics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Taliban%20return"
+  },
+  {
+   "id": "ev-2021-james-webb-launched",
+   "year": 2021,
+   "year_label": "2021",
+   "title": "James Webb launched",
+   "description": "The James Webb Space Telescope launches.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=James%20Webb%20launched"
+  },
+  {
+   "id": "ev-2022-russia-invades-ukraine",
+   "year": 2022,
+   "year_label": "2022",
+   "title": "Russia invades Ukraine",
+   "description": "Full-scale war begins.",
+   "countries": [
+    "UA",
+    "RU"
+   ],
+   "topics": [
+    "wars",
+    "geopolitics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Russia%20invades%20Ukraine"
+  },
+  {
+   "id": "ev-2022-chatgpt",
+   "year": 2022,
+   "year_label": "2022",
+   "title": "ChatGPT",
+   "description": "Generative AI goes mainstream.",
+   "countries": [
+    "US"
+   ],
+   "topics": [
+    "science-history"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=ChatGPT"
+  },
+  {
+   "id": "ev-2023-india-most-populous",
+   "year": 2023,
+   "year_label": "2023",
+   "title": "India most populous",
+   "description": "India passes China in population.",
+   "countries": [
+    "IN",
+    "CN"
+   ],
+   "topics": [
+    "geopolitics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=India%20most%20populous"
+  },
+  {
+   "id": "ev-2023-finland-joins-nato",
+   "year": 2023,
+   "year_label": "2023",
+   "title": "Finland joins NATO",
+   "description": "NATO's 31st member.",
+   "countries": [
+    "FI"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Finland%20joins%20NATO"
+  },
+  {
+   "id": "ev-2023-gaza-war",
+   "year": 2023,
+   "year_label": "2023",
+   "title": "Gaza war",
+   "description": "Hamas attacks Israel on 7 October; war follows.",
+   "countries": [
+    "IL",
+    "PS"
+   ],
+   "topics": [
+    "geopolitics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Gaza%20war"
+  },
+  {
+   "id": "ev-2024-sweden-joins-nato",
+   "year": 2024,
+   "year_label": "2024",
+   "title": "Sweden joins NATO",
+   "description": "NATO's 32nd member.",
+   "countries": [
+    "SE"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Sweden%20joins%20NATO"
+  },
+  {
+   "id": "ev-2024-brics-expands",
+   "year": 2024,
+   "year_label": "2024",
+   "title": "BRICS expands",
+   "description": "Egypt, Ethiopia, Iran and UAE join.",
+   "countries": [
+    "EG",
+    "ET",
+    "IR",
+    "AE"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=BRICS%20expands"
+  },
+  {
+   "id": "ev-2024-assad-falls",
+   "year": 2024,
+   "year_label": "2024",
+   "title": "Assad falls",
+   "description": "Syria's government collapses.",
+   "countries": [
+    "SY"
+   ],
+   "topics": [
+    "geopolitics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Assad%20falls"
+  },
+  {
+   "id": "ev-2025-aes-leaves-ecowas",
+   "year": 2025,
+   "year_label": "2025",
+   "title": "AES leaves ECOWAS",
+   "description": "Mali, Burkina Faso and Niger quit ECOWAS.",
+   "countries": [
+    "ML",
+    "BF",
+    "NE"
+   ],
+   "topics": [
+    "geopolitics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=AES%20leaves%20ECOWAS"
+  },
+  {
+   "id": "ev-2025-timor-leste-joins-asean",
+   "year": 2025,
+   "year_label": "2025",
+   "title": "Timor-Leste joins ASEAN",
+   "description": "ASEAN's 11th member.",
+   "countries": [
+    "TL"
+   ],
+   "topics": [
+    "international-organizations"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Timor-Leste%20joins%20ASEAN"
+  },
+  {
+   "id": "ev-2025-pope-leo-xiv",
+   "year": 2025,
+   "year_label": "2025",
+   "title": "Pope Leo XIV",
+   "description": "The first US-born pope is elected.",
+   "countries": [
+    "VA",
+    "US"
+   ],
+   "topics": [
+    "religions"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Pope%20Leo%20XIV"
+  },
+  {
+   "id": "ev-2026-bulgaria-adopts-euro",
+   "year": 2026,
+   "year_label": "2026",
+   "title": "Bulgaria adopts euro",
+   "description": "The eurozone grows to 21 members.",
+   "countries": [
+    "BG"
+   ],
+   "topics": [
+    "economics"
+   ],
+   "era": "contemporary",
+   "approximate": false,
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/w/index.php?search=Bulgaria%20adopts%20euro"
+  }
+ ]
+}

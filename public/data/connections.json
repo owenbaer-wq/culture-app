@@ -1,0 +1,2886 @@
+{
+ "schema": "connections-v1",
+ "note": "Each puzzle has 4 groups of 4 items. In generated puzzles every item belongs to exactly one of the four groups (checked against countries.json). Difficulty 1 = easiest (yellow) to 4 = hardest (purple).",
+ "puzzles": [
+  {
+   "id": "conn-geo-001",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "NATO members",
+     "items": [
+      "Czechia",
+      "France",
+      "Hungary",
+      "Montenegro"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Drive on the left",
+     "items": [
+      "Barbados",
+      "Botswana",
+      "Fiji",
+      "Tanzania"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Russia",
+     "items": [
+      "Belarus",
+      "Kazakhstan",
+      "North Korea",
+      "Ukraine"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Monarchies",
+     "items": [
+      "Bahrain",
+      "Jordan",
+      "Oman",
+      "Qatar"
+     ],
+     "difficulty": 2
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-002",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Gulf Cooperation Council",
+     "items": [
+      "Bahrain",
+      "Oman",
+      "Qatar",
+      "Saudi Arabia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Russia",
+     "items": [
+      "Finland",
+      "Georgia",
+      "North Korea",
+      "Ukraine"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has a sun",
+     "items": [
+      "Antigua and Barbuda",
+      "Japan",
+      "Malawi",
+      "Nepal"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Capital city shares the country's name",
+     "items": [
+      "Djibouti",
+      "Panama",
+      "São Tomé and Príncipe",
+      "Vatican City"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-003",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Use the euro",
+     "items": [
+      "Austria",
+      "Kosovo",
+      "Monaco",
+      "Vatican City"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Former Soviet republics",
+     "items": [
+      "Armenia",
+      "Belarus",
+      "Kyrgyzstan",
+      "Russia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "NATO members",
+     "items": [
+      "Albania",
+      "Denmark",
+      "Hungary",
+      "Sweden"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has a crescent",
+     "items": [
+      "Brunei",
+      "Libya",
+      "Singapore",
+      "Tunisia"
+     ],
+     "difficulty": 2
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-004",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Border Russia",
+     "items": [
+      "Finland",
+      "Mongolia",
+      "North Korea",
+      "Poland"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Former Soviet republics",
+     "items": [
+      "Armenia",
+      "Kyrgyzstan",
+      "Moldova",
+      "Uzbekistan"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Smaller than 1,000 km²",
+     "items": [
+      "Grenada",
+      "Liechtenstein",
+      "Palau",
+      "Tuvalu"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "BRICS members",
+     "items": [
+      "Ethiopia",
+      "Indonesia",
+      "Iran",
+      "South Africa"
+     ],
+     "difficulty": 2
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-005",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Spanish is an official language",
+     "items": [
+      "Costa Rica",
+      "Mexico",
+      "Panama",
+      "Paraguay"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Use the euro",
+     "items": [
+      "Croatia",
+      "Finland",
+      "France",
+      "Slovakia"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Gulf Cooperation Council",
+     "items": [
+      "Bahrain",
+      "Oman",
+      "Qatar",
+      "United Arab Emirates"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border India",
+     "items": [
+      "Bhutan",
+      "China",
+      "Nepal",
+      "Sri Lanka"
+     ],
+     "difficulty": 2
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-006",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Name ends in \"-stan\"",
+     "items": [
+      "Afghanistan",
+      "Kyrgyzstan",
+      "Tajikistan",
+      "Uzbekistan"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Smaller than 1,000 km²",
+     "items": [
+      "Monaco",
+      "Palau",
+      "Saint Lucia",
+      "Seychelles"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital starts with \"San\"",
+     "items": [
+      "Chile",
+      "Dominican Republic",
+      "El Salvador",
+      "Yemen"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Flag has an eagle",
+     "items": [
+      "Albania",
+      "Moldova",
+      "Serbia",
+      "Zambia"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-007",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Portuguese is an official language",
+     "items": [
+      "Brazil",
+      "Guinea-Bissau",
+      "Portugal",
+      "São Tomé and Príncipe"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "French is an official language",
+     "items": [
+      "Congo",
+      "France",
+      "Mauritius",
+      "Monaco"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "ASEAN members",
+     "items": [
+      "Brunei",
+      "Myanmar",
+      "Singapore",
+      "Thailand"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Doubly landlocked or surrounded by one country",
+     "items": [
+      "Lesotho",
+      "San Marino",
+      "Uzbekistan",
+      "Vatican City"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-008",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Landlocked countries",
+     "items": [
+      "Azerbaijan",
+      "Laos",
+      "Liechtenstein",
+      "Zambia"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Spanish is an official language",
+     "items": [
+      "El Salvador",
+      "Panama",
+      "Uruguay",
+      "Venezuela"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Gulf Cooperation Council",
+     "items": [
+      "Bahrain",
+      "Kuwait",
+      "Saudi Arabia",
+      "United Arab Emirates"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "French is an official language",
+     "items": [
+      "Comoros",
+      "DR Congo",
+      "Mauritius",
+      "Senegal"
+     ],
+     "difficulty": 2
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-009",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Spanish is an official language",
+     "items": [
+      "Colombia",
+      "Dominican Republic",
+      "Ecuador",
+      "Spain"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Arabic is an official language",
+     "items": [
+      "Djibouti",
+      "Morocco",
+      "Oman",
+      "Saudi Arabia"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Border Germany",
+     "items": [
+      "Belgium",
+      "France",
+      "Netherlands",
+      "Poland"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has an eagle",
+     "items": [
+      "Albania",
+      "Kazakhstan",
+      "Moldova",
+      "Montenegro"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-010",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Arabic is an official language",
+     "items": [
+      "Eritrea",
+      "Israel",
+      "Morocco",
+      "Palestine"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Spanish is an official language",
+     "items": [
+      "Ecuador",
+      "Peru",
+      "Uruguay",
+      "Venezuela"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Landlocked countries",
+     "items": [
+      "Afghanistan",
+      "Austria",
+      "Central African Republic",
+      "Moldova"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Portuguese is an official language",
+     "items": [
+      "Cape Verde",
+      "Guinea-Bissau",
+      "São Tomé and Príncipe",
+      "Timor-Leste"
+     ],
+     "difficulty": 2
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-011",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "OPEC members",
+     "items": [
+      "Algeria",
+      "Equatorial Guinea",
+      "Nigeria",
+      "Venezuela"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital starts with \"San\"",
+     "items": [
+      "Chile",
+      "Costa Rica",
+      "Dominican Republic",
+      "Yemen"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Doubly landlocked or surrounded by one country",
+     "items": [
+      "Lesotho",
+      "Liechtenstein",
+      "San Marino",
+      "Uzbekistan"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Mercosur members",
+     "items": [
+      "Argentina",
+      "Brazil",
+      "Paraguay",
+      "Uruguay"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-012",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "French is an official language",
+     "items": [
+      "Burkina Faso",
+      "Congo",
+      "Mauritius",
+      "Niger"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Monarchies",
+     "items": [
+      "Bahamas",
+      "Kuwait",
+      "Oman",
+      "Qatar"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "NATO members",
+     "items": [
+      "Greece",
+      "Hungary",
+      "Iceland",
+      "Latvia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has an eagle",
+     "items": [
+      "Kazakhstan",
+      "Mexico",
+      "Serbia",
+      "Zambia"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-013",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "ASEAN members",
+     "items": [
+      "Cambodia",
+      "Thailand",
+      "Timor-Leste",
+      "Vietnam"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Brazil",
+     "items": [
+      "Colombia",
+      "Guyana",
+      "Paraguay",
+      "Venezuela"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Former Soviet republics",
+     "items": [
+      "Azerbaijan",
+      "Belarus",
+      "Estonia",
+      "Kyrgyzstan"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has an eagle",
+     "items": [
+      "Albania",
+      "Egypt",
+      "Mexico",
+      "Serbia"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-014",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Smaller than 1,000 km²",
+     "items": [
+      "Antigua and Barbuda",
+      "Marshall Islands",
+      "Seychelles",
+      "Tonga"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border China",
+     "items": [
+      "Bhutan",
+      "Laos",
+      "North Korea",
+      "Tajikistan"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "BRICS members",
+     "items": [
+      "Brazil",
+      "Egypt",
+      "Iran",
+      "United Arab Emirates"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital city shares the country's name",
+     "items": [
+      "Guatemala",
+      "Luxembourg",
+      "Mexico",
+      "Panama"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-015",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Name ends in \"-stan\"",
+     "items": [
+      "Afghanistan",
+      "Tajikistan",
+      "Turkmenistan",
+      "Uzbekistan"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "BRICS members",
+     "items": [
+      "Brazil",
+      "Egypt",
+      "Iran",
+      "South Africa"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital city shares the country's name",
+     "items": [
+      "Guatemala",
+      "Mexico",
+      "San Marino",
+      "Singapore"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Capital starts with \"San\"",
+     "items": [
+      "Chile",
+      "Costa Rica",
+      "El Salvador",
+      "Yemen"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-016",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Use the euro",
+     "items": [
+      "Italy",
+      "Latvia",
+      "Netherlands",
+      "Slovakia"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Smaller than 1,000 km²",
+     "items": [
+      "Kiribati",
+      "Maldives",
+      "São Tomé and Príncipe",
+      "Tuvalu"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Population over 100 million",
+     "items": [
+      "China",
+      "DR Congo",
+      "Egypt",
+      "United States"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "CARICOM members",
+     "items": [
+      "Bahamas",
+      "Belize",
+      "Haiti",
+      "Trinidad and Tobago"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-017",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Arabic is an official language",
+     "items": [
+      "Bahrain",
+      "Kuwait",
+      "Oman",
+      "Yemen"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Border Russia",
+     "items": [
+      "Belarus",
+      "Georgia",
+      "Mongolia",
+      "Norway"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "BRICS members",
+     "items": [
+      "India",
+      "Indonesia",
+      "Iran",
+      "South Africa"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has a crescent",
+     "items": [
+      "Maldives",
+      "Moldova",
+      "Turkmenistan",
+      "Türkiye"
+     ],
+     "difficulty": 2
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-018",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "French is an official language",
+     "items": [
+      "Djibouti",
+      "Lebanon",
+      "Mauritius",
+      "Seychelles"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Russia",
+     "items": [
+      "Azerbaijan",
+      "Belarus",
+      "Estonia",
+      "Georgia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Population over 100 million",
+     "items": [
+      "Bangladesh",
+      "Brazil",
+      "Indonesia",
+      "Russia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has an eagle",
+     "items": [
+      "Moldova",
+      "Montenegro",
+      "Serbia",
+      "Zambia"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-019",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "NATO members",
+     "items": [
+      "Albania",
+      "Lithuania",
+      "Slovakia",
+      "United Kingdom"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has a crescent",
+     "items": [
+      "Moldova",
+      "Singapore",
+      "Tunisia",
+      "Turkmenistan"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital starts with \"San\"",
+     "items": [
+      "Chile",
+      "Costa Rica",
+      "Dominican Republic",
+      "Yemen"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Mercosur members",
+     "items": [
+      "Argentina",
+      "Bolivia",
+      "Brazil",
+      "Uruguay"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-020",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Border Brazil",
+     "items": [
+      "Colombia",
+      "Guyana",
+      "Peru",
+      "Suriname"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border India",
+     "items": [
+      "Bhutan",
+      "China",
+      "Pakistan",
+      "Sri Lanka"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has a sun",
+     "items": [
+      "Kyrgyzstan",
+      "North Macedonia",
+      "Philippines",
+      "Taiwan"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Flag has an eagle",
+     "items": [
+      "Albania",
+      "Mexico",
+      "Montenegro",
+      "Zambia"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-021",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Border India",
+     "items": [
+      "Bangladesh",
+      "China",
+      "Nepal",
+      "Pakistan"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Former Soviet republics",
+     "items": [
+      "Azerbaijan",
+      "Estonia",
+      "Turkmenistan",
+      "Ukraine"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "CARICOM members",
+     "items": [
+      "Belize",
+      "Haiti",
+      "Saint Lucia",
+      "Trinidad and Tobago"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Capital starts with \"San\"",
+     "items": [
+      "Chile",
+      "Dominican Republic",
+      "El Salvador",
+      "Yemen"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-022",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Spanish is an official language",
+     "items": [
+      "Guatemala",
+      "Nicaragua",
+      "Panama",
+      "Uruguay"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Former Soviet republics",
+     "items": [
+      "Belarus",
+      "Russia",
+      "Tajikistan",
+      "Uzbekistan"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Monarchies",
+     "items": [
+      "Jamaica",
+      "Malaysia",
+      "Thailand",
+      "Tuvalu"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "NATO members",
+     "items": [
+      "Greece",
+      "Hungary",
+      "Romania",
+      "Slovakia"
+     ],
+     "difficulty": 2
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-023",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Monarchies",
+     "items": [
+      "Liechtenstein",
+      "Morocco",
+      "Netherlands",
+      "Papua New Guinea"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Russia",
+     "items": [
+      "Belarus",
+      "China",
+      "Georgia",
+      "Lithuania"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "French is an official language",
+     "items": [
+      "Burundi",
+      "Comoros",
+      "Haiti",
+      "Seychelles"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital city shares the country's name",
+     "items": [
+      "Guatemala",
+      "Panama",
+      "Singapore",
+      "São Tomé and Príncipe"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-024",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Spanish is an official language",
+     "items": [
+      "Costa Rica",
+      "El Salvador",
+      "Peru",
+      "Venezuela"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Border Germany",
+     "items": [
+      "Austria",
+      "Denmark",
+      "Netherlands",
+      "Switzerland"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Former Soviet republics",
+     "items": [
+      "Georgia",
+      "Latvia",
+      "Lithuania",
+      "Turkmenistan"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has a sun",
+     "items": [
+      "Malawi",
+      "Nepal",
+      "Philippines",
+      "Taiwan"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-025",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Border Russia",
+     "items": [
+      "Georgia",
+      "Kazakhstan",
+      "North Korea",
+      "Norway"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Drive on the left",
+     "items": [
+      "Cyprus",
+      "Namibia",
+      "Nepal",
+      "Sri Lanka"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital starts with \"San\"",
+     "items": [
+      "Chile",
+      "Costa Rica",
+      "El Salvador",
+      "Yemen"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Doubly landlocked or surrounded by one country",
+     "items": [
+      "Liechtenstein",
+      "San Marino",
+      "Uzbekistan",
+      "Vatican City"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-026",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "G7 members",
+     "items": [
+      "France",
+      "Germany",
+      "Italy",
+      "United States"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Spanish is an official language",
+     "items": [
+      "El Salvador",
+      "Guatemala",
+      "Mexico",
+      "Nicaragua"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Name ends in \"-stan\"",
+     "items": [
+      "Afghanistan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Tajikistan"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Flag has a crescent",
+     "items": [
+      "Algeria",
+      "Malaysia",
+      "Moldova",
+      "Türkiye"
+     ],
+     "difficulty": 2
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-027",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Use the euro",
+     "items": [
+      "Croatia",
+      "Germany",
+      "Portugal",
+      "Spain"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Gulf Cooperation Council",
+     "items": [
+      "Bahrain",
+      "Kuwait",
+      "Oman",
+      "United Arab Emirates"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "French is an official language",
+     "items": [
+      "Canada",
+      "Comoros",
+      "Ivory Coast",
+      "Senegal"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Drive on the left",
+     "items": [
+      "Fiji",
+      "Japan",
+      "Mozambique",
+      "Tuvalu"
+     ],
+     "difficulty": 2
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-028",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Arabic is an official language",
+     "items": [
+      "Bahrain",
+      "Comoros",
+      "Somalia",
+      "Sudan"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "NATO members",
+     "items": [
+      "Belgium",
+      "Netherlands",
+      "Romania",
+      "Slovakia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "BRICS members",
+     "items": [
+      "Brazil",
+      "China",
+      "India",
+      "Indonesia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Brazil",
+     "items": [
+      "Bolivia",
+      "Paraguay",
+      "Peru",
+      "Suriname"
+     ],
+     "difficulty": 2
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-029",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Population over 100 million",
+     "items": [
+      "Bangladesh",
+      "India",
+      "Mexico",
+      "Pakistan"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Smaller than 1,000 km²",
+     "items": [
+      "Micronesia",
+      "Saint Kitts and Nevis",
+      "Tonga",
+      "Vatican City"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "French is an official language",
+     "items": [
+      "Cameroon",
+      "Canada",
+      "Gabon",
+      "Rwanda"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital starts with \"San\"",
+     "items": [
+      "Chile",
+      "Costa Rica",
+      "El Salvador",
+      "Yemen"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-030",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Border Russia",
+     "items": [
+      "Finland",
+      "Mongolia",
+      "Norway",
+      "Poland"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Former Yugoslav republics",
+     "items": [
+      "Bosnia and Herzegovina",
+      "Croatia",
+      "Kosovo",
+      "Slovenia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Former Soviet republics",
+     "items": [
+      "Kyrgyzstan",
+      "Russia",
+      "Tajikistan",
+      "Uzbekistan"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital starts with \"San\"",
+     "items": [
+      "Chile",
+      "Costa Rica",
+      "Dominican Republic",
+      "Yemen"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-031",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "G7 members",
+     "items": [
+      "France",
+      "Germany",
+      "Italy",
+      "United Kingdom"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Population over 100 million",
+     "items": [
+      "DR Congo",
+      "Indonesia",
+      "Mexico",
+      "Vietnam"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Doubly landlocked or surrounded by one country",
+     "items": [
+      "Lesotho",
+      "San Marino",
+      "Uzbekistan",
+      "Vatican City"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "CARICOM members",
+     "items": [
+      "Bahamas",
+      "Belize",
+      "Guyana",
+      "Saint Vincent and the Grenadines"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-032",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Former Yugoslav republics",
+     "items": [
+      "Kosovo",
+      "Montenegro",
+      "Serbia",
+      "Slovenia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Population over 100 million",
+     "items": [
+      "Brazil",
+      "DR Congo",
+      "Egypt",
+      "Mexico"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Germany",
+     "items": [
+      "Denmark",
+      "Luxembourg",
+      "Poland",
+      "Switzerland"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital starts with \"San\"",
+     "items": [
+      "Chile",
+      "Costa Rica",
+      "Dominican Republic",
+      "El Salvador"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-033",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Arabic is an official language",
+     "items": [
+      "Bahrain",
+      "Israel",
+      "Jordan",
+      "Qatar"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Border Russia",
+     "items": [
+      "China",
+      "Estonia",
+      "Finland",
+      "Georgia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border China",
+     "items": [
+      "Afghanistan",
+      "India",
+      "Laos",
+      "Russia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Mercosur members",
+     "items": [
+      "Argentina",
+      "Bolivia",
+      "Brazil",
+      "Paraguay"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-034",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Border China",
+     "items": [
+      "Afghanistan",
+      "India",
+      "Kyrgyzstan",
+      "Myanmar"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Former Yugoslav republics",
+     "items": [
+      "Bosnia and Herzegovina",
+      "Montenegro",
+      "North Macedonia",
+      "Slovenia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Germany",
+     "items": [
+      "Czechia",
+      "France",
+      "Poland",
+      "Switzerland"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital city shares the country's name",
+     "items": [
+      "Andorra",
+      "Djibouti",
+      "Guatemala",
+      "São Tomé and Príncipe"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-035",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Portuguese is an official language",
+     "items": [
+      "Equatorial Guinea",
+      "Guinea-Bissau",
+      "São Tomé and Príncipe",
+      "Timor-Leste"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Monarchies",
+     "items": [
+      "Jamaica",
+      "Malaysia",
+      "Tonga",
+      "Vatican City"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "NATO members",
+     "items": [
+      "Bulgaria",
+      "Hungary",
+      "Lithuania",
+      "Slovenia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has a sun",
+     "items": [
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Nepal",
+      "Uruguay"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-036",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Name ends in \"-stan\"",
+     "items": [
+      "Afghanistan",
+      "Kazakhstan",
+      "Pakistan",
+      "Tajikistan"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Portuguese is an official language",
+     "items": [
+      "Angola",
+      "Cape Verde",
+      "Equatorial Guinea",
+      "Timor-Leste"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "BRICS members",
+     "items": [
+      "India",
+      "Indonesia",
+      "Iran",
+      "United Arab Emirates"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "CARICOM members",
+     "items": [
+      "Bahamas",
+      "Barbados",
+      "Belize",
+      "Jamaica"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-037",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Name ends in \"-stan\"",
+     "items": [
+      "Afghanistan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Uzbekistan"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "French is an official language",
+     "items": [
+      "Burundi",
+      "Chad",
+      "France",
+      "Ivory Coast"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Gulf Cooperation Council",
+     "items": [
+      "Bahrain",
+      "Kuwait",
+      "Oman",
+      "United Arab Emirates"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Mercosur members",
+     "items": [
+      "Argentina",
+      "Bolivia",
+      "Brazil",
+      "Uruguay"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-038",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Former Soviet republics",
+     "items": [
+      "Kyrgyzstan",
+      "Tajikistan",
+      "Turkmenistan",
+      "Uzbekistan"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Brazil",
+     "items": [
+      "Argentina",
+      "Bolivia",
+      "Guyana",
+      "Peru"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Russia",
+     "items": [
+      "China",
+      "Finland",
+      "Mongolia",
+      "Poland"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has an eagle",
+     "items": [
+      "Albania",
+      "Mexico",
+      "Serbia",
+      "Zambia"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-039",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Arabic is an official language",
+     "items": [
+      "Kuwait",
+      "Palestine",
+      "Tunisia",
+      "Yemen"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "BRICS members",
+     "items": [
+      "Brazil",
+      "Indonesia",
+      "Russia",
+      "South Africa"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Germany",
+     "items": [
+      "Belgium",
+      "Czechia",
+      "Netherlands",
+      "Poland"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has a sun",
+     "items": [
+      "Argentina",
+      "Kyrgyzstan",
+      "Malawi",
+      "North Macedonia"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-040",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Landlocked countries",
+     "items": [
+      "Burundi",
+      "Ethiopia",
+      "Liechtenstein",
+      "Mongolia"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Spanish is an official language",
+     "items": [
+      "Chile",
+      "Colombia",
+      "Mexico",
+      "Venezuela"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Former Soviet republics",
+     "items": [
+      "Estonia",
+      "Lithuania",
+      "Russia",
+      "Ukraine"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has a sun",
+     "items": [
+      "Japan",
+      "Kiribati",
+      "Philippines",
+      "Taiwan"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-041",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Landlocked countries",
+     "items": [
+      "Kyrgyzstan",
+      "Serbia",
+      "Switzerland",
+      "Tajikistan"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Monarchies",
+     "items": [
+      "Belize",
+      "Cambodia",
+      "Kuwait",
+      "Saint Vincent and the Grenadines"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "BRICS members",
+     "items": [
+      "China",
+      "Iran",
+      "South Africa",
+      "United Arab Emirates"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Brazil",
+     "items": [
+      "Guyana",
+      "Peru",
+      "Suriname",
+      "Uruguay"
+     ],
+     "difficulty": 2
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-042",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "OPEC members",
+     "items": [
+      "Equatorial Guinea",
+      "Gabon",
+      "Iraq",
+      "Nigeria"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Flag has a crescent",
+     "items": [
+      "Azerbaijan",
+      "Maldives",
+      "Moldova",
+      "Türkiye"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "ASEAN members",
+     "items": [
+      "Laos",
+      "Philippines",
+      "Timor-Leste",
+      "Vietnam"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Mercosur members",
+     "items": [
+      "Argentina",
+      "Bolivia",
+      "Brazil",
+      "Paraguay"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-043",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Flag has a crescent",
+     "items": [
+      "Libya",
+      "Mauritania",
+      "Tunisia",
+      "Türkiye"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Former Soviet republics",
+     "items": [
+      "Armenia",
+      "Kyrgyzstan",
+      "Latvia",
+      "Lithuania"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border India",
+     "items": [
+      "China",
+      "Myanmar",
+      "Nepal",
+      "Sri Lanka"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Mercosur members",
+     "items": [
+      "Argentina",
+      "Bolivia",
+      "Brazil",
+      "Paraguay"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-044",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Arabic is an official language",
+     "items": [
+      "Chad",
+      "Egypt",
+      "Qatar",
+      "Tunisia"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Border Germany",
+     "items": [
+      "Austria",
+      "Belgium",
+      "Denmark",
+      "Netherlands"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Former Soviet republics",
+     "items": [
+      "Azerbaijan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Russia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital city shares the country's name",
+     "items": [
+      "Panama",
+      "San Marino",
+      "São Tomé and Príncipe",
+      "Vatican City"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-geo-045",
+   "type": "generated",
+   "groups": [
+    {
+     "label": "Arabic is an official language",
+     "items": [
+      "Algeria",
+      "Bahrain",
+      "Mauritania",
+      "Tunisia"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "BRICS members",
+     "items": [
+      "China",
+      "Ethiopia",
+      "India",
+      "Indonesia"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Border Brazil",
+     "items": [
+      "Argentina",
+      "Bolivia",
+      "Colombia",
+      "Venezuela"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Capital city shares the country's name",
+     "items": [
+      "Mexico",
+      "Monaco",
+      "Panama",
+      "São Tomé and Príncipe"
+     ],
+     "difficulty": 3
+    }
+   ],
+   "source": "Generated from countries.json (memberships as_of 2026, Factbook flag descriptions)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-001",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Greek philosophers",
+     "items": [
+      "Socrates",
+      "Plato",
+      "Aristotle",
+      "Diogenes"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Roman emperors",
+     "items": [
+      "Augustus",
+      "Nero",
+      "Trajan",
+      "Hadrian"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Greek gods",
+     "items": [
+      "Zeus",
+      "Apollo",
+      "Athena",
+      "Poseidon"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Egyptian pharaohs",
+     "items": [
+      "Khufu",
+      "Ramses II",
+      "Tutankhamun",
+      "Akhenaten"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-002",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Renaissance painters",
+     "items": [
+      "Leonardo",
+      "Raphael",
+      "Botticelli",
+      "Titian"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Impressionists",
+     "items": [
+      "Monet",
+      "Renoir",
+      "Degas",
+      "Pissarro"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Cubists",
+     "items": [
+      "Picasso",
+      "Braque",
+      "Gris",
+      "Léger"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Surrealists",
+     "items": [
+      "Dalí",
+      "Magritte",
+      "Ernst",
+      "Miró"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-003",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Baroque composers",
+     "items": [
+      "Bach",
+      "Vivaldi",
+      "Handel",
+      "Purcell"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Romantic composers",
+     "items": [
+      "Chopin",
+      "Liszt",
+      "Brahms",
+      "Tchaikovsky"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Jazz musicians",
+     "items": [
+      "Armstrong",
+      "Ellington",
+      "Coltrane",
+      "Davis"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Reggae artists",
+     "items": [
+      "Bob Marley",
+      "Peter Tosh",
+      "Jimmy Cliff",
+      "Toots Hibbert"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-004",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Chinese dynasties",
+     "items": [
+      "Han",
+      "Tang",
+      "Ming",
+      "Qing"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Mughal emperors",
+     "items": [
+      "Babur",
+      "Akbar",
+      "Jahangir",
+      "Aurangzeb"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Ottoman sultans",
+     "items": [
+      "Osman",
+      "Mehmed II",
+      "Suleiman",
+      "Selim"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Japanese historical periods",
+     "items": [
+      "Edo",
+      "Meiji",
+      "Showa",
+      "Heisei"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-005",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Hindu deities",
+     "items": [
+      "Vishnu",
+      "Shiva",
+      "Ganesha",
+      "Lakshmi"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Five Pillars of Islam",
+     "items": [
+      "Shahada",
+      "Salat",
+      "Zakat",
+      "Hajj"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Buddhist terms",
+     "items": [
+      "Nirvana",
+      "Dharma",
+      "Sangha",
+      "Bodhisattva"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Jewish festivals",
+     "items": [
+      "Passover",
+      "Hanukkah",
+      "Purim",
+      "Yom Kippur"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-006",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "World War I battles",
+     "items": [
+      "Somme",
+      "Verdun",
+      "Gallipoli",
+      "Ypres"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "World War II battles",
+     "items": [
+      "Stalingrad",
+      "Midway",
+      "El Alamein",
+      "Iwo Jima"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Napoleonic battles",
+     "items": [
+      "Austerlitz",
+      "Waterloo",
+      "Trafalgar",
+      "Borodino"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Ancient battles",
+     "items": [
+      "Marathon",
+      "Thermopylae",
+      "Cannae",
+      "Actium"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-007",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "UN agencies",
+     "items": [
+      "WHO",
+      "UNESCO",
+      "UNICEF",
+      "UNHCR"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Military alliances",
+     "items": [
+      "NATO",
+      "Warsaw Pact",
+      "AUKUS",
+      "SEATO"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Trade blocs",
+     "items": [
+      "Mercosur",
+      "USMCA",
+      "EFTA",
+      "ASEAN"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Oil and energy groups",
+     "items": [
+      "OPEC",
+      "IEA",
+      "GECF",
+      "OAPEC"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-008",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Inventions from China",
+     "items": [
+      "Paper",
+      "Gunpowder",
+      "Compass",
+      "Porcelain"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "From ancient Mesopotamia",
+     "items": [
+      "Cuneiform",
+      "Wheel",
+      "Ziggurat",
+      "Base-60 counting"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "20th-century inventions",
+     "items": [
+      "Television",
+      "Transistor",
+      "Laser",
+      "Internet"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Industrial Revolution",
+     "items": [
+      "Steam engine",
+      "Spinning jenny",
+      "Locomotive",
+      "Power loom"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-009",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Economists",
+     "items": [
+      "Adam Smith",
+      "Keynes",
+      "Ricardo",
+      "Friedman"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Physicists",
+     "items": [
+      "Newton",
+      "Einstein",
+      "Bohr",
+      "Feynman"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Biologists",
+     "items": [
+      "Darwin",
+      "Mendel",
+      "Pasteur",
+      "Linnaeus"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Astronomers",
+     "items": [
+      "Copernicus",
+      "Galileo",
+      "Kepler",
+      "Hubble"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-010",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Capitals moved since 1950",
+     "items": [
+      "Brasília",
+      "Abuja",
+      "Astana",
+      "Naypyidaw"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Divided cities in history",
+     "items": [
+      "Berlin",
+      "Nicosia",
+      "Jerusalem",
+      "Beirut"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Former names of cities",
+     "items": [
+      "Bombay",
+      "Saigon",
+      "Constantinople",
+      "Edo"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "City-states",
+     "items": [
+      "Singapore",
+      "Monaco",
+      "Vatican City",
+      "San Marino"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-011",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Rivers of Africa",
+     "items": [
+      "Nile",
+      "Congo",
+      "Niger",
+      "Zambezi"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Rivers of Asia",
+     "items": [
+      "Yangtze",
+      "Mekong",
+      "Ganges",
+      "Indus"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Rivers of Europe",
+     "items": [
+      "Danube",
+      "Rhine",
+      "Volga",
+      "Seine"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Rivers of the Americas",
+     "items": [
+      "Amazon",
+      "Mississippi",
+      "Orinoco",
+      "Paraná"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-012",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Mountain ranges",
+     "items": [
+      "Andes",
+      "Alps",
+      "Himalayas",
+      "Urals"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Deserts",
+     "items": [
+      "Sahara",
+      "Gobi",
+      "Atacama",
+      "Kalahari"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Straits",
+     "items": [
+      "Gibraltar",
+      "Hormuz",
+      "Malacca",
+      "Bosphorus"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Seas",
+     "items": [
+      "Caspian",
+      "Baltic",
+      "Caribbean",
+      "Red"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-013",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Cold War events",
+     "items": [
+      "Berlin Airlift",
+      "Cuban Missile Crisis",
+      "Sputnik",
+      "Prague Spring"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Revolutions",
+     "items": [
+      "French",
+      "Russian",
+      "Haitian",
+      "Iranian"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Treaties",
+     "items": [
+      "Westphalia",
+      "Versailles",
+      "Tordesillas",
+      "Maastricht"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Plagues and pandemics",
+     "items": [
+      "Black Death",
+      "Spanish flu",
+      "Plague of Justinian",
+      "COVID-19"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-014",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Stoic philosophers",
+     "items": [
+      "Seneca",
+      "Epictetus",
+      "Marcus Aurelius",
+      "Zeno"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "Existentialists",
+     "items": [
+      "Sartre",
+      "Camus",
+      "Kierkegaard",
+      "de Beauvoir"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Enlightenment thinkers",
+     "items": [
+      "Voltaire",
+      "Rousseau",
+      "Locke",
+      "Montesquieu"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Chinese philosophers",
+     "items": [
+      "Confucius",
+      "Laozi",
+      "Mencius",
+      "Zhuangzi"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  },
+  {
+   "id": "conn-knowledge-015",
+   "type": "curated",
+   "groups": [
+    {
+     "label": "Wonders of the Ancient World",
+     "items": [
+      "Great Pyramid",
+      "Colossus of Rhodes",
+      "Hanging Gardens",
+      "Lighthouse of Alexandria"
+     ],
+     "difficulty": 1
+    },
+    {
+     "label": "New Seven Wonders",
+     "items": [
+      "Machu Picchu",
+      "Petra",
+      "Taj Mahal",
+      "Chichén Itzá"
+     ],
+     "difficulty": 2
+    },
+    {
+     "label": "Famous palaces",
+     "items": [
+      "Versailles",
+      "Forbidden City",
+      "Topkapı",
+      "Alhambra"
+     ],
+     "difficulty": 3
+    },
+    {
+     "label": "Famous cathedrals",
+     "items": [
+      "Notre-Dame",
+      "Sagrada Família",
+      "St Paul's",
+      "Cologne Cathedral"
+     ],
+     "difficulty": 4
+    }
+   ],
+   "source": "Curated from standard reference knowledge (Wikipedia)",
+   "confidence": "high"
+  }
+ ]
+}

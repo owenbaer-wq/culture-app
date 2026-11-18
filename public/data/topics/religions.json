@@ -1,0 +1,1304 @@
+{
+ "id": "religions",
+ "title": "World religions",
+ "description": "What the world's major faiths believe, where they began and how they spread",
+ "schema": "card-v1",
+ "units": [
+  {
+   "id": "overview",
+   "title": "The big picture",
+   "order": 1,
+   "cards": [
+    {
+     "id": "religions-overview-01",
+     "topic": "religions",
+     "unit": "overview",
+     "unit_title": "The big picture",
+     "order": 1,
+     "type": "fact",
+     "title": "The largest faiths",
+     "body": "About 2.3 billion people are Christian, 2 billion Muslim, 1.2 billion Hindu and 0.3 billion Buddhist; about 1.9 billion are unaffiliated.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion"
+     ],
+     "source": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+     "confidence": "high",
+     "as_of": "2020"
+    },
+    {
+     "id": "religions-overview-02",
+     "topic": "religions",
+     "unit": "overview",
+     "unit_title": "The big picture",
+     "order": 2,
+     "type": "fact",
+     "title": "Fastest growing",
+     "body": "Islam is the fastest-growing major religion, mainly because Muslims are younger and have more children on average.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion"
+     ],
+     "source": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+     "confidence": "high",
+     "as_of": "2020"
+    },
+    {
+     "id": "religions-overview-03",
+     "topic": "religions",
+     "unit": "overview",
+     "unit_title": "The big picture",
+     "order": 3,
+     "type": "fact",
+     "title": "Abrahamic family",
+     "body": "Judaism, Christianity and Islam all trace their roots to Abraham and worship one God.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion"
+     ],
+     "source": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-overview-04",
+     "topic": "religions",
+     "unit": "overview",
+     "unit_title": "The big picture",
+     "order": 4,
+     "type": "fact",
+     "title": "Dharmic family",
+     "body": "Hinduism, Buddhism, Jainism and Sikhism began in India and share ideas like karma and rebirth.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion"
+     ],
+     "source": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-overview-05",
+     "topic": "religions",
+     "unit": "overview",
+     "unit_title": "The big picture",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: The big picture",
+     "body": "",
+     "question": "Which is the world's largest religion?",
+     "options": [
+      "Christianity",
+      "Buddhism",
+      "Hinduism",
+      "Islam"
+     ],
+     "answer": "Christianity",
+     "explanation": "About 2.3 billion followers.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "cat:recall"
+     ],
+     "source": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-overview-06",
+     "topic": "religions",
+     "unit": "overview",
+     "unit_title": "The big picture",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: The big picture",
+     "body": "",
+     "question": "Which three religions are \"Abrahamic\"?",
+     "options": [
+      "Christianity, Sikhism, Islam",
+      "Judaism, Zoroastrianism, Christianity",
+      "Hinduism, Buddhism, Jainism",
+      "Judaism, Christianity, Islam"
+     ],
+     "answer": "Judaism, Christianity, Islam",
+     "explanation": "They trace roots to Abraham.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "cat:recall"
+     ],
+     "source": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "hinduism",
+   "title": "Hinduism",
+   "order": 2,
+   "cards": [
+    {
+     "id": "religions-hinduism-01",
+     "topic": "religions",
+     "unit": "hinduism",
+     "unit_title": "Hinduism",
+     "order": 1,
+     "type": "fact",
+     "title": "Oldest major religion",
+     "body": "Hinduism has roots over 3,500 years old in the Vedas, and it has no single founder.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:hinduism",
+      "country:IN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-hinduism-02",
+     "topic": "religions",
+     "unit": "hinduism",
+     "unit_title": "Hinduism",
+     "order": 2,
+     "type": "fact",
+     "title": "Key ideas",
+     "body": "Dharma (duty), karma (action and its effects), samsara (cycle of rebirth) and moksha (liberation).",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:hinduism",
+      "country:IN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-hinduism-03",
+     "topic": "religions",
+     "unit": "hinduism",
+     "unit_title": "Hinduism",
+     "order": 3,
+     "type": "fact",
+     "title": "Many gods, one reality",
+     "body": "Hindus worship many deities like Vishnu, Shiva and Devi, often seen as forms of one ultimate reality, Brahman.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:hinduism",
+      "country:IN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-hinduism-04",
+     "topic": "religions",
+     "unit": "hinduism",
+     "unit_title": "Hinduism",
+     "order": 4,
+     "type": "fact",
+     "title": "Festivals",
+     "body": "Diwali, the festival of lights, celebrates good over evil.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:hinduism",
+      "country:IN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-hinduism-05",
+     "topic": "religions",
+     "unit": "hinduism",
+     "unit_title": "Hinduism",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Hinduism",
+     "body": "",
+     "question": "What is samsara?",
+     "options": [
+      "A temple",
+      "A festival",
+      "A holy text",
+      "The cycle of rebirth"
+     ],
+     "answer": "The cycle of rebirth",
+     "explanation": "Escape from it is moksha.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:hinduism",
+      "country:IN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-hinduism-06",
+     "topic": "religions",
+     "unit": "hinduism",
+     "unit_title": "Hinduism",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Hinduism",
+     "body": "",
+     "question": "Which Hindu festival is the festival of lights?",
+     "options": [
+      "Holi",
+      "Pongal",
+      "Diwali",
+      "Navratri"
+     ],
+     "answer": "Diwali",
+     "explanation": "Celebrated in autumn.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:hinduism",
+      "country:IN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-hinduism-07",
+     "topic": "religions",
+     "unit": "hinduism",
+     "unit_title": "Hinduism",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Hinduism",
+     "body": "",
+     "question": "What are Hinduism's oldest scriptures?",
+     "options": [
+      "The Torah",
+      "The Vedas",
+      "The Quran",
+      "The Tripitaka"
+     ],
+     "answer": "The Vedas",
+     "explanation": "Over 3,000 years old.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:hinduism",
+      "country:IN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hinduism",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "judaism",
+   "title": "Judaism",
+   "order": 3,
+   "cards": [
+    {
+     "id": "religions-judaism-01",
+     "topic": "religions",
+     "unit": "judaism",
+     "unit_title": "Judaism",
+     "order": 1,
+     "type": "fact",
+     "title": "One God",
+     "body": "Judaism was among the first monotheistic religions, around 3,000 years old.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:judaism"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-judaism-02",
+     "topic": "religions",
+     "unit": "judaism",
+     "unit_title": "Judaism",
+     "order": 2,
+     "type": "fact",
+     "title": "Torah",
+     "body": "The Torah, the first five books of the Hebrew Bible, contains its laws.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:judaism"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-judaism-03",
+     "topic": "religions",
+     "unit": "judaism",
+     "unit_title": "Judaism",
+     "order": 3,
+     "type": "fact",
+     "title": "Diaspora",
+     "body": "After Rome destroyed the Temple in 70 AD, Jews spread worldwide.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:judaism"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-judaism-04",
+     "topic": "religions",
+     "unit": "judaism",
+     "unit_title": "Judaism",
+     "order": 4,
+     "type": "fact",
+     "title": "Small but influential",
+     "body": "There are about 15 million Jews, mostly in Israel and the US.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:judaism"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-judaism-05",
+     "topic": "religions",
+     "unit": "judaism",
+     "unit_title": "Judaism",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Judaism",
+     "body": "",
+     "question": "What is the Torah?",
+     "options": [
+      "A prayer",
+      "A synagogue",
+      "The first five books of the Hebrew Bible",
+      "A holiday"
+     ],
+     "answer": "The first five books of the Hebrew Bible",
+     "explanation": "It contains Jewish law.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:judaism",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-judaism-06",
+     "topic": "religions",
+     "unit": "judaism",
+     "unit_title": "Judaism",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Judaism",
+     "body": "",
+     "question": "What happened in 70 AD?",
+     "options": [
+      "The Talmud was written",
+      "Israel was founded",
+      "Moses lived",
+      "Rome destroyed the Second Temple"
+     ],
+     "answer": "Rome destroyed the Second Temple",
+     "explanation": "It began the diaspora.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:judaism",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Judaism",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "buddhism",
+   "title": "Buddhism",
+   "order": 4,
+   "cards": [
+    {
+     "id": "religions-buddhism-01",
+     "topic": "religions",
+     "unit": "buddhism",
+     "unit_title": "Buddhism",
+     "order": 1,
+     "type": "fact",
+     "title": "The Buddha",
+     "body": "Siddhartha Gautama, born in today's Nepal around the 5th century BC, became the Buddha (\"awakened one\").",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:buddhism"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-buddhism-02",
+     "topic": "religions",
+     "unit": "buddhism",
+     "unit_title": "Buddhism",
+     "order": 2,
+     "type": "fact",
+     "title": "Four Noble Truths",
+     "body": "Life involves suffering, suffering comes from craving, it can end, and the Eightfold Path leads there.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:buddhism"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-buddhism-03",
+     "topic": "religions",
+     "unit": "buddhism",
+     "unit_title": "Buddhism",
+     "order": 3,
+     "type": "fact",
+     "title": "Spread",
+     "body": "Buddhism spread across Asia; it almost vanished in India but thrives in Thailand, Japan and Sri Lanka.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:buddhism"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-buddhism-04",
+     "topic": "religions",
+     "unit": "buddhism",
+     "unit_title": "Buddhism",
+     "order": 4,
+     "type": "fact",
+     "title": "Two main schools",
+     "body": "Theravada is common in Southeast Asia; Mahayana in East Asia.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:buddhism"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-buddhism-05",
+     "topic": "religions",
+     "unit": "buddhism",
+     "unit_title": "Buddhism",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Buddhism",
+     "body": "",
+     "question": "Where was the Buddha born?",
+     "options": [
+      "Nepal",
+      "Sri Lanka",
+      "Tibet",
+      "India"
+     ],
+     "answer": "Nepal",
+     "explanation": "In Lumbini.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:buddhism",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-buddhism-06",
+     "topic": "religions",
+     "unit": "buddhism",
+     "unit_title": "Buddhism",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Buddhism",
+     "body": "",
+     "question": "What leads to the end of suffering in Buddhism?",
+     "options": [
+      "The Ten Commandments",
+      "The Five Pillars",
+      "The Eightfold Path",
+      "The Vedas"
+     ],
+     "answer": "The Eightfold Path",
+     "explanation": "Part of the Four Noble Truths.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:buddhism",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-buddhism-07",
+     "topic": "religions",
+     "unit": "buddhism",
+     "unit_title": "Buddhism",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Buddhism",
+     "body": "",
+     "question": "Which school is common in Southeast Asia?",
+     "options": [
+      "Mahayana",
+      "Vajrayana",
+      "Theravada",
+      "Zen"
+     ],
+     "answer": "Theravada",
+     "explanation": "\"Teaching of the elders\".",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:buddhism",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Buddhism",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "christianity",
+   "title": "Christianity",
+   "order": 5,
+   "cards": [
+    {
+     "id": "religions-christianity-01",
+     "topic": "religions",
+     "unit": "christianity",
+     "unit_title": "Christianity",
+     "order": 1,
+     "type": "fact",
+     "title": "Jesus",
+     "body": "Christianity is based on the life and teachings of Jesus of Nazareth, crucified around 30 AD.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:christianity"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-christianity-02",
+     "topic": "religions",
+     "unit": "christianity",
+     "unit_title": "Christianity",
+     "order": 2,
+     "type": "fact",
+     "title": "Spread",
+     "body": "Rome made it the state religion in 380.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:christianity"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-christianity-03",
+     "topic": "religions",
+     "unit": "christianity",
+     "unit_title": "Christianity",
+     "order": 3,
+     "type": "fact",
+     "title": "Splits",
+     "body": "The Great Schism of 1054 split Catholic and Orthodox; the Reformation created Protestantism.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:christianity"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-christianity-04",
+     "topic": "religions",
+     "unit": "christianity",
+     "unit_title": "Christianity",
+     "order": 4,
+     "type": "fact",
+     "title": "Global south",
+     "body": "Most Christians now live in Africa, Latin America and Asia.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:christianity"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-christianity-05",
+     "topic": "religions",
+     "unit": "christianity",
+     "unit_title": "Christianity",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Christianity",
+     "body": "",
+     "question": "When did Christianity split into Catholic and Orthodox?",
+     "options": [
+      "1517",
+      "1054",
+      "380",
+      "1648"
+     ],
+     "answer": "1054",
+     "explanation": "The Great Schism.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:christianity",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-christianity-06",
+     "topic": "religions",
+     "unit": "christianity",
+     "unit_title": "Christianity",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Christianity",
+     "body": "",
+     "question": "Where do most Christians live today?",
+     "options": [
+      "Middle East",
+      "Europe",
+      "North America",
+      "Global South"
+     ],
+     "answer": "Global South",
+     "explanation": "Africa is growing fastest.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:christianity",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Christianity",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "islam",
+   "title": "Islam",
+   "order": 6,
+   "cards": [
+    {
+     "id": "religions-islam-01",
+     "topic": "religions",
+     "unit": "islam",
+     "unit_title": "Islam",
+     "order": 1,
+     "type": "fact",
+     "title": "Muhammad",
+     "body": "Islam began with Muhammad in Mecca in the 610s; the Quran is believed to be God's word revealed to him.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:islam"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-islam-02",
+     "topic": "religions",
+     "unit": "islam",
+     "unit_title": "Islam",
+     "order": 2,
+     "type": "fact",
+     "title": "Five Pillars",
+     "body": "Faith, prayer, charity, fasting in Ramadan and pilgrimage to Mecca (Hajj).",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:islam"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-islam-03",
+     "topic": "religions",
+     "unit": "islam",
+     "unit_title": "Islam",
+     "order": 3,
+     "type": "fact",
+     "title": "Sunni and Shia",
+     "body": "A split over succession produced Sunni (about 85–90%) and Shia branches.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:islam"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-islam-04",
+     "topic": "religions",
+     "unit": "islam",
+     "unit_title": "Islam",
+     "order": 4,
+     "type": "fact",
+     "title": "Largest Muslim country",
+     "body": "Indonesia has the most Muslims; most Muslims are not Arab.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:islam"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-islam-05",
+     "topic": "religions",
+     "unit": "islam",
+     "unit_title": "Islam",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Islam",
+     "body": "",
+     "question": "What are the Five Pillars?",
+     "options": [
+      "Prayer, fasting, war, study, charity",
+      "Faith, prayer, charity, fasting, pilgrimage",
+      "Faith, sacrifice, music, prayer, hajj",
+      "Charity, law, art, prayer, fasting"
+     ],
+     "answer": "Faith, prayer, charity, fasting, pilgrimage",
+     "explanation": "Core duties of Islam.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:islam",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-islam-06",
+     "topic": "religions",
+     "unit": "islam",
+     "unit_title": "Islam",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Islam",
+     "body": "",
+     "question": "Which country has the most Muslims?",
+     "options": [
+      "Indonesia",
+      "Saudi Arabia",
+      "Pakistan",
+      "Egypt"
+     ],
+     "answer": "Indonesia",
+     "explanation": "About 240 million.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:islam",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-islam-07",
+     "topic": "religions",
+     "unit": "islam",
+     "unit_title": "Islam",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Islam",
+     "body": "",
+     "question": "What divides Sunni and Shia?",
+     "options": [
+      "The Quran",
+      "Ramadan",
+      "Succession after Muhammad",
+      "Prayer times"
+     ],
+     "answer": "Succession after Muhammad",
+     "explanation": "A split over leadership.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:islam",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Islam",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "sikhism",
+   "title": "Sikhism and others",
+   "order": 7,
+   "cards": [
+    {
+     "id": "religions-sikhism-01",
+     "topic": "religions",
+     "unit": "sikhism",
+     "unit_title": "Sikhism and others",
+     "order": 1,
+     "type": "fact",
+     "title": "Sikhism",
+     "body": "Guru Nanak founded Sikhism in Punjab around 1500. It has about 26 million followers.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:sikhism"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-sikhism-02",
+     "topic": "religions",
+     "unit": "sikhism",
+     "unit_title": "Sikhism and others",
+     "order": 2,
+     "type": "fact",
+     "title": "Golden Temple",
+     "body": "The Golden Temple in Amritsar serves free meals to up to 100,000 people a day.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:sikhism"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-sikhism-03",
+     "topic": "religions",
+     "unit": "sikhism",
+     "unit_title": "Sikhism and others",
+     "order": 3,
+     "type": "fact",
+     "title": "Zoroastrianism",
+     "body": "One of the oldest monotheistic faiths, from ancient Persia; Parsis in India keep it alive.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:sikhism"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-sikhism-04",
+     "topic": "religions",
+     "unit": "sikhism",
+     "unit_title": "Sikhism and others",
+     "order": 4,
+     "type": "fact",
+     "title": "Jainism",
+     "body": "Jainism teaches extreme nonviolence; some monks sweep the ground to avoid harming insects.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:sikhism"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-sikhism-05",
+     "topic": "religions",
+     "unit": "sikhism",
+     "unit_title": "Sikhism and others",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Sikhism and others",
+     "body": "",
+     "question": "Who founded Sikhism?",
+     "options": [
+      "Mahavira",
+      "Zoroaster",
+      "Guru Nanak",
+      "Guru Gobind Singh"
+     ],
+     "answer": "Guru Nanak",
+     "explanation": "Around 1500.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:sikhism",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-sikhism-06",
+     "topic": "religions",
+     "unit": "sikhism",
+     "unit_title": "Sikhism and others",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Sikhism and others",
+     "body": "",
+     "question": "Where is the Golden Temple?",
+     "options": [
+      "Delhi",
+      "Amritsar",
+      "Lahore",
+      "Varanasi"
+     ],
+     "answer": "Amritsar",
+     "explanation": "It serves free meals.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:sikhism",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-sikhism-07",
+     "topic": "religions",
+     "unit": "sikhism",
+     "unit_title": "Sikhism and others",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Sikhism and others",
+     "body": "",
+     "question": "Which religion teaches extreme nonviolence?",
+     "options": [
+      "Jainism",
+      "Sikhism",
+      "Shinto",
+      "Taoism"
+     ],
+     "answer": "Jainism",
+     "explanation": "Monks avoid harming insects.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "religion:sikhism",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Sikhism",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "east-asian",
+   "title": "East Asian traditions",
+   "order": 8,
+   "cards": [
+    {
+     "id": "religions-east-asian-01",
+     "topic": "religions",
+     "unit": "east-asian",
+     "unit_title": "East Asian traditions",
+     "order": 1,
+     "type": "fact",
+     "title": "Confucianism",
+     "body": "Confucius (551–479 BC) taught respect, family and good government.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion"
+     ],
+     "source": "https://en.wikipedia.org/wiki/East_Asian_religions",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-east-asian-02",
+     "topic": "religions",
+     "unit": "east-asian",
+     "unit_title": "East Asian traditions",
+     "order": 2,
+     "type": "fact",
+     "title": "Taoism",
+     "body": "Taoism teaches living in harmony with the Tao, \"the way\".",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion"
+     ],
+     "source": "https://en.wikipedia.org/wiki/East_Asian_religions",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-east-asian-03",
+     "topic": "religions",
+     "unit": "east-asian",
+     "unit_title": "East Asian traditions",
+     "order": 3,
+     "type": "fact",
+     "title": "Shinto",
+     "body": "Japan's Shinto honours kami, spirits in nature.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:religions",
+      "theme:religion"
+     ],
+     "source": "https://en.wikipedia.org/wiki/East_Asian_religions",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-east-asian-04",
+     "topic": "religions",
+     "unit": "east-asian",
+     "unit_title": "East Asian traditions",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: East Asian traditions",
+     "body": "",
+     "question": "Which tradition honours kami?",
+     "options": [
+      "Confucianism",
+      "Buddhism",
+      "Taoism",
+      "Shinto"
+     ],
+     "answer": "Shinto",
+     "explanation": "Native to Japan.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/East_Asian_religions",
+     "confidence": "high"
+    },
+    {
+     "id": "religions-east-asian-05",
+     "topic": "religions",
+     "unit": "east-asian",
+     "unit_title": "East Asian traditions",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: East Asian traditions",
+     "body": "",
+     "question": "What does \"Tao\" mean?",
+     "options": [
+      "Peace",
+      "Truth",
+      "The way",
+      "Heaven"
+     ],
+     "answer": "The way",
+     "explanation": "Central to Taoism.",
+     "difficulty": 2,
+     "tags": [
+      "topic:religions",
+      "theme:religion",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/East_Asian_religions",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

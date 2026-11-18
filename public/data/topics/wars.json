@@ -1,0 +1,1381 @@
+{
+ "id": "wars",
+ "title": "Wars that shaped the modern world",
+ "description": "The conflicts behind today's borders and alliances",
+ "schema": "card-v1",
+ "units": [
+  {
+   "id": "thirty-years",
+   "title": "Thirty Years' War (1618–1648)",
+   "order": 1,
+   "cards": [
+    {
+     "id": "wars-thirty-years-01",
+     "topic": "wars",
+     "unit": "thirty-years",
+     "unit_title": "Thirty Years' War (1618–1648)",
+     "order": 1,
+     "type": "fact",
+     "title": "Religious war",
+     "body": "It began as a Catholic–Protestant conflict in the Holy Roman Empire.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Thirty_Years%27_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-thirty-years-02",
+     "topic": "wars",
+     "unit": "thirty-years",
+     "unit_title": "Thirty Years' War (1618–1648)",
+     "order": 2,
+     "type": "fact",
+     "title": "Devastation",
+     "body": "Parts of Germany lost a third or more of their population.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Thirty_Years%27_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-thirty-years-03",
+     "topic": "wars",
+     "unit": "thirty-years",
+     "unit_title": "Thirty Years' War (1618–1648)",
+     "order": 3,
+     "type": "fact",
+     "title": "Peace of Westphalia",
+     "body": "The 1648 treaties created the idea of sovereign states, the basis of international law.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Thirty_Years%27_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-thirty-years-04",
+     "topic": "wars",
+     "unit": "thirty-years",
+     "unit_title": "Thirty Years' War (1618–1648)",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Thirty Years' War (1618–1648)",
+     "body": "",
+     "question": "What did the Peace of Westphalia establish?",
+     "options": [
+      "State sovereignty",
+      "Democracy",
+      "Monarchy",
+      "The EU"
+     ],
+     "answer": "State sovereignty",
+     "explanation": "In 1648.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Thirty_Years%27_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-thirty-years-05",
+     "topic": "wars",
+     "unit": "thirty-years",
+     "unit_title": "Thirty Years' War (1618–1648)",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Thirty Years' War (1618–1648)",
+     "body": "",
+     "question": "Where was the Thirty Years' War fought?",
+     "options": [
+      "Britain",
+      "Spain",
+      "Holy Roman Empire",
+      "France"
+     ],
+     "answer": "Holy Roman Empire",
+     "explanation": "Mostly in Germany.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Thirty_Years%27_War",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "seven-years",
+   "title": "Seven Years' War (1756–1763)",
+   "order": 2,
+   "cards": [
+    {
+     "id": "wars-seven-years-01",
+     "topic": "wars",
+     "unit": "seven-years",
+     "unit_title": "Seven Years' War (1756–1763)",
+     "order": 1,
+     "type": "fact",
+     "title": "First world war?",
+     "body": "Fighting spanned Europe, North America, India and the Caribbean.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Seven_Years%27_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-seven-years-02",
+     "topic": "wars",
+     "unit": "seven-years",
+     "unit_title": "Seven Years' War (1756–1763)",
+     "order": 2,
+     "type": "fact",
+     "title": "Britain wins",
+     "body": "Britain gained Canada and dominance in India.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Seven_Years%27_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-seven-years-03",
+     "topic": "wars",
+     "unit": "seven-years",
+     "unit_title": "Seven Years' War (1756–1763)",
+     "order": 3,
+     "type": "fact",
+     "title": "Costly",
+     "body": "War debts led Britain to tax its American colonies, sparking the American Revolution.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Seven_Years%27_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-seven-years-04",
+     "topic": "wars",
+     "unit": "seven-years",
+     "unit_title": "Seven Years' War (1756–1763)",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Seven Years' War (1756–1763)",
+     "body": "",
+     "question": "What did Britain gain in the Seven Years' War?",
+     "options": [
+      "Australia",
+      "Mexico",
+      "Brazil",
+      "Canada"
+     ],
+     "answer": "Canada",
+     "explanation": "From France.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Seven_Years%27_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-seven-years-05",
+     "topic": "wars",
+     "unit": "seven-years",
+     "unit_title": "Seven Years' War (1756–1763)",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Seven Years' War (1756–1763)",
+     "body": "",
+     "question": "Which revolution did the war's debts help trigger?",
+     "options": [
+      "Russian",
+      "American",
+      "Haitian",
+      "French"
+     ],
+     "answer": "American",
+     "explanation": "Taxes angered colonists.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Seven_Years%27_War",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "napoleonic",
+   "title": "Napoleonic Wars (1803–1815)",
+   "order": 3,
+   "cards": [
+    {
+     "id": "wars-napoleonic-01",
+     "topic": "wars",
+     "unit": "napoleonic",
+     "unit_title": "Napoleonic Wars (1803–1815)",
+     "order": 1,
+     "type": "fact",
+     "title": "Napoleon",
+     "body": "Napoleon conquered most of Europe.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern",
+      "country:FR"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Napoleonic_Wars",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-napoleonic-02",
+     "topic": "wars",
+     "unit": "napoleonic",
+     "unit_title": "Napoleonic Wars (1803–1815)",
+     "order": 2,
+     "type": "fact",
+     "title": "Russia 1812",
+     "body": "His invasion of Russia lost most of his army.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern",
+      "country:FR"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Napoleonic_Wars",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-napoleonic-03",
+     "topic": "wars",
+     "unit": "napoleonic",
+     "unit_title": "Napoleonic Wars (1803–1815)",
+     "order": 3,
+     "type": "fact",
+     "title": "Waterloo",
+     "body": "He was defeated in 1815 at Waterloo.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern",
+      "country:FR"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Napoleonic_Wars",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-napoleonic-04",
+     "topic": "wars",
+     "unit": "napoleonic",
+     "unit_title": "Napoleonic Wars (1803–1815)",
+     "order": 4,
+     "type": "fact",
+     "title": "Congress of Vienna",
+     "body": "The 1815 Congress redrew Europe's map.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern",
+      "country:FR"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Napoleonic_Wars",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-napoleonic-05",
+     "topic": "wars",
+     "unit": "napoleonic",
+     "unit_title": "Napoleonic Wars (1803–1815)",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Napoleonic Wars (1803–1815)",
+     "body": "",
+     "question": "Where was Napoleon finally defeated?",
+     "options": [
+      "Austerlitz",
+      "Moscow",
+      "Waterloo",
+      "Trafalgar"
+     ],
+     "answer": "Waterloo",
+     "explanation": "In 1815.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern",
+      "country:FR",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Napoleonic_Wars",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-napoleonic-06",
+     "topic": "wars",
+     "unit": "napoleonic",
+     "unit_title": "Napoleonic Wars (1803–1815)",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Napoleonic Wars (1803–1815)",
+     "body": "",
+     "question": "Which 1812 invasion destroyed Napoleon's army?",
+     "options": [
+      "Britain",
+      "Russia",
+      "Spain",
+      "Egypt"
+     ],
+     "answer": "Russia",
+     "explanation": "Winter and retreat.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern",
+      "country:FR",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Napoleonic_Wars",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "american-civil",
+   "title": "American Civil War (1861–1865)",
+   "order": 4,
+   "cards": [
+    {
+     "id": "wars-american-civil-01",
+     "topic": "wars",
+     "unit": "american-civil",
+     "unit_title": "American Civil War (1861–1865)",
+     "order": 1,
+     "type": "fact",
+     "title": "Slavery",
+     "body": "Southern states seceded to protect slavery.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:US"
+     ],
+     "source": "https://en.wikipedia.org/wiki/American_Civil_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-american-civil-02",
+     "topic": "wars",
+     "unit": "american-civil",
+     "unit_title": "American Civil War (1861–1865)",
+     "order": 2,
+     "type": "fact",
+     "title": "Deadliest",
+     "body": "An estimated 620,000 to 750,000 soldiers died, more than in any other US war.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:US"
+     ],
+     "source": "https://en.wikipedia.org/wiki/American_Civil_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-american-civil-03",
+     "topic": "wars",
+     "unit": "american-civil",
+     "unit_title": "American Civil War (1861–1865)",
+     "order": 3,
+     "type": "fact",
+     "title": "Results",
+     "body": "The Union won; slavery was abolished by the 13th Amendment.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:US"
+     ],
+     "source": "https://en.wikipedia.org/wiki/American_Civil_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-american-civil-04",
+     "topic": "wars",
+     "unit": "american-civil",
+     "unit_title": "American Civil War (1861–1865)",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: American Civil War (1861–1865)",
+     "body": "",
+     "question": "Which amendment abolished US slavery?",
+     "options": [
+      "14th",
+      "1st",
+      "13th",
+      "19th"
+     ],
+     "answer": "13th",
+     "explanation": "In 1865.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:US",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/American_Civil_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-american-civil-05",
+     "topic": "wars",
+     "unit": "american-civil",
+     "unit_title": "American Civil War (1861–1865)",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: American Civil War (1861–1865)",
+     "body": "",
+     "question": "About how many soldiers died in the US Civil War?",
+     "options": [
+      "About 62,000",
+      "About 2 million",
+      "About 6 million",
+      "About 620,000–750,000"
+     ],
+     "answer": "About 620,000–750,000",
+     "explanation": "The deadliest US war; older counts say 620,000, newer census studies about 750,000.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:US",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/American_Civil_War",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "ww1",
+   "title": "World War I (1914–1918)",
+   "order": 5,
+   "cards": [
+    {
+     "id": "wars-ww1-01",
+     "topic": "wars",
+     "unit": "ww1",
+     "unit_title": "World War I (1914–1918)",
+     "order": 1,
+     "type": "fact",
+     "title": "Spark",
+     "body": "The assassination of Franz Ferdinand in Sarajevo triggered alliances.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/World_War_I",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ww1-02",
+     "topic": "wars",
+     "unit": "ww1",
+     "unit_title": "World War I (1914–1918)",
+     "order": 2,
+     "type": "fact",
+     "title": "Trenches",
+     "body": "Western Front battles like the Somme killed hundreds of thousands for little ground.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/World_War_I",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ww1-03",
+     "topic": "wars",
+     "unit": "ww1",
+     "unit_title": "World War I (1914–1918)",
+     "order": 3,
+     "type": "fact",
+     "title": "New world",
+     "body": "Empires collapsed, and new states like Poland and Czechoslovakia formed.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/World_War_I",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ww1-04",
+     "topic": "wars",
+     "unit": "ww1",
+     "unit_title": "World War I (1914–1918)",
+     "order": 4,
+     "type": "fact",
+     "title": "Versailles",
+     "body": "The harsh 1919 treaty fed German resentment.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/World_War_I",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ww1-05",
+     "topic": "wars",
+     "unit": "ww1",
+     "unit_title": "World War I (1914–1918)",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: World War I (1914–1918)",
+     "body": "",
+     "question": "What sparked WWI?",
+     "options": [
+      "Pearl Harbor",
+      "Germany's invasion of Poland",
+      "Russian Revolution",
+      "Franz Ferdinand's assassination"
+     ],
+     "answer": "Franz Ferdinand's assassination",
+     "explanation": "In 1914.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/World_War_I",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ww1-06",
+     "topic": "wars",
+     "unit": "ww1",
+     "unit_title": "World War I (1914–1918)",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: World War I (1914–1918)",
+     "body": "",
+     "question": "Which treaty ended WWI with Germany?",
+     "options": [
+      "Vienna",
+      "Versailles",
+      "Utrecht",
+      "Westphalia"
+     ],
+     "answer": "Versailles",
+     "explanation": "Signed in 1919.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/World_War_I",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "ww2",
+   "title": "World War II (1939–1945)",
+   "order": 6,
+   "cards": [
+    {
+     "id": "wars-ww2-01",
+     "topic": "wars",
+     "unit": "ww2",
+     "unit_title": "World War II (1939–1945)",
+     "order": 1,
+     "type": "fact",
+     "title": "Start",
+     "body": "Germany invaded Poland on 1 September 1939.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/World_War_II",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ww2-02",
+     "topic": "wars",
+     "unit": "ww2",
+     "unit_title": "World War II (1939–1945)",
+     "order": 2,
+     "type": "fact",
+     "title": "Global",
+     "body": "Japan attacked Pearl Harbor in 1941, bringing in the US.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/World_War_II",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ww2-03",
+     "topic": "wars",
+     "unit": "ww2",
+     "unit_title": "World War II (1939–1945)",
+     "order": 3,
+     "type": "fact",
+     "title": "Turning points",
+     "body": "Stalingrad (1942–43) and D-Day (1944) turned the tide.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/World_War_II",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ww2-04",
+     "topic": "wars",
+     "unit": "ww2",
+     "unit_title": "World War II (1939–1945)",
+     "order": 4,
+     "type": "fact",
+     "title": "Aftermath",
+     "body": "The UN was created, and the US and USSR emerged as superpowers.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/World_War_II",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ww2-05",
+     "topic": "wars",
+     "unit": "ww2",
+     "unit_title": "World War II (1939–1945)",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: World War II (1939–1945)",
+     "body": "",
+     "question": "Which battle was a turning point on the Eastern Front?",
+     "options": [
+      "Stalingrad",
+      "El Alamein",
+      "Midway",
+      "Normandy"
+     ],
+     "answer": "Stalingrad",
+     "explanation": "1942–43.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/World_War_II",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ww2-06",
+     "topic": "wars",
+     "unit": "ww2",
+     "unit_title": "World War II (1939–1945)",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: World War II (1939–1945)",
+     "body": "",
+     "question": "When did Japan attack Pearl Harbor?",
+     "options": [
+      "1941",
+      "1945",
+      "1944",
+      "1939"
+     ],
+     "answer": "1941",
+     "explanation": "7 December.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/World_War_II",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "korean",
+   "title": "Korean War (1950–1953)",
+   "order": 7,
+   "cards": [
+    {
+     "id": "wars-korean-01",
+     "topic": "wars",
+     "unit": "korean",
+     "unit_title": "Korean War (1950–1953)",
+     "order": 1,
+     "type": "fact",
+     "title": "Invasion",
+     "body": "North Korea invaded the South in 1950.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:KR",
+      "country:KP"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Korean_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-korean-02",
+     "topic": "wars",
+     "unit": "korean",
+     "unit_title": "Korean War (1950–1953)",
+     "order": 2,
+     "type": "fact",
+     "title": "UN forces",
+     "body": "A US-led UN force fought for the South; China joined the North.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:KR",
+      "country:KP"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Korean_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-korean-03",
+     "topic": "wars",
+     "unit": "korean",
+     "unit_title": "Korean War (1950–1953)",
+     "order": 3,
+     "type": "fact",
+     "title": "Armistice",
+     "body": "An armistice in 1953 ended fighting, but no peace treaty was signed.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:KR",
+      "country:KP"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Korean_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-korean-04",
+     "topic": "wars",
+     "unit": "korean",
+     "unit_title": "Korean War (1950–1953)",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Korean War (1950–1953)",
+     "body": "",
+     "question": "How did the Korean War end?",
+     "options": [
+      "Unification",
+      "A peace treaty",
+      "An armistice",
+      "Surrender"
+     ],
+     "answer": "An armistice",
+     "explanation": "No peace treaty was signed.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:KR",
+      "country:KP",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Korean_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-korean-05",
+     "topic": "wars",
+     "unit": "korean",
+     "unit_title": "Korean War (1950–1953)",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Korean War (1950–1953)",
+     "body": "",
+     "question": "Which country joined North Korea?",
+     "options": [
+      "Russia directly",
+      "China",
+      "Japan",
+      "Vietnam"
+     ],
+     "answer": "China",
+     "explanation": "In late 1950.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:KR",
+      "country:KP",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Korean_War",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "vietnam",
+   "title": "Vietnam War (1955–1975)",
+   "order": 8,
+   "cards": [
+    {
+     "id": "wars-vietnam-01",
+     "topic": "wars",
+     "unit": "vietnam",
+     "unit_title": "Vietnam War (1955–1975)",
+     "order": 1,
+     "type": "fact",
+     "title": "Cold War proxy",
+     "body": "The communist North fought the US-backed South.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:VN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Vietnam_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-vietnam-02",
+     "topic": "wars",
+     "unit": "vietnam",
+     "unit_title": "Vietnam War (1955–1975)",
+     "order": 2,
+     "type": "fact",
+     "title": "US involvement",
+     "body": "Over 58,000 Americans and millions of Vietnamese died.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:VN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Vietnam_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-vietnam-03",
+     "topic": "wars",
+     "unit": "vietnam",
+     "unit_title": "Vietnam War (1955–1975)",
+     "order": 3,
+     "type": "fact",
+     "title": "End",
+     "body": "Saigon fell in 1975, uniting Vietnam under communist rule.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:VN"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Vietnam_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-vietnam-04",
+     "topic": "wars",
+     "unit": "vietnam",
+     "unit_title": "Vietnam War (1955–1975)",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Vietnam War (1955–1975)",
+     "body": "",
+     "question": "When did Saigon fall?",
+     "options": [
+      "1968",
+      "1975",
+      "1980",
+      "1954"
+     ],
+     "answer": "1975",
+     "explanation": "Ending the war.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:VN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Vietnam_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-vietnam-05",
+     "topic": "wars",
+     "unit": "vietnam",
+     "unit_title": "Vietnam War (1955–1975)",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Vietnam War (1955–1975)",
+     "body": "",
+     "question": "About how many Americans died in Vietnam?",
+     "options": [
+      "About 1 million",
+      "Over 500,000",
+      "About 5,000",
+      "Over 58,000"
+     ],
+     "answer": "Over 58,000",
+     "explanation": "Millions of Vietnamese died.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:VN",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Vietnam_War",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "gulf-iraq",
+   "title": "Gulf Wars (1991, 2003)",
+   "order": 9,
+   "cards": [
+    {
+     "id": "wars-gulf-iraq-01",
+     "topic": "wars",
+     "unit": "gulf-iraq",
+     "unit_title": "Gulf Wars (1991, 2003)",
+     "order": 1,
+     "type": "fact",
+     "title": "1991",
+     "body": "A US-led coalition expelled Iraq from Kuwait.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:IQ"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Iraq_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-gulf-iraq-02",
+     "topic": "wars",
+     "unit": "gulf-iraq",
+     "unit_title": "Gulf Wars (1991, 2003)",
+     "order": 2,
+     "type": "fact",
+     "title": "2003",
+     "body": "The US invaded Iraq, toppling Saddam Hussein. No weapons of mass destruction were found.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:IQ"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Iraq_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-gulf-iraq-03",
+     "topic": "wars",
+     "unit": "gulf-iraq",
+     "unit_title": "Gulf Wars (1991, 2003)",
+     "order": 3,
+     "type": "fact",
+     "title": "Aftermath",
+     "body": "Insurgency and the rise of ISIS followed.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:IQ"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Iraq_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-gulf-iraq-04",
+     "topic": "wars",
+     "unit": "gulf-iraq",
+     "unit_title": "Gulf Wars (1991, 2003)",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Gulf Wars (1991, 2003)",
+     "body": "",
+     "question": "What did the 1991 Gulf War do?",
+     "options": [
+      "Created ISIS",
+      "Toppled Saddam",
+      "Freed Iran",
+      "Expelled Iraq from Kuwait"
+     ],
+     "answer": "Expelled Iraq from Kuwait",
+     "explanation": "A US-led coalition.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:IQ",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Iraq_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-gulf-iraq-05",
+     "topic": "wars",
+     "unit": "gulf-iraq",
+     "unit_title": "Gulf Wars (1991, 2003)",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Gulf Wars (1991, 2003)",
+     "body": "",
+     "question": "What was not found after the 2003 invasion?",
+     "options": [
+      "Soldiers",
+      "Weapons of mass destruction",
+      "Oil",
+      "Saddam"
+     ],
+     "answer": "Weapons of mass destruction",
+     "explanation": "The war's main justification.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:IQ",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Iraq_War",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "title": "Russia–Ukraine war (2014–)",
+   "order": 10,
+   "cards": [
+    {
+     "id": "wars-ukraine-01",
+     "topic": "wars",
+     "unit": "ukraine",
+     "unit_title": "Russia–Ukraine war (2014–)",
+     "order": 1,
+     "type": "fact",
+     "title": "2014",
+     "body": "Russia annexed Crimea and backed separatists in the Donbas.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:UA",
+      "country:RU"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Russo-Ukrainian_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ukraine-02",
+     "topic": "wars",
+     "unit": "ukraine",
+     "unit_title": "Russia–Ukraine war (2014–)",
+     "order": 2,
+     "type": "fact",
+     "title": "2022",
+     "body": "Russia launched a full-scale invasion on 24 February 2022.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:UA",
+      "country:RU"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Russo-Ukrainian_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ukraine-03",
+     "topic": "wars",
+     "unit": "ukraine",
+     "unit_title": "Russia–Ukraine war (2014–)",
+     "order": 3,
+     "type": "fact",
+     "title": "Impact",
+     "body": "The war is Europe's largest since 1945 and led Finland and Sweden to join NATO.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:UA",
+      "country:RU"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Russo-Ukrainian_War",
+     "confidence": "high",
+     "as_of": "2025"
+    },
+    {
+     "id": "wars-ukraine-04",
+     "topic": "wars",
+     "unit": "ukraine",
+     "unit_title": "Russia–Ukraine war (2014–)",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Russia–Ukraine war (2014–)",
+     "body": "",
+     "question": "When did Russia annex Crimea?",
+     "options": [
+      "2014",
+      "1991",
+      "2022",
+      "2008"
+     ],
+     "answer": "2014",
+     "explanation": "After protests in Kyiv.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:UA",
+      "country:RU",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Russo-Ukrainian_War",
+     "confidence": "high"
+    },
+    {
+     "id": "wars-ukraine-05",
+     "topic": "wars",
+     "unit": "ukraine",
+     "unit_title": "Russia–Ukraine war (2014–)",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Russia–Ukraine war (2014–)",
+     "body": "",
+     "question": "Which countries joined NATO after the invasion?",
+     "options": [
+      "Moldova and Serbia",
+      "Ukraine and Georgia",
+      "Finland and Sweden",
+      "Austria and Ireland"
+     ],
+     "answer": "Finland and Sweden",
+     "explanation": "In 2023 and 2024.",
+     "difficulty": 2,
+     "tags": [
+      "topic:wars",
+      "theme:war",
+      "country:UA",
+      "country:RU",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Russo-Ukrainian_War",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

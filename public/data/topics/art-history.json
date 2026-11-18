@@ -1,0 +1,890 @@
+{
+ "id": "art-history",
+ "title": "Art history",
+ "description": "From cave paintings to contemporary art",
+ "schema": "card-v1",
+ "units": [
+  {
+   "id": "prehistoric-ancient",
+   "title": "Prehistoric and ancient art",
+   "order": 1,
+   "cards": [
+    {
+     "id": "art-history-prehistoric-ancient-01",
+     "topic": "art-history",
+     "unit": "prehistoric-ancient",
+     "unit_title": "Prehistoric and ancient art",
+     "order": 1,
+     "type": "fact",
+     "title": "Cave art",
+     "body": "Lascaux and Chauvet caves have paintings over 17,000 and 30,000 years old.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistoric_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-prehistoric-ancient-02",
+     "topic": "art-history",
+     "unit": "prehistoric-ancient",
+     "unit_title": "Prehistoric and ancient art",
+     "order": 2,
+     "type": "fact",
+     "title": "Egyptian art",
+     "body": "Egyptian figures were shown with the head in profile and the body facing forward.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistoric_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-prehistoric-ancient-03",
+     "topic": "art-history",
+     "unit": "prehistoric-ancient",
+     "unit_title": "Prehistoric and ancient art",
+     "order": 3,
+     "type": "fact",
+     "title": "Greek sculpture",
+     "body": "Greek sculptors idealised the human body; contrapposto made figures look natural.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistoric_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-prehistoric-ancient-04",
+     "topic": "art-history",
+     "unit": "prehistoric-ancient",
+     "unit_title": "Prehistoric and ancient art",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Prehistoric and ancient art",
+     "body": "",
+     "question": "Which famous painted cave is in Spain, not France?",
+     "options": [
+      "Lascaux",
+      "Cosquer",
+      "Chauvet",
+      "Altamira"
+     ],
+     "answer": "Altamira",
+     "explanation": "Altamira's bison were the first cave paintings to be recognised, in 1879.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistoric_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-prehistoric-ancient-05",
+     "topic": "art-history",
+     "unit": "prehistoric-ancient",
+     "unit_title": "Prehistoric and ancient art",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Prehistoric and ancient art",
+     "body": "",
+     "question": "What is contrapposto?",
+     "options": [
+      "A pigment",
+      "A building",
+      "A natural stance with weight on one leg",
+      "A painting technique"
+     ],
+     "answer": "A natural stance with weight on one leg",
+     "explanation": "Greek innovation.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistoric_art",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "renaissance",
+   "title": "Renaissance",
+   "order": 2,
+   "cards": [
+    {
+     "id": "art-history-renaissance-01",
+     "topic": "art-history",
+     "unit": "renaissance",
+     "unit_title": "Renaissance",
+     "order": 1,
+     "type": "fact",
+     "title": "Rebirth",
+     "body": "The Renaissance revived classical ideals in Italy in the 1400s–1500s.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Renaissance_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-renaissance-02",
+     "topic": "art-history",
+     "unit": "renaissance",
+     "unit_title": "Renaissance",
+     "order": 2,
+     "type": "fact",
+     "title": "Perspective",
+     "body": "Brunelleschi developed linear perspective around 1415.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Renaissance_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-renaissance-03",
+     "topic": "art-history",
+     "unit": "renaissance",
+     "unit_title": "Renaissance",
+     "order": 3,
+     "type": "fact",
+     "title": "Leonardo",
+     "body": "Leonardo da Vinci painted the Mona Lisa and The Last Supper.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Renaissance_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-renaissance-04",
+     "topic": "art-history",
+     "unit": "renaissance",
+     "unit_title": "Renaissance",
+     "order": 4,
+     "type": "fact",
+     "title": "Michelangelo",
+     "body": "Michelangelo carved David and painted the Sistine Chapel ceiling.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Renaissance_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-renaissance-05",
+     "topic": "art-history",
+     "unit": "renaissance",
+     "unit_title": "Renaissance",
+     "order": 5,
+     "type": "fact",
+     "title": "Northern Renaissance",
+     "body": "Jan van Eyck and Dürer made detailed oil paintings and prints.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Renaissance_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-renaissance-06",
+     "topic": "art-history",
+     "unit": "renaissance",
+     "unit_title": "Renaissance",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Renaissance",
+     "body": "",
+     "question": "Who painted the Mona Lisa?",
+     "options": [
+      "Leonardo da Vinci",
+      "Botticelli",
+      "Raphael",
+      "Michelangelo"
+     ],
+     "answer": "Leonardo da Vinci",
+     "explanation": "Around 1503–1519.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Renaissance_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-renaissance-07",
+     "topic": "art-history",
+     "unit": "renaissance",
+     "unit_title": "Renaissance",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Renaissance",
+     "body": "",
+     "question": "Who developed linear perspective?",
+     "options": [
+      "Brunelleschi",
+      "Titian",
+      "Donatello",
+      "Giotto"
+     ],
+     "answer": "Brunelleschi",
+     "explanation": "Around 1415.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Renaissance_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-renaissance-08",
+     "topic": "art-history",
+     "unit": "renaissance",
+     "unit_title": "Renaissance",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: Renaissance",
+     "body": "",
+     "question": "Who carved David?",
+     "options": [
+      "Michelangelo",
+      "Leonardo",
+      "Bernini",
+      "Donatello"
+     ],
+     "answer": "Michelangelo",
+     "explanation": "In 1501–1504.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Renaissance_art",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "baroque",
+   "title": "Baroque and Dutch Golden Age",
+   "order": 3,
+   "cards": [
+    {
+     "id": "art-history-baroque-01",
+     "topic": "art-history",
+     "unit": "baroque",
+     "unit_title": "Baroque and Dutch Golden Age",
+     "order": 1,
+     "type": "fact",
+     "title": "Drama",
+     "body": "Baroque art used dramatic light, like Caravaggio's chiaroscuro.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Baroque_painting",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-baroque-02",
+     "topic": "art-history",
+     "unit": "baroque",
+     "unit_title": "Baroque and Dutch Golden Age",
+     "order": 2,
+     "type": "fact",
+     "title": "Rembrandt and Vermeer",
+     "body": "Dutch painters showed everyday life; Vermeer painted \"Girl with a Pearl Earring\".",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Baroque_painting",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-baroque-03",
+     "topic": "art-history",
+     "unit": "baroque",
+     "unit_title": "Baroque and Dutch Golden Age",
+     "order": 3,
+     "type": "question",
+     "title": "Recall: Baroque and Dutch Golden Age",
+     "body": "",
+     "question": "Which painter is famous for dramatic light and shadow?",
+     "options": [
+      "El Greco",
+      "Caravaggio",
+      "Vermeer",
+      "Rubens"
+     ],
+     "answer": "Caravaggio",
+     "explanation": "Chiaroscuro.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Baroque_painting",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-baroque-04",
+     "topic": "art-history",
+     "unit": "baroque",
+     "unit_title": "Baroque and Dutch Golden Age",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Baroque and Dutch Golden Age",
+     "body": "",
+     "question": "Who painted \"Girl with a Pearl Earring\"?",
+     "options": [
+      "Rembrandt",
+      "Rubens",
+      "Hals",
+      "Vermeer"
+     ],
+     "answer": "Vermeer",
+     "explanation": "Around 1665.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Baroque_painting",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "impressionism",
+   "title": "Impressionism and Post-Impressionism",
+   "order": 4,
+   "cards": [
+    {
+     "id": "art-history-impressionism-01",
+     "topic": "art-history",
+     "unit": "impressionism",
+     "unit_title": "Impressionism and Post-Impressionism",
+     "order": 1,
+     "type": "fact",
+     "title": "Impression",
+     "body": "Monet's \"Impression, Sunrise\" (1872) named the movement.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Impressionism",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-impressionism-02",
+     "topic": "art-history",
+     "unit": "impressionism",
+     "unit_title": "Impressionism and Post-Impressionism",
+     "order": 2,
+     "type": "fact",
+     "title": "Light",
+     "body": "Impressionists painted outdoors to capture light.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Impressionism",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-impressionism-03",
+     "topic": "art-history",
+     "unit": "impressionism",
+     "unit_title": "Impressionism and Post-Impressionism",
+     "order": 3,
+     "type": "fact",
+     "title": "Van Gogh",
+     "body": "Van Gogh sold almost no paintings in his life; \"The Starry Night\" is now iconic.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Impressionism",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-impressionism-04",
+     "topic": "art-history",
+     "unit": "impressionism",
+     "unit_title": "Impressionism and Post-Impressionism",
+     "order": 4,
+     "type": "fact",
+     "title": "Cézanne",
+     "body": "Cézanne's shapes paved the way for Cubism.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Impressionism",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-impressionism-05",
+     "topic": "art-history",
+     "unit": "impressionism",
+     "unit_title": "Impressionism and Post-Impressionism",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Impressionism and Post-Impressionism",
+     "body": "",
+     "question": "Which painting named Impressionism?",
+     "options": [
+      "Impression, Sunrise",
+      "Starry Night",
+      "The Scream",
+      "Water Lilies"
+     ],
+     "answer": "Impression, Sunrise",
+     "explanation": "By Monet.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Impressionism",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-impressionism-06",
+     "topic": "art-history",
+     "unit": "impressionism",
+     "unit_title": "Impressionism and Post-Impressionism",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Impressionism and Post-Impressionism",
+     "body": "",
+     "question": "How many paintings did Van Gogh sell in his life?",
+     "options": [
+      "Thousands",
+      "None at all",
+      "Very few",
+      "Hundreds"
+     ],
+     "answer": "Very few",
+     "explanation": "Possibly just one.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Impressionism",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "modern",
+   "title": "Modern art",
+   "order": 5,
+   "cards": [
+    {
+     "id": "art-history-modern-01",
+     "topic": "art-history",
+     "unit": "modern",
+     "unit_title": "Modern art",
+     "order": 1,
+     "type": "fact",
+     "title": "Cubism",
+     "body": "Picasso and Braque broke objects into geometric shapes.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-modern-02",
+     "topic": "art-history",
+     "unit": "modern",
+     "unit_title": "Modern art",
+     "order": 2,
+     "type": "fact",
+     "title": "Surrealism",
+     "body": "Dalí and Magritte painted dreamlike scenes.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-modern-03",
+     "topic": "art-history",
+     "unit": "modern",
+     "unit_title": "Modern art",
+     "order": 3,
+     "type": "fact",
+     "title": "Abstract",
+     "body": "Kandinsky and Pollock abandoned depicting objects.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-modern-04",
+     "topic": "art-history",
+     "unit": "modern",
+     "unit_title": "Modern art",
+     "order": 4,
+     "type": "fact",
+     "title": "Pop Art",
+     "body": "Warhol used soup cans and Marilyn Monroe.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-modern-05",
+     "topic": "art-history",
+     "unit": "modern",
+     "unit_title": "Modern art",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Modern art",
+     "body": "",
+     "question": "Who co-founded Cubism?",
+     "options": [
+      "Warhol and Lichtenstein",
+      "Dalí and Magritte",
+      "Picasso and Braque",
+      "Monet and Renoir"
+     ],
+     "answer": "Picasso and Braque",
+     "explanation": "Around 1907.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-modern-06",
+     "topic": "art-history",
+     "unit": "modern",
+     "unit_title": "Modern art",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Modern art",
+     "body": "",
+     "question": "Which artist painted melting clocks?",
+     "options": [
+      "Dalí",
+      "Miró",
+      "Picasso",
+      "Magritte"
+     ],
+     "answer": "Dalí",
+     "explanation": "\"The Persistence of Memory\".",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_art",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-modern-07",
+     "topic": "art-history",
+     "unit": "modern",
+     "unit_title": "Modern art",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Modern art",
+     "body": "",
+     "question": "Who made soup cans into art?",
+     "options": [
+      "Jackson Pollock",
+      "Andy Warhol",
+      "Keith Haring",
+      "Roy Lichtenstein"
+     ],
+     "answer": "Andy Warhol",
+     "explanation": "In 1962.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_art",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Art beyond Europe",
+   "order": 6,
+   "cards": [
+    {
+     "id": "art-history-world-01",
+     "topic": "art-history",
+     "unit": "world",
+     "unit_title": "Art beyond Europe",
+     "order": 1,
+     "type": "fact",
+     "title": "Ukiyo-e",
+     "body": "Hokusai's \"Great Wave\" is a Japanese woodblock print.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ukiyo-e",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-world-02",
+     "topic": "art-history",
+     "unit": "world",
+     "unit_title": "Art beyond Europe",
+     "order": 2,
+     "type": "fact",
+     "title": "Islamic art",
+     "body": "Islamic art uses geometry and calligraphy.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ukiyo-e",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-world-03",
+     "topic": "art-history",
+     "unit": "world",
+     "unit_title": "Art beyond Europe",
+     "order": 3,
+     "type": "fact",
+     "title": "African art",
+     "body": "African masks influenced Picasso.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:art-history",
+      "theme:art"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ukiyo-e",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-world-04",
+     "topic": "art-history",
+     "unit": "world",
+     "unit_title": "Art beyond Europe",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Art beyond Europe",
+     "body": "",
+     "question": "Who made \"The Great Wave off Kanagawa\"?",
+     "options": [
+      "Basho",
+      "Hokusai",
+      "Utamaro",
+      "Hiroshige"
+     ],
+     "answer": "Hokusai",
+     "explanation": "Around 1831.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ukiyo-e",
+     "confidence": "high"
+    },
+    {
+     "id": "art-history-world-05",
+     "topic": "art-history",
+     "unit": "world",
+     "unit_title": "Art beyond Europe",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Art beyond Europe",
+     "body": "",
+     "question": "What inspired Picasso's early Cubism?",
+     "options": [
+      "Japanese prints",
+      "Chinese scrolls",
+      "African masks",
+      "Egyptian murals"
+     ],
+     "answer": "African masks",
+     "explanation": "Seen in Paris.",
+     "difficulty": 2,
+     "tags": [
+      "topic:art-history",
+      "theme:art",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ukiyo-e",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

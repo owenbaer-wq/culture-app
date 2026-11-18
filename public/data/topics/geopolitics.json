@@ -1,0 +1,693 @@
+{
+ "id": "geopolitics",
+ "title": "Geopolitics today",
+ "description": "The big rivalries and flashpoints of the mid-2020s",
+ "schema": "card-v1",
+ "units": [
+  {
+   "id": "us-china",
+   "title": "US–China rivalry",
+   "order": 1,
+   "cards": [
+    {
+     "id": "geopolitics-us-china-01",
+     "topic": "geopolitics",
+     "unit": "us-china",
+     "unit_title": "US–China rivalry",
+     "order": 1,
+     "type": "fact",
+     "title": "Two superpowers",
+     "body": "The US and China compete in trade, technology and military power.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_relations",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "geopolitics-us-china-02",
+     "topic": "geopolitics",
+     "unit": "us-china",
+     "unit_title": "US–China rivalry",
+     "order": 2,
+     "type": "fact",
+     "title": "Chips",
+     "body": "Export controls target advanced chips and AI.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_relations",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "geopolitics-us-china-03",
+     "topic": "geopolitics",
+     "unit": "us-china",
+     "unit_title": "US–China rivalry",
+     "order": 3,
+     "type": "fact",
+     "title": "Trade war",
+     "body": "Tariffs escalated in 2018 and again in 2025.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_relations",
+     "confidence": "high",
+     "as_of": "2025"
+    },
+    {
+     "id": "geopolitics-us-china-04",
+     "topic": "geopolitics",
+     "unit": "us-china",
+     "unit_title": "US–China rivalry",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: US–China rivalry",
+     "body": "",
+     "question": "Which technology do US export controls focus on?",
+     "options": [
+      "Steel",
+      "Cars",
+      "Food",
+      "Advanced chips"
+     ],
+     "answer": "Advanced chips",
+     "explanation": "For AI and military use.",
+     "difficulty": 2,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_relations",
+     "confidence": "high"
+    },
+    {
+     "id": "geopolitics-us-china-05",
+     "topic": "geopolitics",
+     "unit": "us-china",
+     "unit_title": "US–China rivalry",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: US–China rivalry",
+     "body": "",
+     "question": "When did US–China tariffs escalate again?",
+     "options": [
+      "1999",
+      "2025",
+      "2010",
+      "2001"
+     ],
+     "answer": "2025",
+     "explanation": "After 2018 tensions.",
+     "difficulty": 2,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_relations",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "title": "Taiwan Strait",
+   "order": 2,
+   "cards": [
+    {
+     "id": "geopolitics-taiwan-01",
+     "topic": "geopolitics",
+     "unit": "taiwan",
+     "unit_title": "Taiwan Strait",
+     "order": 1,
+     "type": "fact",
+     "title": "Claim",
+     "body": "China claims Taiwan and has not ruled out force.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Cross-Strait_relations",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "geopolitics-taiwan-02",
+     "topic": "geopolitics",
+     "unit": "taiwan",
+     "unit_title": "Taiwan Strait",
+     "order": 2,
+     "type": "fact",
+     "title": "Chips",
+     "body": "Taiwan's chips make it globally important.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Cross-Strait_relations",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "geopolitics-taiwan-03",
+     "topic": "geopolitics",
+     "unit": "taiwan",
+     "unit_title": "Taiwan Strait",
+     "order": 3,
+     "type": "question",
+     "title": "Recall: Taiwan Strait",
+     "body": "",
+     "question": "Which company makes Taiwan strategically vital?",
+     "options": [
+      "Samsung",
+      "TSMC",
+      "Sony",
+      "Intel"
+     ],
+     "answer": "TSMC",
+     "explanation": "Advanced chips.",
+     "difficulty": 2,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Cross-Strait_relations",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "russia-ukraine",
+   "title": "Russia, Ukraine and Europe",
+   "order": 3,
+   "cards": [
+    {
+     "id": "geopolitics-russia-ukraine-01",
+     "topic": "geopolitics",
+     "unit": "russia-ukraine",
+     "unit_title": "Russia, Ukraine and Europe",
+     "order": 1,
+     "type": "fact",
+     "title": "The war",
+     "body": "Russia's full invasion since 2022 is Europe's largest war since 1945.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "geopolitics-russia-ukraine-02",
+     "topic": "geopolitics",
+     "unit": "russia-ukraine",
+     "unit_title": "Russia, Ukraine and Europe",
+     "order": 2,
+     "type": "fact",
+     "title": "NATO grows",
+     "body": "Finland and Sweden joined NATO.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "geopolitics-russia-ukraine-03",
+     "topic": "geopolitics",
+     "unit": "russia-ukraine",
+     "unit_title": "Russia, Ukraine and Europe",
+     "order": 3,
+     "type": "fact",
+     "title": "Energy",
+     "body": "Europe cut Russian gas imports sharply.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine",
+     "confidence": "high",
+     "as_of": "2025"
+    },
+    {
+     "id": "geopolitics-russia-ukraine-04",
+     "topic": "geopolitics",
+     "unit": "russia-ukraine",
+     "unit_title": "Russia, Ukraine and Europe",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Russia, Ukraine and Europe",
+     "body": "",
+     "question": "What did Europe cut after 2022?",
+     "options": [
+      "Chinese trade",
+      "US imports",
+      "Oil from Norway",
+      "Russian gas"
+     ],
+     "answer": "Russian gas",
+     "explanation": "To reduce dependence.",
+     "difficulty": 2,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "middle-east",
+   "title": "Middle East",
+   "order": 4,
+   "cards": [
+    {
+     "id": "geopolitics-middle-east-01",
+     "topic": "geopolitics",
+     "unit": "middle-east",
+     "unit_title": "Middle East",
+     "order": 1,
+     "type": "fact",
+     "title": "Gaza",
+     "body": "War followed the 7 October 2023 Hamas attack; a ceasefire was agreed in October 2025.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Gaza_war",
+     "confidence": "high",
+     "as_of": "2025"
+    },
+    {
+     "id": "geopolitics-middle-east-02",
+     "topic": "geopolitics",
+     "unit": "middle-east",
+     "unit_title": "Middle East",
+     "order": 2,
+     "type": "fact",
+     "title": "Iran",
+     "body": "Israel and the US struck Iran's nuclear sites in June 2025.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Gaza_war",
+     "confidence": "high",
+     "as_of": "2025"
+    },
+    {
+     "id": "geopolitics-middle-east-03",
+     "topic": "geopolitics",
+     "unit": "middle-east",
+     "unit_title": "Middle East",
+     "order": 3,
+     "type": "fact",
+     "title": "Syria",
+     "body": "Assad fell in December 2024.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Gaza_war",
+     "confidence": "high",
+     "as_of": "2025"
+    },
+    {
+     "id": "geopolitics-middle-east-04",
+     "topic": "geopolitics",
+     "unit": "middle-east",
+     "unit_title": "Middle East",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Middle East",
+     "body": "",
+     "question": "When did Assad's government fall?",
+     "options": [
+      "2023",
+      "2011",
+      "2020",
+      "December 2024"
+     ],
+     "answer": "December 2024",
+     "explanation": "After 13 years of war.",
+     "difficulty": 2,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Gaza_war",
+     "confidence": "high"
+    },
+    {
+     "id": "geopolitics-middle-east-05",
+     "topic": "geopolitics",
+     "unit": "middle-east",
+     "unit_title": "Middle East",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Middle East",
+     "body": "",
+     "question": "What began the Gaza war in 2023?",
+     "options": [
+      "Election",
+      "Iranian strike",
+      "Egyptian invasion",
+      "Hamas attack on 7 October"
+     ],
+     "answer": "Hamas attack on 7 October",
+     "explanation": "The deadliest day for Israel.",
+     "difficulty": 2,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Gaza_war",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "global-south",
+   "title": "Global South and new blocs",
+   "order": 5,
+   "cards": [
+    {
+     "id": "geopolitics-global-south-01",
+     "topic": "geopolitics",
+     "unit": "global-south",
+     "unit_title": "Global South and new blocs",
+     "order": 1,
+     "type": "fact",
+     "title": "BRICS expansion",
+     "body": "BRICS grew from 5 to 10 members by 2025.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Global_South",
+     "confidence": "high",
+     "as_of": "2025"
+    },
+    {
+     "id": "geopolitics-global-south-02",
+     "topic": "geopolitics",
+     "unit": "global-south",
+     "unit_title": "Global South and new blocs",
+     "order": 2,
+     "type": "fact",
+     "title": "India's rise",
+     "body": "India is the most populous country and a fast-growing economy.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Global_South",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "geopolitics-global-south-03",
+     "topic": "geopolitics",
+     "unit": "global-south",
+     "unit_title": "Global South and new blocs",
+     "order": 3,
+     "type": "fact",
+     "title": "Sahel",
+     "body": "Mali, Burkina Faso and Niger left ECOWAS in 2025.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Global_South",
+     "confidence": "high",
+     "as_of": "2025"
+    },
+    {
+     "id": "geopolitics-global-south-04",
+     "topic": "geopolitics",
+     "unit": "global-south",
+     "unit_title": "Global South and new blocs",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Global South and new blocs",
+     "body": "",
+     "question": "How many members does BRICS have?",
+     "options": [
+      "20",
+      "7",
+      "10",
+      "5"
+     ],
+     "answer": "10",
+     "explanation": "After expansions in 2024 and 2025.",
+     "difficulty": 2,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Global_South",
+     "confidence": "high"
+    },
+    {
+     "id": "geopolitics-global-south-05",
+     "topic": "geopolitics",
+     "unit": "global-south",
+     "unit_title": "Global South and new blocs",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Global South and new blocs",
+     "body": "",
+     "question": "Which countries left ECOWAS in 2025?",
+     "options": [
+      "Chad, Sudan, Libya",
+      "Togo, Benin, Gambia",
+      "Nigeria, Ghana, Senegal",
+      "Mali, Burkina Faso, Niger"
+     ],
+     "answer": "Mali, Burkina Faso, Niger",
+     "explanation": "They formed the AES.",
+     "difficulty": 2,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Global_South",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "title": "Climate and resources",
+   "order": 6,
+   "cards": [
+    {
+     "id": "geopolitics-climate-01",
+     "topic": "geopolitics",
+     "unit": "climate",
+     "unit_title": "Climate and resources",
+     "order": 1,
+     "type": "fact",
+     "title": "Paris Agreement",
+     "body": "The 2015 deal aims to limit warming to well below 2°C.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Paris_Agreement",
+     "confidence": "high"
+    },
+    {
+     "id": "geopolitics-climate-02",
+     "topic": "geopolitics",
+     "unit": "climate",
+     "unit_title": "Climate and resources",
+     "order": 2,
+     "type": "fact",
+     "title": "Critical minerals",
+     "body": "Lithium, cobalt and rare earths are strategic.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Paris_Agreement",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "geopolitics-climate-03",
+     "topic": "geopolitics",
+     "unit": "climate",
+     "unit_title": "Climate and resources",
+     "order": 3,
+     "type": "fact",
+     "title": "Arctic",
+     "body": "Melting ice opens shipping routes and competition.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Paris_Agreement",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "geopolitics-climate-04",
+     "topic": "geopolitics",
+     "unit": "climate",
+     "unit_title": "Climate and resources",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Climate and resources",
+     "body": "",
+     "question": "What does the Paris Agreement aim to limit?",
+     "options": [
+      "Trade",
+      "Global warming",
+      "Nuclear weapons",
+      "Migration"
+     ],
+     "answer": "Global warming",
+     "explanation": "Below 2°C.",
+     "difficulty": 2,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Paris_Agreement",
+     "confidence": "high"
+    },
+    {
+     "id": "geopolitics-climate-05",
+     "topic": "geopolitics",
+     "unit": "climate",
+     "unit_title": "Climate and resources",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Climate and resources",
+     "body": "",
+     "question": "Which mineral is DR Congo the top producer of?",
+     "options": [
+      "Cobalt",
+      "Gold",
+      "Copper",
+      "Lithium"
+     ],
+     "answer": "Cobalt",
+     "explanation": "About 70% of supply.",
+     "difficulty": 2,
+     "tags": [
+      "topic:geopolitics",
+      "theme:geopolitics",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Paris_Agreement",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

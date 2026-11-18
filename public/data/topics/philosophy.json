@@ -1,0 +1,837 @@
+{
+ "id": "philosophy",
+ "title": "Philosophy",
+ "description": "Big thinkers and the ideas that still shape how we think",
+ "schema": "card-v1",
+ "units": [
+  {
+   "id": "greeks",
+   "title": "Ancient Greeks",
+   "order": 1,
+   "cards": [
+    {
+     "id": "philosophy-greeks-01",
+     "topic": "philosophy",
+     "unit": "greeks",
+     "unit_title": "Ancient Greeks",
+     "order": 1,
+     "type": "fact",
+     "title": "Socrates",
+     "body": "Socrates questioned everything and wrote nothing. Executed in 399 BC, he said \"the unexamined life is not worth living\".",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:classical"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_Greek_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-greeks-02",
+     "topic": "philosophy",
+     "unit": "greeks",
+     "unit_title": "Ancient Greeks",
+     "order": 2,
+     "type": "fact",
+     "title": "Plato",
+     "body": "Plato's Allegory of the Cave says we see only shadows of reality. He founded the Academy.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:classical"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_Greek_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-greeks-03",
+     "topic": "philosophy",
+     "unit": "greeks",
+     "unit_title": "Ancient Greeks",
+     "order": 3,
+     "type": "fact",
+     "title": "Aristotle",
+     "body": "Aristotle studied logic, biology and ethics, and tutored Alexander the Great.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:classical"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_Greek_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-greeks-04",
+     "topic": "philosophy",
+     "unit": "greeks",
+     "unit_title": "Ancient Greeks",
+     "order": 4,
+     "type": "fact",
+     "title": "Stoics",
+     "body": "Stoics like Marcus Aurelius taught focusing only on what you can control.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:classical"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_Greek_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-greeks-05",
+     "topic": "philosophy",
+     "unit": "greeks",
+     "unit_title": "Ancient Greeks",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Ancient Greeks",
+     "body": "",
+     "question": "Who wrote nothing but questioned everything?",
+     "options": [
+      "Socrates",
+      "Aristotle",
+      "Plato",
+      "Pythagoras"
+     ],
+     "answer": "Socrates",
+     "explanation": "His student Plato recorded him.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:classical",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_Greek_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-greeks-06",
+     "topic": "philosophy",
+     "unit": "greeks",
+     "unit_title": "Ancient Greeks",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Ancient Greeks",
+     "body": "",
+     "question": "What is Plato's Cave about?",
+     "options": [
+      "Democracy",
+      "A real cave",
+      "Mathematics",
+      "Seeing only shadows of reality"
+     ],
+     "answer": "Seeing only shadows of reality",
+     "explanation": "An allegory of knowledge.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:classical",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_Greek_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-greeks-07",
+     "topic": "philosophy",
+     "unit": "greeks",
+     "unit_title": "Ancient Greeks",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Ancient Greeks",
+     "body": "",
+     "question": "Who tutored Alexander the Great?",
+     "options": [
+      "Aristotle",
+      "Diogenes",
+      "Plato",
+      "Socrates"
+     ],
+     "answer": "Aristotle",
+     "explanation": "Around 343 BC.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:classical",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_Greek_philosophy",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "eastern",
+   "title": "Eastern philosophy",
+   "order": 2,
+   "cards": [
+    {
+     "id": "philosophy-eastern-01",
+     "topic": "philosophy",
+     "unit": "eastern",
+     "unit_title": "Eastern philosophy",
+     "order": 1,
+     "type": "fact",
+     "title": "Confucius",
+     "body": "Confucius emphasised virtue, ritual and social harmony.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Eastern_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-eastern-02",
+     "topic": "philosophy",
+     "unit": "eastern",
+     "unit_title": "Eastern philosophy",
+     "order": 2,
+     "type": "fact",
+     "title": "Laozi",
+     "body": "Laozi's Tao Te Ching teaches simplicity and going with the flow.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Eastern_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-eastern-03",
+     "topic": "philosophy",
+     "unit": "eastern",
+     "unit_title": "Eastern philosophy",
+     "order": 3,
+     "type": "fact",
+     "title": "Buddha",
+     "body": "The Buddha taught that clinging causes suffering.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Eastern_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-eastern-04",
+     "topic": "philosophy",
+     "unit": "eastern",
+     "unit_title": "Eastern philosophy",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Eastern philosophy",
+     "body": "",
+     "question": "Which book is attributed to Laozi?",
+     "options": [
+      "I Ching",
+      "Tao Te Ching",
+      "Art of War",
+      "Analects"
+     ],
+     "answer": "Tao Te Ching",
+     "explanation": "Basis of Taoism.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Eastern_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-eastern-05",
+     "topic": "philosophy",
+     "unit": "eastern",
+     "unit_title": "Eastern philosophy",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Eastern philosophy",
+     "body": "",
+     "question": "What did Confucius emphasise?",
+     "options": [
+      "Wealth",
+      "Isolation",
+      "War",
+      "Virtue and social harmony"
+     ],
+     "answer": "Virtue and social harmony",
+     "explanation": "His Analects guide ethics.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Eastern_philosophy",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "medieval",
+   "title": "Medieval thinkers",
+   "order": 3,
+   "cards": [
+    {
+     "id": "philosophy-medieval-01",
+     "topic": "philosophy",
+     "unit": "medieval",
+     "unit_title": "Medieval thinkers",
+     "order": 1,
+     "type": "fact",
+     "title": "Augustine",
+     "body": "St Augustine blended Christianity with Plato.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Medieval_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-medieval-02",
+     "topic": "philosophy",
+     "unit": "medieval",
+     "unit_title": "Medieval thinkers",
+     "order": 2,
+     "type": "fact",
+     "title": "Avicenna and Averroes",
+     "body": "Islamic philosophers preserved and extended Aristotle.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Medieval_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-medieval-03",
+     "topic": "philosophy",
+     "unit": "medieval",
+     "unit_title": "Medieval thinkers",
+     "order": 3,
+     "type": "fact",
+     "title": "Aquinas",
+     "body": "Thomas Aquinas combined Aristotle with Christian theology.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Medieval_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-medieval-04",
+     "topic": "philosophy",
+     "unit": "medieval",
+     "unit_title": "Medieval thinkers",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Medieval thinkers",
+     "body": "",
+     "question": "Who combined Aristotle with Christianity?",
+     "options": [
+      "Luther",
+      "Thomas Aquinas",
+      "Erasmus",
+      "Augustine"
+     ],
+     "answer": "Thomas Aquinas",
+     "explanation": "In the 1200s.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Medieval_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-medieval-05",
+     "topic": "philosophy",
+     "unit": "medieval",
+     "unit_title": "Medieval thinkers",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Medieval thinkers",
+     "body": "",
+     "question": "Which Islamic thinker commented on Aristotle?",
+     "options": [
+      "Saladin",
+      "Averroes",
+      "Rumi",
+      "Hafez"
+     ],
+     "answer": "Averroes",
+     "explanation": "Ibn Rushd.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Medieval_philosophy",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "enlightenment",
+   "title": "Enlightenment",
+   "order": 4,
+   "cards": [
+    {
+     "id": "philosophy-enlightenment-01",
+     "topic": "philosophy",
+     "unit": "enlightenment",
+     "unit_title": "Enlightenment",
+     "order": 1,
+     "type": "fact",
+     "title": "Descartes",
+     "body": "\"I think, therefore I am\" (1637).",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-enlightenment-02",
+     "topic": "philosophy",
+     "unit": "enlightenment",
+     "unit_title": "Enlightenment",
+     "order": 2,
+     "type": "fact",
+     "title": "Locke",
+     "body": "John Locke argued for natural rights to life, liberty and property.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-enlightenment-03",
+     "topic": "philosophy",
+     "unit": "enlightenment",
+     "unit_title": "Enlightenment",
+     "order": 3,
+     "type": "fact",
+     "title": "Rousseau",
+     "body": "Rousseau's \"social contract\" influenced the French Revolution.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-enlightenment-04",
+     "topic": "philosophy",
+     "unit": "enlightenment",
+     "unit_title": "Enlightenment",
+     "order": 4,
+     "type": "fact",
+     "title": "Kant",
+     "body": "Kant's categorical imperative: act only by rules you could will everyone to follow.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-enlightenment-05",
+     "topic": "philosophy",
+     "unit": "enlightenment",
+     "unit_title": "Enlightenment",
+     "order": 5,
+     "type": "fact",
+     "title": "Hume",
+     "body": "David Hume questioned cause and effect.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-enlightenment-06",
+     "topic": "philosophy",
+     "unit": "enlightenment",
+     "unit_title": "Enlightenment",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Enlightenment",
+     "body": "",
+     "question": "Who said \"I think, therefore I am\"?",
+     "options": [
+      "Locke",
+      "Hume",
+      "Descartes",
+      "Kant"
+     ],
+     "answer": "Descartes",
+     "explanation": "In 1637.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-enlightenment-07",
+     "topic": "philosophy",
+     "unit": "enlightenment",
+     "unit_title": "Enlightenment",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Enlightenment",
+     "body": "",
+     "question": "Who argued for natural rights to life, liberty and property?",
+     "options": [
+      "Voltaire",
+      "Hobbes",
+      "John Locke",
+      "Rousseau"
+     ],
+     "answer": "John Locke",
+     "explanation": "It influenced the US Declaration.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-enlightenment-08",
+     "topic": "philosophy",
+     "unit": "enlightenment",
+     "unit_title": "Enlightenment",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: Enlightenment",
+     "body": "",
+     "question": "What is Kant's categorical imperative?",
+     "options": [
+      "Obey the king",
+      "Do what makes most happy",
+      "Act only by rules everyone could follow",
+      "Follow your feelings"
+     ],
+     "answer": "Act only by rules everyone could follow",
+     "explanation": "A universal moral test.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "modern",
+   "title": "Modern thought",
+   "order": 5,
+   "cards": [
+    {
+     "id": "philosophy-modern-01",
+     "topic": "philosophy",
+     "unit": "modern",
+     "unit_title": "Modern thought",
+     "order": 1,
+     "type": "fact",
+     "title": "Utilitarianism",
+     "body": "Bentham and Mill said the right act creates the greatest happiness for the greatest number.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-modern-02",
+     "topic": "philosophy",
+     "unit": "modern",
+     "unit_title": "Modern thought",
+     "order": 2,
+     "type": "fact",
+     "title": "Marx",
+     "body": "Marx argued history is class struggle.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-modern-03",
+     "topic": "philosophy",
+     "unit": "modern",
+     "unit_title": "Modern thought",
+     "order": 3,
+     "type": "fact",
+     "title": "Nietzsche",
+     "body": "Nietzsche declared \"God is dead\".",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-modern-04",
+     "topic": "philosophy",
+     "unit": "modern",
+     "unit_title": "Modern thought",
+     "order": 4,
+     "type": "fact",
+     "title": "Existentialism",
+     "body": "Sartre said \"existence precedes essence\".",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-modern-05",
+     "topic": "philosophy",
+     "unit": "modern",
+     "unit_title": "Modern thought",
+     "order": 5,
+     "type": "fact",
+     "title": "Wittgenstein",
+     "body": "Wittgenstein: \"The limits of my language mean the limits of my world\".",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-modern-06",
+     "topic": "philosophy",
+     "unit": "modern",
+     "unit_title": "Modern thought",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Modern thought",
+     "body": "",
+     "question": "Who said \"God is dead\"?",
+     "options": [
+      "Kierkegaard",
+      "Sartre",
+      "Nietzsche",
+      "Marx"
+     ],
+     "answer": "Nietzsche",
+     "explanation": "In 1882.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-modern-07",
+     "topic": "philosophy",
+     "unit": "modern",
+     "unit_title": "Modern thought",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Modern thought",
+     "body": "",
+     "question": "What is utilitarianism?",
+     "options": [
+      "Duty above all",
+      "The greatest happiness for the greatest number",
+      "Divine command",
+      "Pure reason"
+     ],
+     "answer": "The greatest happiness for the greatest number",
+     "explanation": "Bentham and Mill.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_philosophy",
+     "confidence": "high"
+    },
+    {
+     "id": "philosophy-modern-08",
+     "topic": "philosophy",
+     "unit": "modern",
+     "unit_title": "Modern thought",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: Modern thought",
+     "body": "",
+     "question": "Who wrote about class struggle?",
+     "options": [
+      "Karl Marx",
+      "Kant",
+      "Adam Smith",
+      "Nietzsche"
+     ],
+     "answer": "Karl Marx",
+     "explanation": "The Communist Manifesto, 1848.",
+     "difficulty": 2,
+     "tags": [
+      "topic:philosophy",
+      "theme:philosophy",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Modern_philosophy",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

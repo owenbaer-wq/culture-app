@@ -1,0 +1,1762 @@
+{
+ "id": "world-history",
+ "title": "World history eras",
+ "description": "From the first humans to today, in eight eras",
+ "schema": "card-v1",
+ "units": [
+  {
+   "id": "prehistory",
+   "title": "Prehistory",
+   "order": 1,
+   "cards": [
+    {
+     "id": "world-history-prehistory-01",
+     "topic": "world-history",
+     "unit": "prehistory",
+     "unit_title": "Prehistory",
+     "order": 1,
+     "type": "fact",
+     "title": "Out of Africa",
+     "body": "Homo sapiens evolved in Africa around 300,000 years ago; the oldest known fossils come from Jebel Irhoud in Morocco. Groups began spreading out of Africa roughly 70,000–60,000 years ago.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:prehistory"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistory",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-prehistory-02",
+     "topic": "world-history",
+     "unit": "prehistory",
+     "unit_title": "Prehistory",
+     "order": 2,
+     "type": "fact",
+     "title": "We weren't alone",
+     "body": "Our ancestors shared the planet with Neanderthals and Denisovans and interbred with both. Most people outside Africa carry about 1–2% Neanderthal DNA.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:prehistory"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistory",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-prehistory-03",
+     "topic": "world-history",
+     "unit": "prehistory",
+     "unit_title": "Prehistory",
+     "order": 3,
+     "type": "fact",
+     "title": "The first artists",
+     "body": "Cave paintings at Chauvet in France are over 30,000 years old, and hand stencils in Sulawesi, Indonesia, are older still.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:prehistory"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistory",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-prehistory-04",
+     "topic": "world-history",
+     "unit": "prehistory",
+     "unit_title": "Prehistory",
+     "order": 4,
+     "type": "fact",
+     "title": "The Agricultural Revolution",
+     "body": "Around 10,000 BC people in the Fertile Crescent began farming wheat and barley and herding goats. Farming was invented independently in at least seven places, including China, Mesoamerica and New Guinea.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:prehistory"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistory",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-prehistory-05",
+     "topic": "world-history",
+     "unit": "prehistory",
+     "unit_title": "Prehistory",
+     "order": 5,
+     "type": "fact",
+     "title": "Göbekli Tepe",
+     "body": "Huge carved stone pillars in Turkey were raised about 11,600 years ago, before farming took hold, overturning the idea that temples came only after cities.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:prehistory"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistory",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-prehistory-06",
+     "topic": "world-history",
+     "unit": "prehistory",
+     "unit_title": "Prehistory",
+     "order": 6,
+     "type": "fact",
+     "title": "Bronze and writing",
+     "body": "Bronze tools appeared around 3300 BC. Writing was invented independently in Mesopotamia (about 3200 BC), China and Mesoamerica, which marks the end of \"prehistory\".",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:prehistory"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistory",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-prehistory-07",
+     "topic": "world-history",
+     "unit": "prehistory",
+     "unit_title": "Prehistory",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Prehistory",
+     "body": "",
+     "question": "Where did Homo sapiens first evolve?",
+     "options": [
+      "Africa",
+      "Europe",
+      "Asia",
+      "Australia"
+     ],
+     "answer": "Africa",
+     "explanation": "The oldest fossils, about 300,000 years old, are from Morocco.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:prehistory",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistory",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-prehistory-08",
+     "topic": "world-history",
+     "unit": "prehistory",
+     "unit_title": "Prehistory",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: Prehistory",
+     "body": "",
+     "question": "Roughly when did farming begin in the Fertile Crescent?",
+     "options": [
+      "1000 BC",
+      "10,000 BC",
+      "3000 BC",
+      "50,000 BC"
+     ],
+     "answer": "10,000 BC",
+     "explanation": "Wheat, barley and goats came first.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:prehistory",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistory",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-prehistory-09",
+     "topic": "world-history",
+     "unit": "prehistory",
+     "unit_title": "Prehistory",
+     "order": 9,
+     "type": "question",
+     "title": "Recall: Prehistory",
+     "body": "",
+     "question": "What do most non-Africans carry 1–2% of in their DNA?",
+     "options": [
+      "Homo erectus DNA",
+      "Chimpanzee DNA",
+      "Neanderthal DNA",
+      "Denisovan DNA only"
+     ],
+     "answer": "Neanderthal DNA",
+     "explanation": "Our ancestors interbred with Neanderthals.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:prehistory",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Prehistory",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "ancient",
+   "title": "Ancient civilisations (3500–500 BC)",
+   "order": 2,
+   "cards": [
+    {
+     "id": "world-history-ancient-01",
+     "topic": "world-history",
+     "unit": "ancient",
+     "unit_title": "Ancient civilisations (3500–500 BC)",
+     "order": 1,
+     "type": "fact",
+     "title": "River valleys",
+     "body": "The first civilisations grew along rivers: Mesopotamia (Tigris and Euphrates), Egypt (Nile), the Indus Valley and China's Yellow River.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:ancient"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_history",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-ancient-02",
+     "topic": "world-history",
+     "unit": "ancient",
+     "unit_title": "Ancient civilisations (3500–500 BC)",
+     "order": 2,
+     "type": "fact",
+     "title": "Sumer's firsts",
+     "body": "The Sumerians gave us cuneiform writing, the wheel, 60-minute hours and the Epic of Gilgamesh, the oldest known great work of literature.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:ancient"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_history",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-ancient-03",
+     "topic": "world-history",
+     "unit": "ancient",
+     "unit_title": "Ancient civilisations (3500–500 BC)",
+     "order": 3,
+     "type": "fact",
+     "title": "Egypt's long run",
+     "body": "Egypt's pharaohs ruled for about 3,000 years. Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:ancient"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_history",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-ancient-04",
+     "topic": "world-history",
+     "unit": "ancient",
+     "unit_title": "Ancient civilisations (3500–500 BC)",
+     "order": 4,
+     "type": "fact",
+     "title": "Indus cities",
+     "body": "Harappa and Mohenjo-daro had grid streets, drains and standard bricks around 2500 BC. Their script is still undeciphered.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:ancient"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_history",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-ancient-05",
+     "topic": "world-history",
+     "unit": "ancient",
+     "unit_title": "Ancient civilisations (3500–500 BC)",
+     "order": 5,
+     "type": "fact",
+     "title": "Bronze Age collapse",
+     "body": "Around 1177 BC many Mediterranean civilisations collapsed in a few decades, possibly from drought, earthquakes, invasions by the \"Sea Peoples\" and broken trade links.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:ancient"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_history",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-ancient-06",
+     "topic": "world-history",
+     "unit": "ancient",
+     "unit_title": "Ancient civilisations (3500–500 BC)",
+     "order": 6,
+     "type": "fact",
+     "title": "Shang and Zhou China",
+     "body": "The Shang dynasty left oracle bones, the earliest Chinese writing. The Zhou introduced the \"Mandate of Heaven\", the idea that rulers lose the right to rule if they govern badly.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:ancient"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_history",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-ancient-07",
+     "topic": "world-history",
+     "unit": "ancient",
+     "unit_title": "Ancient civilisations (3500–500 BC)",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Ancient civilisations (3500–500 BC)",
+     "body": "",
+     "question": "Which civilisation invented cuneiform?",
+     "options": [
+      "Indus Valley",
+      "Sumer",
+      "Shang China",
+      "Egypt"
+     ],
+     "answer": "Sumer",
+     "explanation": "Writing on clay tablets, around 3200 BC.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:ancient",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_history",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-ancient-08",
+     "topic": "world-history",
+     "unit": "ancient",
+     "unit_title": "Ancient civilisations (3500–500 BC)",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: Ancient civilisations (3500–500 BC)",
+     "body": "",
+     "question": "Cleopatra lived closer in time to which event than to the Great Pyramid's building?",
+     "options": [
+      "The Moon landing",
+      "The birth of Islam",
+      "The fall of Rome",
+      "The French Revolution"
+     ],
+     "answer": "The Moon landing",
+     "explanation": "The pyramid was already 2,500 years old in her day.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:ancient",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_history",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-ancient-09",
+     "topic": "world-history",
+     "unit": "ancient",
+     "unit_title": "Ancient civilisations (3500–500 BC)",
+     "order": 9,
+     "type": "question",
+     "title": "Recall: Ancient civilisations (3500–500 BC)",
+     "body": "",
+     "question": "What is the \"Mandate of Heaven\"?",
+     "options": [
+      "A Chinese calendar",
+      "The idea that bad rulers lose the right to rule",
+      "A law code",
+      "A temple"
+     ],
+     "answer": "The idea that bad rulers lose the right to rule",
+     "explanation": "It justified dynastic change.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:ancient",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ancient_history",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "classical",
+   "title": "Classical age (500 BC–500 AD)",
+   "order": 3,
+   "cards": [
+    {
+     "id": "world-history-classical-01",
+     "topic": "world-history",
+     "unit": "classical",
+     "unit_title": "Classical age (500 BC–500 AD)",
+     "order": 1,
+     "type": "fact",
+     "title": "The Axial Age",
+     "body": "Between about 800 and 200 BC, the Buddha, Confucius, Laozi, Hebrew prophets and Greek philosophers all appeared, laying foundations of world thought.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:classical"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-classical-02",
+     "topic": "world-history",
+     "unit": "classical",
+     "unit_title": "Classical age (500 BC–500 AD)",
+     "order": 2,
+     "type": "fact",
+     "title": "Greece and Persia",
+     "body": "The Persian Empire was the largest the world had seen. Greek city-states defeated Persian invasions at Marathon (490 BC) and Salamis (480 BC).",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:classical"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-classical-03",
+     "topic": "world-history",
+     "unit": "classical",
+     "unit_title": "Classical age (500 BC–500 AD)",
+     "order": 3,
+     "type": "fact",
+     "title": "Alexander",
+     "body": "Alexander the Great conquered from Greece to India by age 32, spreading Greek culture across the \"Hellenistic\" world.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:classical"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-classical-04",
+     "topic": "world-history",
+     "unit": "classical",
+     "unit_title": "Classical age (500 BC–500 AD)",
+     "order": 4,
+     "type": "fact",
+     "title": "Rome",
+     "body": "Rome grew from a republic into an empire under Augustus in 27 BC. At its height it ruled around 60 million people.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:classical"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-classical-05",
+     "topic": "world-history",
+     "unit": "classical",
+     "unit_title": "Classical age (500 BC–500 AD)",
+     "order": 5,
+     "type": "fact",
+     "title": "Han China",
+     "body": "The Han dynasty (206 BC–220 AD) was Rome's contemporary; Chinese people still call themselves \"Han\". Paper was invented under the Han.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:classical"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-classical-06",
+     "topic": "world-history",
+     "unit": "classical",
+     "unit_title": "Classical age (500 BC–500 AD)",
+     "order": 6,
+     "type": "fact",
+     "title": "Silk Road",
+     "body": "Trade routes linked China, India, Persia and Rome, carrying silk, spices, ideas and diseases.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:classical"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-classical-07",
+     "topic": "world-history",
+     "unit": "classical",
+     "unit_title": "Classical age (500 BC–500 AD)",
+     "order": 7,
+     "type": "fact",
+     "title": "Maurya and Gupta India",
+     "body": "Emperor Ashoka spread Buddhism. The Gupta era saw advances in mathematics, including the decimal place-value system with zero.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:classical"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-classical-08",
+     "topic": "world-history",
+     "unit": "classical",
+     "unit_title": "Classical age (500 BC–500 AD)",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: Classical age (500 BC–500 AD)",
+     "body": "",
+     "question": "Who conquered from Greece to India by age 32?",
+     "options": [
+      "Alexander the Great",
+      "Cyrus the Great",
+      "Hannibal",
+      "Julius Caesar"
+     ],
+     "answer": "Alexander the Great",
+     "explanation": "He died in Babylon in 323 BC.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:classical",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-classical-09",
+     "topic": "world-history",
+     "unit": "classical",
+     "unit_title": "Classical age (500 BC–500 AD)",
+     "order": 9,
+     "type": "question",
+     "title": "Recall: Classical age (500 BC–500 AD)",
+     "body": "",
+     "question": "Which Chinese dynasty was contemporary with Rome?",
+     "options": [
+      "Qing",
+      "Han",
+      "Ming",
+      "Tang"
+     ],
+     "answer": "Han",
+     "explanation": "It lasted from 206 BC to 220 AD.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:classical",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-classical-10",
+     "topic": "world-history",
+     "unit": "classical",
+     "unit_title": "Classical age (500 BC–500 AD)",
+     "order": 10,
+     "type": "question",
+     "title": "Recall: Classical age (500 BC–500 AD)",
+     "body": "",
+     "question": "Who became Rome's first emperor in 27 BC?",
+     "options": [
+      "Constantine",
+      "Nero",
+      "Julius Caesar",
+      "Augustus"
+     ],
+     "answer": "Augustus",
+     "explanation": "Caesar was never emperor.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:classical",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "medieval",
+   "title": "The Middle Ages (500–1450)",
+   "order": 4,
+   "cards": [
+    {
+     "id": "world-history-medieval-01",
+     "topic": "world-history",
+     "unit": "medieval",
+     "unit_title": "The Middle Ages (500–1450)",
+     "order": 1,
+     "type": "fact",
+     "title": "Rome falls, Byzantium stays",
+     "body": "The Western Roman Empire fell in 476, but the Eastern (Byzantine) Empire lasted until 1453.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:medieval"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-medieval-02",
+     "topic": "world-history",
+     "unit": "medieval",
+     "unit_title": "The Middle Ages (500–1450)",
+     "order": 2,
+     "type": "fact",
+     "title": "Rise of Islam",
+     "body": "After Muhammad's death in 632, Arab caliphates spread from Spain to Central Asia within a century.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:medieval"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-medieval-03",
+     "topic": "world-history",
+     "unit": "medieval",
+     "unit_title": "The Middle Ages (500–1450)",
+     "order": 3,
+     "type": "fact",
+     "title": "Golden ages",
+     "body": "The Islamic Golden Age (8th–13th centuries) preserved Greek learning and advanced algebra, medicine and optics. Tang and Song China invented printing, gunpowder and paper money.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:medieval"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-medieval-04",
+     "topic": "world-history",
+     "unit": "medieval",
+     "unit_title": "The Middle Ages (500–1450)",
+     "order": 4,
+     "type": "fact",
+     "title": "Mongols",
+     "body": "Genghis Khan's Mongol Empire became the largest contiguous land empire in history.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:medieval"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-medieval-05",
+     "topic": "world-history",
+     "unit": "medieval",
+     "unit_title": "The Middle Ages (500–1450)",
+     "order": 5,
+     "type": "fact",
+     "title": "The Black Death",
+     "body": "The plague of 1347–1351 killed perhaps a third to half of Europe's population.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:medieval"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-medieval-06",
+     "topic": "world-history",
+     "unit": "medieval",
+     "unit_title": "The Middle Ages (500–1450)",
+     "order": 6,
+     "type": "fact",
+     "title": "Africa's empires",
+     "body": "Mali, Great Zimbabwe and the Swahili coast flourished; Mansa Musa of Mali became a legend of wealth.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:medieval"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-medieval-07",
+     "topic": "world-history",
+     "unit": "medieval",
+     "unit_title": "The Middle Ages (500–1450)",
+     "order": 7,
+     "type": "fact",
+     "title": "The Americas",
+     "body": "The Maya, then the Aztecs and Inca, built large cities and empires unconnected to the rest of the world.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:medieval"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-medieval-08",
+     "topic": "world-history",
+     "unit": "medieval",
+     "unit_title": "The Middle Ages (500–1450)",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: The Middle Ages (500–1450)",
+     "body": "",
+     "question": "When did the Byzantine Empire fall?",
+     "options": [
+      "1453",
+      "476",
+      "1204",
+      "1066"
+     ],
+     "answer": "1453",
+     "explanation": "The Ottomans took Constantinople.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:medieval",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-medieval-09",
+     "topic": "world-history",
+     "unit": "medieval",
+     "unit_title": "The Middle Ages (500–1450)",
+     "order": 9,
+     "type": "question",
+     "title": "Recall: The Middle Ages (500–1450)",
+     "body": "",
+     "question": "How much of Europe did the Black Death kill?",
+     "options": [
+      "Three-quarters",
+      "A third to a half",
+      "A tenth",
+      "5%"
+     ],
+     "answer": "A third to a half",
+     "explanation": "Between 1347 and 1351.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:medieval",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-medieval-10",
+     "topic": "world-history",
+     "unit": "medieval",
+     "unit_title": "The Middle Ages (500–1450)",
+     "order": 10,
+     "type": "question",
+     "title": "Recall: The Middle Ages (500–1450)",
+     "body": "",
+     "question": "Which empire was the largest contiguous land empire?",
+     "options": [
+      "British",
+      "Ottoman",
+      "Mongol",
+      "Roman"
+     ],
+     "answer": "Mongol",
+     "explanation": "Founded by Genghis Khan.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:medieval",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "early-modern",
+   "title": "Early modern world (1450–1750)",
+   "order": 5,
+   "cards": [
+    {
+     "id": "world-history-early-modern-01",
+     "topic": "world-history",
+     "unit": "early-modern",
+     "unit_title": "Early modern world (1450–1750)",
+     "order": 1,
+     "type": "fact",
+     "title": "Printing",
+     "body": "Gutenberg's press (about 1440) made books cheap and helped spread the Reformation and science.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-early-modern-02",
+     "topic": "world-history",
+     "unit": "early-modern",
+     "unit_title": "Early modern world (1450–1750)",
+     "order": 2,
+     "type": "fact",
+     "title": "Columbian Exchange",
+     "body": "After 1492, crops, animals and diseases crossed between hemispheres. Potatoes and maize fed Europe and Asia; smallpox killed most of the Americas' Indigenous people.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-early-modern-03",
+     "topic": "world-history",
+     "unit": "early-modern",
+     "unit_title": "Early modern world (1450–1750)",
+     "order": 3,
+     "type": "fact",
+     "title": "Gunpowder empires",
+     "body": "The Ottoman, Safavid and Mughal empires used cannons to build huge states.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-early-modern-04",
+     "topic": "world-history",
+     "unit": "early-modern",
+     "unit_title": "Early modern world (1450–1750)",
+     "order": 4,
+     "type": "fact",
+     "title": "Reformation",
+     "body": "Luther's 1517 protest split Western Christianity and led to religious wars.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-early-modern-05",
+     "topic": "world-history",
+     "unit": "early-modern",
+     "unit_title": "Early modern world (1450–1750)",
+     "order": 5,
+     "type": "fact",
+     "title": "Atlantic slave trade",
+     "body": "About 12.5 million Africans were shipped across the Atlantic between the 1500s and 1800s.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-early-modern-06",
+     "topic": "world-history",
+     "unit": "early-modern",
+     "unit_title": "Early modern world (1450–1750)",
+     "order": 6,
+     "type": "fact",
+     "title": "Scientific Revolution",
+     "body": "Copernicus, Galileo and Newton changed how people saw the universe.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:early-modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-early-modern-07",
+     "topic": "world-history",
+     "unit": "early-modern",
+     "unit_title": "Early modern world (1450–1750)",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Early modern world (1450–1750)",
+     "body": "",
+     "question": "What was the Columbian Exchange?",
+     "options": [
+      "A voyage",
+      "The transfer of crops, animals and diseases after 1492",
+      "A bank",
+      "A treaty"
+     ],
+     "answer": "The transfer of crops, animals and diseases after 1492",
+     "explanation": "Potatoes went east; smallpox went west.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-early-modern-08",
+     "topic": "world-history",
+     "unit": "early-modern",
+     "unit_title": "Early modern world (1450–1750)",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: Early modern world (1450–1750)",
+     "body": "",
+     "question": "About how many Africans were shipped across the Atlantic?",
+     "options": [
+      "1 million",
+      "50 million",
+      "500,000",
+      "12.5 million"
+     ],
+     "answer": "12.5 million",
+     "explanation": "Between the 1500s and 1800s.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-early-modern-09",
+     "topic": "world-history",
+     "unit": "early-modern",
+     "unit_title": "Early modern world (1450–1750)",
+     "order": 9,
+     "type": "question",
+     "title": "Recall: Early modern world (1450–1750)",
+     "body": "",
+     "question": "Which were the \"gunpowder empires\"?",
+     "options": [
+      "Aztec, Inca and Maya",
+      "Roman, Persian and Han",
+      "Ottoman, Safavid and Mughal",
+      "British, French and Dutch"
+     ],
+     "answer": "Ottoman, Safavid and Mughal",
+     "explanation": "They used cannons.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:early-modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "revolutions",
+   "title": "Age of revolutions (1750–1914)",
+   "order": 6,
+   "cards": [
+    {
+     "id": "world-history-revolutions-01",
+     "topic": "world-history",
+     "unit": "revolutions",
+     "unit_title": "Age of revolutions (1750–1914)",
+     "order": 1,
+     "type": "fact",
+     "title": "Industrial Revolution",
+     "body": "Steam power and factories began in Britain around 1760, transforming how people lived and worked.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-revolutions-02",
+     "topic": "world-history",
+     "unit": "revolutions",
+     "unit_title": "Age of revolutions (1750–1914)",
+     "order": 2,
+     "type": "fact",
+     "title": "Political revolutions",
+     "body": "The American (1776), French (1789) and Haitian (1791–1804) revolutions spread ideas of rights and self-rule.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-revolutions-03",
+     "topic": "world-history",
+     "unit": "revolutions",
+     "unit_title": "Age of revolutions (1750–1914)",
+     "order": 3,
+     "type": "fact",
+     "title": "Latin American independence",
+     "body": "Bolívar, San Martín and others freed most of Latin America from Spain by the 1820s.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-revolutions-04",
+     "topic": "world-history",
+     "unit": "revolutions",
+     "unit_title": "Age of revolutions (1750–1914)",
+     "order": 4,
+     "type": "fact",
+     "title": "Nationalism",
+     "body": "Italy and Germany unified in 1861 and 1871.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-revolutions-05",
+     "topic": "world-history",
+     "unit": "revolutions",
+     "unit_title": "Age of revolutions (1750–1914)",
+     "order": 5,
+     "type": "fact",
+     "title": "New imperialism",
+     "body": "European powers divided almost all of Africa after the 1884–85 Berlin Conference.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-revolutions-06",
+     "topic": "world-history",
+     "unit": "revolutions",
+     "unit_title": "Age of revolutions (1750–1914)",
+     "order": 6,
+     "type": "fact",
+     "title": "Abolition",
+     "body": "Britain abolished slavery in its empire in 1833, the US in 1865 and Brazil in 1888.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-revolutions-07",
+     "topic": "world-history",
+     "unit": "revolutions",
+     "unit_title": "Age of revolutions (1750–1914)",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Age of revolutions (1750–1914)",
+     "body": "",
+     "question": "Where did the Industrial Revolution start?",
+     "options": [
+      "United States",
+      "Germany",
+      "Britain",
+      "France"
+     ],
+     "answer": "Britain",
+     "explanation": "Around 1760.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-revolutions-08",
+     "topic": "world-history",
+     "unit": "revolutions",
+     "unit_title": "Age of revolutions (1750–1914)",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: Age of revolutions (1750–1914)",
+     "body": "",
+     "question": "Which conference divided Africa among Europeans?",
+     "options": [
+      "Versailles",
+      "Yalta",
+      "Congress of Vienna",
+      "Berlin Conference"
+     ],
+     "answer": "Berlin Conference",
+     "explanation": "1884–85.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Revolution",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-revolutions-09",
+     "topic": "world-history",
+     "unit": "revolutions",
+     "unit_title": "Age of revolutions (1750–1914)",
+     "order": 9,
+     "type": "question",
+     "title": "Recall: Age of revolutions (1750–1914)",
+     "body": "",
+     "question": "When did Brazil abolish slavery?",
+     "options": [
+      "1865",
+      "1833",
+      "1888",
+      "1900"
+     ],
+     "answer": "1888",
+     "explanation": "The last in the Americas.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Age_of_Revolution",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "world-wars",
+   "title": "World wars (1914–1945)",
+   "order": 7,
+   "cards": [
+    {
+     "id": "world-history-world-wars-01",
+     "topic": "world-history",
+     "unit": "world-wars",
+     "unit_title": "World wars (1914–1945)",
+     "order": 1,
+     "type": "fact",
+     "title": "World War I",
+     "body": "From 1914 to 1918 about 17 million people died. Four empires collapsed: German, Austro-Hungarian, Ottoman and Russian.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Interwar_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-world-wars-02",
+     "topic": "world-history",
+     "unit": "world-wars",
+     "unit_title": "World wars (1914–1945)",
+     "order": 2,
+     "type": "fact",
+     "title": "Russian Revolution",
+     "body": "In 1917 the Bolsheviks took power, creating the Soviet Union.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Interwar_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-world-wars-03",
+     "topic": "world-history",
+     "unit": "world-wars",
+     "unit_title": "World wars (1914–1945)",
+     "order": 3,
+     "type": "fact",
+     "title": "Great Depression",
+     "body": "The 1929 crash led to mass unemployment and helped extremists rise.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Interwar_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-world-wars-04",
+     "topic": "world-history",
+     "unit": "world-wars",
+     "unit_title": "World wars (1914–1945)",
+     "order": 4,
+     "type": "fact",
+     "title": "World War II",
+     "body": "From 1939 to 1945 about 70–85 million people died, the deadliest conflict in history.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Interwar_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-world-wars-05",
+     "topic": "world-history",
+     "unit": "world-wars",
+     "unit_title": "World wars (1914–1945)",
+     "order": 5,
+     "type": "fact",
+     "title": "The Holocaust",
+     "body": "Nazi Germany murdered about six million Jews and millions of others.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Interwar_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-world-wars-06",
+     "topic": "world-history",
+     "unit": "world-wars",
+     "unit_title": "World wars (1914–1945)",
+     "order": 6,
+     "type": "fact",
+     "title": "Atomic age",
+     "body": "The US dropped atomic bombs on Hiroshima and Nagasaki in August 1945.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:modern"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Interwar_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-world-wars-07",
+     "topic": "world-history",
+     "unit": "world-wars",
+     "unit_title": "World wars (1914–1945)",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: World wars (1914–1945)",
+     "body": "",
+     "question": "Which four empires collapsed after WWI?",
+     "options": [
+      "Roman, Persian, Mongol, Chinese",
+      "German, Italian, Japanese, Ottoman",
+      "German, Austro-Hungarian, Ottoman, Russian",
+      "British, French, Russian, Ottoman"
+     ],
+     "answer": "German, Austro-Hungarian, Ottoman, Russian",
+     "explanation": "They broke up by 1922.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Interwar_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-world-wars-08",
+     "topic": "world-history",
+     "unit": "world-wars",
+     "unit_title": "World wars (1914–1945)",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: World wars (1914–1945)",
+     "body": "",
+     "question": "How many Jews were murdered in the Holocaust?",
+     "options": [
+      "About one million",
+      "About six million",
+      "About 600,000",
+      "About 20 million"
+     ],
+     "answer": "About six million",
+     "explanation": "Two-thirds of Europe's Jews.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Interwar_period",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-world-wars-09",
+     "topic": "world-history",
+     "unit": "world-wars",
+     "unit_title": "World wars (1914–1945)",
+     "order": 9,
+     "type": "question",
+     "title": "Recall: World wars (1914–1945)",
+     "body": "",
+     "question": "When did the Great Depression start?",
+     "options": [
+      "1929",
+      "1945",
+      "1918",
+      "1939"
+     ],
+     "answer": "1929",
+     "explanation": "With the Wall Street Crash.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:modern",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Interwar_period",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "cold-war-today",
+   "title": "Cold War to today (1945–now)",
+   "order": 8,
+   "cards": [
+    {
+     "id": "world-history-cold-war-today-01",
+     "topic": "world-history",
+     "unit": "cold-war-today",
+     "unit_title": "Cold War to today (1945–now)",
+     "order": 1,
+     "type": "fact",
+     "title": "The UN and Cold War",
+     "body": "The UN formed in 1945. The US and USSR then competed for 45 years without fighting directly.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:contemporary"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Post%E2%80%93World_War_II_era",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-cold-war-today-02",
+     "topic": "world-history",
+     "unit": "cold-war-today",
+     "unit_title": "Cold War to today (1945–now)",
+     "order": 2,
+     "type": "fact",
+     "title": "Decolonisation",
+     "body": "Over 80 former colonies became independent, mostly between 1945 and 1975.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:contemporary"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Post%E2%80%93World_War_II_era",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-cold-war-today-03",
+     "topic": "world-history",
+     "unit": "cold-war-today",
+     "unit_title": "Cold War to today (1945–now)",
+     "order": 3,
+     "type": "fact",
+     "title": "China's rise",
+     "body": "After Mao, Deng Xiaoping's reforms made China an economic giant.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:contemporary"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Post%E2%80%93World_War_II_era",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-cold-war-today-04",
+     "topic": "world-history",
+     "unit": "cold-war-today",
+     "unit_title": "Cold War to today (1945–now)",
+     "order": 4,
+     "type": "fact",
+     "title": "End of the USSR",
+     "body": "The Berlin Wall fell in 1989, and the Soviet Union dissolved in 1991.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:contemporary"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Post%E2%80%93World_War_II_era",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-cold-war-today-05",
+     "topic": "world-history",
+     "unit": "cold-war-today",
+     "unit_title": "Cold War to today (1945–now)",
+     "order": 5,
+     "type": "fact",
+     "title": "Digital age",
+     "body": "The World Wide Web (1991) and smartphones (2007) transformed daily life.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:contemporary"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Post%E2%80%93World_War_II_era",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-cold-war-today-06",
+     "topic": "world-history",
+     "unit": "cold-war-today",
+     "unit_title": "Cold War to today (1945–now)",
+     "order": 6,
+     "type": "fact",
+     "title": "21st century",
+     "body": "9/11 (2001), the 2008 financial crisis, COVID-19 (2020) and Russia's invasion of Ukraine (2022) shaped the era.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:world-history",
+      "era:contemporary"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Post%E2%80%93World_War_II_era",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-cold-war-today-07",
+     "topic": "world-history",
+     "unit": "cold-war-today",
+     "unit_title": "Cold War to today (1945–now)",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Cold War to today (1945–now)",
+     "body": "",
+     "question": "When did the Soviet Union dissolve?",
+     "options": [
+      "1989",
+      "1991",
+      "1985",
+      "2000"
+     ],
+     "answer": "1991",
+     "explanation": "It split into 15 states.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:contemporary",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Post%E2%80%93World_War_II_era",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-cold-war-today-08",
+     "topic": "world-history",
+     "unit": "cold-war-today",
+     "unit_title": "Cold War to today (1945–now)",
+     "order": 8,
+     "type": "question",
+     "title": "Recall: Cold War to today (1945–now)",
+     "body": "",
+     "question": "When was the UN founded?",
+     "options": [
+      "1950",
+      "1939",
+      "1945",
+      "1919"
+     ],
+     "answer": "1945",
+     "explanation": "After WWII.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:contemporary",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Post%E2%80%93World_War_II_era",
+     "confidence": "high"
+    },
+    {
+     "id": "world-history-cold-war-today-09",
+     "topic": "world-history",
+     "unit": "cold-war-today",
+     "unit_title": "Cold War to today (1945–now)",
+     "order": 9,
+     "type": "question",
+     "title": "Recall: Cold War to today (1945–now)",
+     "body": "",
+     "question": "How many former colonies became independent after 1945?",
+     "options": [
+      "Over 200",
+      "About 30",
+      "Over 80",
+      "About 10"
+     ],
+     "answer": "Over 80",
+     "explanation": "Mostly by 1975.",
+     "difficulty": 2,
+     "tags": [
+      "topic:world-history",
+      "era:contemporary",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Post%E2%80%93World_War_II_era",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}

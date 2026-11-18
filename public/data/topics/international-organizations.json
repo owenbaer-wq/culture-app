@@ -1,0 +1,959 @@
+{
+ "id": "international-organizations",
+ "title": "International organisations and alliances",
+ "description": "Who belongs to what, and why it matters",
+ "schema": "card-v1",
+ "units": [
+  {
+   "id": "un",
+   "title": "The United Nations",
+   "order": 1,
+   "cards": [
+    {
+     "id": "international-organizations-un-01",
+     "topic": "international-organizations",
+     "unit": "un",
+     "unit_title": "The United Nations",
+     "order": 1,
+     "type": "fact",
+     "title": "Founded 1945",
+     "body": "The UN was founded in 1945 with 51 members; it now has 193.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://www.un.org/en/about-us",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "international-organizations-un-02",
+     "topic": "international-organizations",
+     "unit": "un",
+     "unit_title": "The United Nations",
+     "order": 2,
+     "type": "fact",
+     "title": "Security Council",
+     "body": "Five permanent members (US, UK, France, Russia, China) can veto resolutions.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://www.un.org/en/about-us",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-un-03",
+     "topic": "international-organizations",
+     "unit": "un",
+     "unit_title": "The United Nations",
+     "order": 3,
+     "type": "fact",
+     "title": "Agencies",
+     "body": "UN agencies include WHO, UNESCO, UNICEF and the World Food Programme.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://www.un.org/en/about-us",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-un-04",
+     "topic": "international-organizations",
+     "unit": "un",
+     "unit_title": "The United Nations",
+     "order": 4,
+     "type": "fact",
+     "title": "Observers",
+     "body": "Palestine and the Vatican are non-member observer states.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://www.un.org/en/about-us",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-un-05",
+     "topic": "international-organizations",
+     "unit": "un",
+     "unit_title": "The United Nations",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: The United Nations",
+     "body": "",
+     "question": "How many members does the UN have?",
+     "options": [
+      "150",
+      "51",
+      "195",
+      "193"
+     ],
+     "answer": "193",
+     "explanation": "Since South Sudan joined in 2011.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://www.un.org/en/about-us",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-un-06",
+     "topic": "international-organizations",
+     "unit": "un",
+     "unit_title": "The United Nations",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: The United Nations",
+     "body": "",
+     "question": "Who are the five permanent Security Council members?",
+     "options": [
+      "US, UK, France, Germany, Russia",
+      "US, UK, France, Russia, China",
+      "US, UK, Germany, Japan, China",
+      "US, Russia, India, China, France"
+     ],
+     "answer": "US, UK, France, Russia, China",
+     "explanation": "They hold vetoes.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://www.un.org/en/about-us",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-un-07",
+     "topic": "international-organizations",
+     "unit": "un",
+     "unit_title": "The United Nations",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: The United Nations",
+     "body": "",
+     "question": "Which two are UN observer states?",
+     "options": [
+      "Taiwan and Kosovo",
+      "Palestine and the Vatican",
+      "Switzerland and Monaco",
+      "Greenland and Puerto Rico"
+     ],
+     "answer": "Palestine and the Vatican",
+     "explanation": "Non-member observers.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://www.un.org/en/about-us",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "eu",
+   "title": "European Union",
+   "order": 2,
+   "cards": [
+    {
+     "id": "international-organizations-eu-01",
+     "topic": "international-organizations",
+     "unit": "eu",
+     "unit_title": "European Union",
+     "order": 1,
+     "type": "fact",
+     "title": "Origins",
+     "body": "It grew from the 1951 coal and steel community of six countries.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "region:europe"
+     ],
+     "source": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-eu-02",
+     "topic": "international-organizations",
+     "unit": "eu",
+     "unit_title": "European Union",
+     "order": 2,
+     "type": "fact",
+     "title": "27 members",
+     "body": "The EU has 27 members since the UK left in 2020.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "region:europe"
+     ],
+     "source": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "international-organizations-eu-03",
+     "topic": "international-organizations",
+     "unit": "eu",
+     "unit_title": "European Union",
+     "order": 3,
+     "type": "fact",
+     "title": "Euro",
+     "body": "21 EU countries use the euro; Bulgaria joined in 2026.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "region:europe"
+     ],
+     "source": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "international-organizations-eu-04",
+     "topic": "international-organizations",
+     "unit": "eu",
+     "unit_title": "European Union",
+     "order": 4,
+     "type": "fact",
+     "title": "Schengen",
+     "body": "29 countries in the Schengen Area have no routine border checks.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "region:europe"
+     ],
+     "source": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "international-organizations-eu-05",
+     "topic": "international-organizations",
+     "unit": "eu",
+     "unit_title": "European Union",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: European Union",
+     "body": "",
+     "question": "How many EU members are there?",
+     "options": [
+      "28",
+      "30",
+      "27",
+      "25"
+     ],
+     "answer": "27",
+     "explanation": "Since Brexit.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "region:europe",
+      "cat:recall"
+     ],
+     "source": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-eu-06",
+     "topic": "international-organizations",
+     "unit": "eu",
+     "unit_title": "European Union",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: European Union",
+     "body": "",
+     "question": "Which country most recently adopted the euro?",
+     "options": [
+      "Bulgaria",
+      "Croatia",
+      "Poland",
+      "Romania"
+     ],
+     "answer": "Bulgaria",
+     "explanation": "On 1 January 2026.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "region:europe",
+      "cat:recall"
+     ],
+     "source": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-eu-07",
+     "topic": "international-organizations",
+     "unit": "eu",
+     "unit_title": "European Union",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: European Union",
+     "body": "",
+     "question": "How many countries founded the coal and steel community?",
+     "options": [
+      "Three",
+      "Fifteen",
+      "Six",
+      "Twelve"
+     ],
+     "answer": "Six",
+     "explanation": "In 1951.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "region:europe",
+      "cat:recall"
+     ],
+     "source": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "nato",
+   "title": "NATO",
+   "order": 3,
+   "cards": [
+    {
+     "id": "international-organizations-nato-01",
+     "topic": "international-organizations",
+     "unit": "nato",
+     "unit_title": "NATO",
+     "order": 1,
+     "type": "fact",
+     "title": "Article 5",
+     "body": "An attack on one is an attack on all; it was invoked only once, after 9/11.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-nato-02",
+     "topic": "international-organizations",
+     "unit": "nato",
+     "unit_title": "NATO",
+     "order": 2,
+     "type": "fact",
+     "title": "32 members",
+     "body": "NATO has 32 members; Finland and Sweden were the latest.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "international-organizations-nato-03",
+     "topic": "international-organizations",
+     "unit": "nato",
+     "unit_title": "NATO",
+     "order": 3,
+     "type": "fact",
+     "title": "Founded 1949",
+     "body": "12 countries founded NATO in 1949.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-nato-04",
+     "topic": "international-organizations",
+     "unit": "nato",
+     "unit_title": "NATO",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: NATO",
+     "body": "",
+     "question": "How many times has Article 5 been invoked?",
+     "options": [
+      "Five times",
+      "Once",
+      "Never",
+      "Twice"
+     ],
+     "answer": "Once",
+     "explanation": "After 9/11.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-nato-05",
+     "topic": "international-organizations",
+     "unit": "nato",
+     "unit_title": "NATO",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: NATO",
+     "body": "",
+     "question": "How many members does NATO have?",
+     "options": [
+      "28",
+      "35",
+      "32",
+      "30"
+     ],
+     "answer": "32",
+     "explanation": "Sweden joined in 2024.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "regional",
+   "title": "Regional blocs",
+   "order": 4,
+   "cards": [
+    {
+     "id": "international-organizations-regional-01",
+     "topic": "international-organizations",
+     "unit": "regional",
+     "unit_title": "Regional blocs",
+     "order": 1,
+     "type": "fact",
+     "title": "African Union",
+     "body": "55 members, headquartered in Addis Ababa.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Regional_organization",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-regional-02",
+     "topic": "international-organizations",
+     "unit": "regional",
+     "unit_title": "Regional blocs",
+     "order": 2,
+     "type": "fact",
+     "title": "ASEAN",
+     "body": "11 Southeast Asian members after Timor-Leste joined in 2025.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Regional_organization",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "international-organizations-regional-03",
+     "topic": "international-organizations",
+     "unit": "regional",
+     "unit_title": "Regional blocs",
+     "order": 3,
+     "type": "fact",
+     "title": "Mercosur",
+     "body": "Argentina, Brazil, Paraguay, Uruguay and Bolivia.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Regional_organization",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-regional-04",
+     "topic": "international-organizations",
+     "unit": "regional",
+     "unit_title": "Regional blocs",
+     "order": 4,
+     "type": "fact",
+     "title": "Arab League",
+     "body": "22 members, founded 1945.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Regional_organization",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-regional-05",
+     "topic": "international-organizations",
+     "unit": "regional",
+     "unit_title": "Regional blocs",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Regional blocs",
+     "body": "",
+     "question": "Where is the African Union headquartered?",
+     "options": [
+      "Lagos",
+      "Cairo",
+      "Nairobi",
+      "Addis Ababa"
+     ],
+     "answer": "Addis Ababa",
+     "explanation": "In Ethiopia.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Regional_organization",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-regional-06",
+     "topic": "international-organizations",
+     "unit": "regional",
+     "unit_title": "Regional blocs",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Regional blocs",
+     "body": "",
+     "question": "How many members does ASEAN have?",
+     "options": [
+      "8",
+      "11",
+      "10",
+      "15"
+     ],
+     "answer": "11",
+     "explanation": "Since 2025.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Regional_organization",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-regional-07",
+     "topic": "international-organizations",
+     "unit": "regional",
+     "unit_title": "Regional blocs",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Regional blocs",
+     "body": "",
+     "question": "How many members does the Arab League have?",
+     "options": [
+      "30",
+      "22",
+      "12",
+      "18"
+     ],
+     "answer": "22",
+     "explanation": "Including Palestine.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Regional_organization",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "economic",
+   "title": "Economic clubs",
+   "order": 5,
+   "cards": [
+    {
+     "id": "international-organizations-economic-01",
+     "topic": "international-organizations",
+     "unit": "economic",
+     "unit_title": "Economic clubs",
+     "order": 1,
+     "type": "fact",
+     "title": "G7",
+     "body": "US, UK, France, Germany, Italy, Japan and Canada.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://en.wikipedia.org/wiki/G20",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-economic-02",
+     "topic": "international-organizations",
+     "unit": "economic",
+     "unit_title": "Economic clubs",
+     "order": 2,
+     "type": "fact",
+     "title": "G20",
+     "body": "19 countries plus the EU and AU; about 85% of world GDP.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://en.wikipedia.org/wiki/G20",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-economic-03",
+     "topic": "international-organizations",
+     "unit": "economic",
+     "unit_title": "Economic clubs",
+     "order": 3,
+     "type": "fact",
+     "title": "OPEC",
+     "body": "12 oil exporters; Saudi Arabia leads.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://en.wikipedia.org/wiki/G20",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "international-organizations-economic-04",
+     "topic": "international-organizations",
+     "unit": "economic",
+     "unit_title": "Economic clubs",
+     "order": 4,
+     "type": "fact",
+     "title": "BRICS",
+     "body": "Brazil, Russia, India, China, South Africa, plus Egypt, Ethiopia, Iran, UAE and Indonesia.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://en.wikipedia.org/wiki/G20",
+     "confidence": "high",
+     "as_of": "2026"
+    },
+    {
+     "id": "international-organizations-economic-05",
+     "topic": "international-organizations",
+     "unit": "economic",
+     "unit_title": "Economic clubs",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Economic clubs",
+     "body": "",
+     "question": "Which country is in the G7?",
+     "options": [
+      "India",
+      "Russia",
+      "Canada",
+      "China"
+     ],
+     "answer": "Canada",
+     "explanation": "Russia was expelled from the G8 in 2014.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/G20",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-economic-06",
+     "topic": "international-organizations",
+     "unit": "economic",
+     "unit_title": "Economic clubs",
+     "order": 6,
+     "type": "question",
+     "title": "Recall: Economic clubs",
+     "body": "",
+     "question": "Which country joined BRICS in 2025?",
+     "options": [
+      "Turkey",
+      "Nigeria",
+      "Indonesia",
+      "Mexico"
+     ],
+     "answer": "Indonesia",
+     "explanation": "After Egypt, Ethiopia, Iran and UAE in 2024.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/G20",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-economic-07",
+     "topic": "international-organizations",
+     "unit": "economic",
+     "unit_title": "Economic clubs",
+     "order": 7,
+     "type": "question",
+     "title": "Recall: Economic clubs",
+     "body": "",
+     "question": "What does OPEC coordinate?",
+     "options": [
+      "Defence",
+      "Oil production",
+      "Currency",
+      "Trade"
+     ],
+     "answer": "Oil production",
+     "explanation": "Founded in 1960.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/G20",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "commonwealth",
+   "title": "Commonwealth and Francophonie",
+   "order": 6,
+   "cards": [
+    {
+     "id": "international-organizations-commonwealth-01",
+     "topic": "international-organizations",
+     "unit": "commonwealth",
+     "unit_title": "Commonwealth and Francophonie",
+     "order": 1,
+     "type": "fact",
+     "title": "Commonwealth",
+     "body": "56 countries, mostly former British colonies.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://thecommonwealth.org/our-member-countries",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-commonwealth-02",
+     "topic": "international-organizations",
+     "unit": "commonwealth",
+     "unit_title": "Commonwealth and Francophonie",
+     "order": 2,
+     "type": "fact",
+     "title": "Non-British members",
+     "body": "Mozambique, Rwanda, Gabon and Togo joined without British colonial ties.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://thecommonwealth.org/our-member-countries",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-commonwealth-03",
+     "topic": "international-organizations",
+     "unit": "commonwealth",
+     "unit_title": "Commonwealth and Francophonie",
+     "order": 3,
+     "type": "fact",
+     "title": "Francophonie",
+     "body": "The OIF links French-speaking countries.",
+     "question": "",
+     "options": [],
+     "answer": "",
+     "explanation": "",
+     "difficulty": 1,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations"
+     ],
+     "source": "https://thecommonwealth.org/our-member-countries",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-commonwealth-04",
+     "topic": "international-organizations",
+     "unit": "commonwealth",
+     "unit_title": "Commonwealth and Francophonie",
+     "order": 4,
+     "type": "question",
+     "title": "Recall: Commonwealth and Francophonie",
+     "body": "",
+     "question": "How many Commonwealth members are there?",
+     "options": [
+      "56",
+      "53",
+      "40",
+      "70"
+     ],
+     "answer": "56",
+     "explanation": "Including Gabon and Togo.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://thecommonwealth.org/our-member-countries",
+     "confidence": "high"
+    },
+    {
+     "id": "international-organizations-commonwealth-05",
+     "topic": "international-organizations",
+     "unit": "commonwealth",
+     "unit_title": "Commonwealth and Francophonie",
+     "order": 5,
+     "type": "question",
+     "title": "Recall: Commonwealth and Francophonie",
+     "body": "",
+     "question": "Which country joined the Commonwealth without British ties?",
+     "options": [
+      "Nigeria",
+      "Rwanda",
+      "Kenya",
+      "India"
+     ],
+     "answer": "Rwanda",
+     "explanation": "In 2009.",
+     "difficulty": 2,
+     "tags": [
+      "topic:international-organizations",
+      "theme:organizations",
+      "cat:recall"
+     ],
+     "source": "https://thecommonwealth.org/our-member-countries",
+     "confidence": "high"
+    }
+   ]
+  }
+ ]
+}
