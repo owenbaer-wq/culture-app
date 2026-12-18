@@ -1,4 +1,4 @@
-import type { Card, City, ConnectionsPuzzle, Content, Country, Course, TimelineEvent, Unit } from './types'
+import type { Card, City, ConnectionsPuzzle, Content, Country, Course, Reading, TimelineEvent, Unit } from './types'
 
 const BASE = import.meta.env.BASE_URL + 'data/'
 
@@ -51,7 +51,8 @@ export const errors: string[] = []
 export async function loadContent(onProgress?: (p: number) => void): Promise<Content> {
   const index = await getJson<any>('index.json')
   let done = 0
-  const files = 4 + index.lessons.length + index.topics.length
+  const readingList: string[] = index.readings || []
+  const files = 4 + index.lessons.length + index.topics.length + readingList.length
   const tick = () => onProgress?.(++done / files)
   const safe = async <T,>(p: string, fallback: T): Promise<T> => {
     try {
@@ -65,13 +66,14 @@ export async function loadContent(onProgress?: (p: number) => void): Promise<Con
     }
   }
 
-  const [countries, cities, timelineRaw, connRaw, lessonFiles, topicFiles] = await Promise.all([
+  const [countries, cities, timelineRaw, connRaw, lessonFiles, topicFiles, readingFiles] = await Promise.all([
     safe<Country[]>(index.countries, []),
     safe<City[]>(index.cities, []),
     safe<any>(index.timeline, { events: [] }),
     safe<any>(index.connections, { puzzles: [] }),
     Promise.all((index.lessons as string[]).map((f) => safe<any>(f, null))),
     Promise.all((index.topics as string[]).map((f) => safe<any>(f, null))),
+    Promise.all(readingList.map((f) => safe<any>(f, null))),
   ])
 
   const byIso = new Map<string, Country>()
@@ -137,6 +139,13 @@ export async function loadContent(onProgress?: (p: number) => void): Promise<Con
     course.units.sort((a, b) => a.order - b.order)
     courses.push(course)
   })
+
+  for (const f of readingFiles) {
+    for (const r of (f?.readings || []) as Reading[]) {
+      const u = r && Array.isArray(r.blocks) ? units.get(r.unit) : undefined
+      if (u) u.reading = r
+    }
+  }
 
   const timeline: TimelineEvent[] = (timelineRaw.events || timelineRaw || []).filter((e: any) => e && e.id && typeof e.year === 'number')
   const connections: ConnectionsPuzzle[] = (connRaw.puzzles || connRaw || []).filter(

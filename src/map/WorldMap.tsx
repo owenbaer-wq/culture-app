@@ -17,13 +17,17 @@ export interface WorldMapProps {
   highlight?: string | null
   height?: number | string
   markerFor?: (iso: string) => boolean // countries that should get a circle marker
+  /** Fill these countries with an image (e.g. their flag) clipped to the outline. */
+  imageFill?: (iso: string) => string | undefined
+  /** Called when a tap was too close to several small countries and the map zoomed in instead. */
+  onZoomed?: () => void
 }
 
 const W = 1000
 const H = 560
 const SMALL_AREA = 40 // projected px² at zoom 1 below which a country gets a circle marker
 
-export default function WorldMap({ detail = '110m', fill, onTap, active, focus, highlight, height = '100%', markerFor }: WorldMapProps) {
+export default function WorldMap({ detail = '110m', fill, onTap, active, focus, highlight, height = '100%', markerFor, imageFill, onZoomed }: WorldMapProps) {
   const content = useContent()
   const [features, setFeatures] = useState<CountryFeature[] | null>(null)
   const svgRef = useRef<SVGSVGElement>(null)
@@ -119,16 +123,44 @@ export default function WorldMap({ detail = '110m', fill, onTap, active, focus, 
     if (svgRef.current && zoomRef.current) select(svgRef.current).call(zoomRef.current.transform, zoomIdentity)
   }, [focus?.join(',')])
 
-  const tapAt = (clientX: number, clientY: number) => {
+  /** Screen point -> viewBox point (the SVG is letterboxed by preserveAspectRatio="meet"). */
+  const toView = (clientX: number, clientY: number) => {
+    const rect = svgRef.current!.getBoundingClientRect()
+    const s = Math.min(rect.width / W, rect.height / H)
+    return { x: (clientX - rect.left - (rect.width - W * s) / 2) / s, y: (clientY - rect.top - (rect.height - H * s) / 2) / s, s }
+  }
+
+  const handleTap = (clientX: number, clientY: number, hitIso: string | null) => {
     if (!onTap || !svgRef.current) return
-    // Tapped the sea: pick the nearest country within ~30 screen px (research.md §4.3)
-    const rect = svgRef.current.getBoundingClientRect()
-    const scale = rect.width / W
-    const sx = (clientX - rect.left) / scale
-    const sy = (clientY - rect.top) / scale
+    const { x: sx, y: sy, s } = toView(clientX, clientY)
     const t = tRef.current
+    const px = (n: number) => n / s // n CSS pixels in viewBox units
+    // Small countries (circle markers) near the finger
+    const near: { iso: string; d: number }[] = []
+    for (const m of markers) {
+      const d = Math.hypot(t.applyX(m.x) - sx, t.applyY(m.y) - sy)
+      if (d < px(20)) near.push({ iso: m.iso, d })
+    }
+    near.sort((a, b) => a.d - b.d)
+    let cands = near.map((n) => n.iso)
+    // A tap right on a big country wins unless a marker is very close to the finger
+    if (hitIso && !cands.includes(hitIso)) {
+      if (!near.length || near[0].d > px(9)) cands = [hitIso]
+      else cands = [hitIso, ...cands]
+    }
+    if (cands.length === 1) return onTap(cands[0])
+    if (cands.length > 1) {
+      // Several small countries under the finger: zoom in on that spot instead of guessing.
+      if (t.k < 32 && zoomRef.current) {
+        select(svgRef.current).transition().duration(300).call(zoomRef.current.scaleBy as any, 3, [sx, sy])
+        onZoomed?.()
+        return
+      }
+      return onTap(cands[0])
+    }
+    // Tapped the sea: pick the nearest country within ~30 screen px (research.md §4.3)
     let best: string | null = null
-    let bestD = 30 / scale
+    let bestD = px(30)
     for (const c of content.countries) {
       if (active && !active.has(c.iso2)) continue
       if (!c.latlng) continue
@@ -143,6 +175,44 @@ export default function WorldMap({ detail = '110m', fill, onTap, active, focus, 
     if (best) onTap(best)
   }
 
+  // Flag (or other image) fills, clipped to each country's outline. The image is placed over the
+  // country's largest piece so overseas islands don't stretch it.
+  const imagePatterns = useMemo(() => {
+    if (!imageFill || !features) return []
+    const out: { iso: string; href: string; x: number; y: number; w: number; h: number }[] = []
+    const seen = new Set<string>()
+    for (const { f } of drawn) {
+      const iso = f.iso
+      if (!iso || seen.has(iso)) continue
+      const href = imageFill(iso)
+      if (!href) continue
+      seen.add(iso)
+      let g: any = f
+      if (f.geometry?.type === 'MultiPolygon') {
+        let best = -1
+        for (const coords of (f.geometry as any).coordinates) {
+          const poly = { type: 'Polygon', coordinates: coords } as any
+          const a = path.area(poly)
+          if (a > best) {
+            best = a
+            g = poly
+          }
+        }
+      }
+      const [[x0, y0], [x1, y1]] = path.bounds(g)
+      // keep the flag's 3:2 look: cover the box
+      let w = x1 - x0
+      let h = y1 - y0
+      const cx = (x0 + x1) / 2
+      const cy = (y0 + y1) / 2
+      if (w / h > 1.5) h = w / 1.5
+      else w = h * 1.5
+      out.push({ iso, href, x: cx - w / 2, y: cy - h / 2, w, h })
+    }
+    return out
+  }, [imageFill, features, drawn, path])
+  const patternIso = new Set(imagePatterns.map((p) => p.iso))
+
   const zoomBy = (k: number) => {
     if (svgRef.current && zoomRef.current) select(svgRef.current).transition().duration(250).call(zoomRef.current.scaleBy as any, k)
   }
@@ -156,13 +226,21 @@ export default function WorldMap({ detail = '110m', fill, onTap, active, focus, 
         onClick={(e) => {
           const el = e.target as Element
           const iso = el.getAttribute('data-iso')
-          if (iso && onTap) {
-            if (!active || active.has(iso)) onTap(iso)
-            return
-          }
-          tapAt(e.clientX, e.clientY)
+          handleTap(e.clientX, e.clientY, iso && (!active || active.has(iso)) ? iso : null)
         }}
       >
+        <defs>
+          {imagePatterns.map((p) => (
+            <pattern key={p.iso} id={'img-' + p.iso} patternUnits="userSpaceOnUse" x={p.x} y={p.y} width={p.w} height={p.h}>
+              <image href={p.href} x={0} y={0} width={p.w} height={p.h} preserveAspectRatio="xMidYMid slice" />
+            </pattern>
+          ))}
+          {imagePatterns.map((p) => (
+            <pattern key={p.iso} id={'imgc-' + p.iso} patternContentUnits="objectBoundingBox" width={1} height={1}>
+              <image href={p.href} x={0} y={0} width={1} height={1} preserveAspectRatio="xMidYMid slice" />
+            </pattern>
+          ))}
+        </defs>
         <rect x={-2000} y={-2000} width={5000} height={5000} className="sea" />
         <g ref={gRef}>
           {drawn.map(({ f, d }, i) => (
@@ -170,8 +248,8 @@ export default function WorldMap({ detail = '110m', fill, onTap, active, focus, 
               key={i}
               d={d}
               data-iso={f.iso && (!active || active.has(f.iso)) ? f.iso : undefined}
-              fill={f.iso === highlight ? 'var(--accent)' : fill(f.iso)}
-              className={'land' + (active && f.iso && !active.has(f.iso) ? ' muted' : '')}
+              fill={f.iso === highlight ? 'var(--accent)' : f.iso && patternIso.has(f.iso) ? `url(#img-${f.iso})` : fill(f.iso)}
+              className={'land' + (active && f.iso && !active.has(f.iso) ? ' muted' : '') + (f.iso && f.iso === highlight ? ' hl' : '')}
             />
           ))}
         </g>
@@ -185,8 +263,8 @@ export default function WorldMap({ detail = '110m', fill, onTap, active, focus, 
               cx={m.x}
               cy={m.y}
               r={9}
-              className="marker"
-              fill={m.iso === highlight ? 'var(--accent)' : fill(m.iso)}
+              className={'marker' + (m.iso === highlight ? ' hl' : '')}
+              fill={m.iso === highlight ? 'var(--accent)' : patternIso.has(m.iso) ? `url(#imgc-${m.iso})` : fill(m.iso)}
             />
           ))}
         </g>

@@ -1,5 +1,5 @@
-import type { Content } from '../data/types'
-import { buildGenCard, flagLookalikes, quizPool } from '../data/gen'
+import type { Content, Country } from '../data/types'
+import { buildGenCard, FLAG_EXCLUDE, flagLookalikes, quizPool } from '../data/gen'
 import { items, isDue } from '../srs/store'
 import { seeded, seededShuffle, shuffle, dayNumber } from '../util'
 
@@ -21,10 +21,13 @@ export function pickIds(ids: string[], n: number): string[] {
   return shuffle(out)
 }
 
-export function flagQuizIds(content: Content, region: string | undefined, n = 10): string[] {
-  const pool = quizPool(content, region)
-  const ids = pool.flatMap((c) => [Math.random() < 0.7 ? `gen:flag:${c.iso2}` : `gen:flagpick:${c.iso2}`]).filter((id) => buildGenCard(content, id))
-  const picked = pickIds(ids, n)
+/** n = 0 means every country in the pool. */
+export function flagQuizIds(content: Content, pool: Country[], n = 10, similar = true): string[] {
+  const ids = pool
+    .filter((c) => !FLAG_EXCLUDE.has(c.iso2))
+    .map((c) => (Math.random() < 0.7 ? `gen:flag:${c.iso2}` : `gen:flagpick:${c.iso2}`))
+  const picked = pickIds(ids, n || ids.length)
+  if (!similar || !n) return picked
   // Interleave look-alikes (research.md §1.2): put a confusable flag right after one of the picks.
   const isos = new Set(pool.map((c) => c.iso2))
   for (let i = 0; i < picked.length; i++) {
@@ -35,22 +38,19 @@ export function flagQuizIds(content: Content, region: string | undefined, n = 10
       break
     }
   }
-  return picked.slice(0, n)
+  return picked
 }
 
-export function capitalQuizIds(content: Content, region: string | undefined, n = 10): string[] {
-  const pool = quizPool(content, region).filter((c) => c.capitals?.length)
-  return pickIds(
-    pool.map((c) => (Math.random() < 0.75 ? `gen:capital:${c.iso2}` : `gen:capital-rev:${c.iso2}`)),
-    n,
-  )
+export function capitalQuizIds(content: Content, pool: Country[], n = 10): string[] {
+  const ids = pool.filter((c) => c.capitals?.length).map((c) => (Math.random() < 0.75 ? `gen:capital:${c.iso2}` : `gen:capital-rev:${c.iso2}`))
+  return pickIds(ids.filter((id) => buildGenCard(content, id)), n || ids.length)
 }
 
-export function cityQuizIds(content: Content, region: string | undefined, n = 10): string[] {
-  const pool = new Set(quizPool(content, region).map((c) => c.iso2))
+export function cityQuizIds(content: Content, pool: Country[], n = 10): string[] {
+  const isos = new Set(pool.map((c) => c.iso2))
   // Big or notable cities only: top 3 in each country, or a world city / curated fact
-  const cities = content.cities.filter((c) => pool.has(c.country) && (c.rank_in_country <= 3 || c.fact_type === 'curated'))
-  return pickIds(cities.map((c) => `gen:city:${c.id}`), n)
+  const cities = content.cities.filter((c) => isos.has(c.country) && (c.rank_in_country <= 3 || c.fact_type === 'curated'))
+  return pickIds(cities.map((c) => `gen:city:${c.id}`), n || cities.length)
 }
 
 export function dailyIds(content: Content, day = dayNumber()): string[] {

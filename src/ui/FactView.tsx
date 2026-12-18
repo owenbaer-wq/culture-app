@@ -1,5 +1,5 @@
 import type { Card } from '../data/types'
-import { useContent } from '../app'
+import { useContent, useNav } from '../app'
 import { flagUrl } from '../data/load'
 import MiniMap from '../map/MiniMap'
 
@@ -19,12 +19,15 @@ export function courseTitle(content: ReturnType<typeof useContent>, card: Card) 
   return content.courses.find((c) => c.id === u?.courseId)?.title || ''
 }
 
-export default function FactView({ card, index, total }: { card: Card; index?: number; total?: number }) {
+export default function FactView({ card, index, total, storyLink = true }: { card: Card; index?: number; total?: number; storyLink?: boolean }) {
   const content = useContent()
   const iso = card.tags.find((t) => t.startsWith('country:'))?.slice(8)
   const isCountryUnit = card.topic === 'countries' && iso
   const country = iso ? content.byIso.get(iso) : undefined
   const course = courseTitle(content, card)
+  const nav = useNav()
+  const uk = content.cardUnit.get(card.id)
+  const hasReading = storyLink && !!(uk && content.units.get(uk)?.reading)
   return (
     <div className={'fact cat-' + (card.category || card.topic)}>
       <div className="fact-top">
@@ -49,6 +52,11 @@ export default function FactView({ card, index, total }: { card: Card; index?: n
           <span>
             {index} / {total}
           </span>
+        )}
+        {hasReading && (
+          <button className="link" onClick={() => nav.push({ name: 'reading', key: uk! })}>
+            📖 Read the story
+          </button>
         )}
         {card.source && /^https?:/.test(card.source) && (
           <a href={card.source.split(' ; ')[0].trim()} target="_blank" rel="noreferrer">

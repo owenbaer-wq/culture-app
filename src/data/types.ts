@@ -28,6 +28,18 @@ export interface Card {
   lowWeight?: boolean // 50/50 style questions: never rated Easy
 }
 
+/** A short written lesson ("the story") read before a unit's cards. */
+export type ReadingBlock =
+  | { h: string }
+  | { p: string } // **bold** marks facts that also have a card
+  | { img: string; caption?: string; credit?: string; link?: string }
+export interface Reading {
+  unit: string // unit key, e.g. "countries/FR" or "art-history/renaissance"
+  title?: string
+  blocks: ReadingBlock[]
+  sources?: string[]
+}
+
 export interface Unit {
   key: string // unique: "countries/FR" or "wars/thirty-years"
   courseId: string // "countries:europe" or topic id
@@ -36,6 +48,7 @@ export interface Unit {
   order: number
   cards: Card[]
   country?: string
+  reading?: Reading
 }
 
 export interface Course {
