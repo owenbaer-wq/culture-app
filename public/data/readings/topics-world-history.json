@@ -1,0 +1,146 @@
+{
+ "schema": "reading-v1",
+ "readings": [
+  {
+   "unit": "world-history/prehistory",
+   "title": "Prehistory: from Africa to the first farms",
+   "blocks": [
+    {
+     "p": "Our story begins in Africa. **Homo sapiens evolved there around 300,000 years ago**, and **the oldest known fossils of our species come from Jebel Irhoud in Morocco**. For most of that time people lived in small bands of hunter-gatherers. Then, **roughly 70,000 to 60,000 years ago, groups began spreading out of Africa**, reaching Asia, Australia, Europe and, by at least 15,000 years ago, the Americas."
+    },
+    {
+     "p": "They were not alone. **Our ancestors shared the planet with Neanderthals and Denisovans, and interbred with both**, which is why **most people outside Africa carry about 1–2% Neanderthal DNA**. Those other humans died out, but by then our species was making art: **cave paintings at Chauvet in France are over 30,000 years old, and hand stencils on Sulawesi in Indonesia are older still**."
+    },
+    {
+     "p": "The biggest change came at the end of the last Ice Age. **Around 10,000 BC people in the Fertile Crescent, the arc of land from Israel to Iraq, began farming wheat and barley and herding goats**. This was not a one-off invention: **farming arose independently in at least seven places, including China, Mesoamerica and New Guinea**. Farming let people settle in villages, store food and grow in number, but it also brought hard labour, disease and inequality."
+    },
+    {
+     "p": "Surprisingly, monumental building may have come first. At **Göbekli Tepe in Turkey, huge carved stone pillars were raised about 11,600 years ago, before farming took hold**. That **overturned the old idea that temples came only after cities**; perhaps the need to gather for rituals helped push people to settle down."
+    },
+    {
+     "p": "Metal and writing mark the end of prehistory. **Bronze tools appeared around 3300 BC**, and **writing was invented independently in Mesopotamia (around 3200 BC), China and Mesoamerica**. Once people wrote things down, \"history\" in the strict sense began."
+    }
+   ]
+  },
+  {
+   "unit": "world-history/ancient",
+   "title": "Ancient civilisations: life along the rivers",
+   "blocks": [
+    {
+     "p": "**The first civilisations grew along rivers**: **Mesopotamia between the Tigris and Euphrates, Egypt on the Nile, the Indus Valley in today's Pakistan, and China on the Yellow River**. Rivers gave water for irrigation, fertile mud and highways for trade. Feeding cities needed organisation, so kings, priests, scribes and laws appeared."
+    },
+    {
+     "p": "Mesopotamia's Sumerians were inventors. **They gave us cuneiform writing, the wheel, the 60-minute hour, and the Epic of Gilgamesh, the oldest known great work of literature**. Their cities, like Ur and Uruk, were ruled by kings who claimed the gods' favour."
+    },
+    {
+     "p": "Egypt was remarkably stable: **its pharaohs ruled for about 3,000 years**. To feel how long that is, remember that **Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid**. In the Indus Valley, **Harappa and Mohenjo-daro had grid streets, drains and standard-sized bricks around 2500 BC**, but **their script is still undeciphered**, so we know little about who ran them."
+    },
+    {
+     "p": "In China, **the Shang dynasty left oracle bones, the earliest Chinese writing**, used to ask ancestors questions. **The Zhou who followed introduced the \"Mandate of Heaven\", the idea that rulers lose the right to rule if they govern badly**, an idea that justified changes of dynasty for 3,000 years."
+    },
+    {
+     "p": "Then something went badly wrong in the west. **Around 1177 BC many Mediterranean civilisations collapsed within a few decades**, from the Mycenaeans to the Hittites. The causes were probably combined: **drought, earthquakes, raids by the mysterious \"Sea Peoples\", and broken trade links**. It is an early example of how connected systems can fail together."
+    }
+   ]
+  },
+  {
+   "unit": "world-history/classical",
+   "title": "The classical age: philosophers and empires",
+   "blocks": [
+    {
+     "p": "Between **about 800 and 200 BC, the Buddha, Confucius, Laozi, the Hebrew prophets and the Greek philosophers all appeared**. Historians call this the **Axial Age**, because so much of the world's later thought turns on ideas from these centuries."
+    },
+    {
+     "p": "In the west, **the Persian Empire was the largest the world had yet seen**. When it tried to absorb the Greeks, **Greek city-states defeated Persian invasions at Marathon in 490 BC and Salamis in 480 BC**. Athens then enjoyed its golden age of democracy, drama and philosophy. A century later **Alexander the Great conquered from Greece to India by the age of 32**, spreading Greek culture through what is called the **Hellenistic world**."
+    },
+    {
+     "p": "Next came Rome. **It grew from a republic into an empire under Augustus in 27 BC, and at its height ruled around 60 million people**. At the other end of Eurasia, **the Han dynasty (206 BC–220 AD) was Rome's contemporary**, so important that **Chinese people still call themselves \"Han\"**. **Paper was invented under the Han**."
+    },
+    {
+     "p": "The two empires barely knew of each other, but goods moved between them along **the Silk Road, trade routes linking China, India, Persia and Rome**, which carried **silk, spices, ideas and diseases**. India was a key link. **The Maurya emperor Ashoka spread Buddhism**, and **in the Gupta era Indian mathematicians developed the decimal place-value system with zero**, the number system the whole world uses today."
+    }
+   ]
+  },
+  {
+   "unit": "world-history/medieval",
+   "title": "The Middle Ages: a connected world",
+   "blocks": [
+    {
+     "p": "**The Western Roman Empire fell in 476, but the Eastern, Byzantine Empire lasted until 1453**, ruling from Constantinople. In western Europe, kingdoms of Franks, Goths and Anglo-Saxons grew up, and the Church became the great unifying institution."
+    },
+    {
+     "p": "A new force arose in Arabia. **After Muhammad's death in 632, Arab caliphates spread from Spain to Central Asia within a century**. **The Islamic Golden Age, from the 700s to the 1200s, preserved Greek learning and advanced algebra, medicine and optics**. Meanwhile **Tang and Song China invented printing, gunpowder and paper money**, and China was probably the richest society on Earth."
+    },
+    {
+     "p": "In the 1200s the steppe exploded. **Genghis Khan's Mongol Empire became the largest contiguous land empire in history**, linking China to Europe. Trade flowed, but so did disease: **the Black Death of 1347–1351 killed perhaps a third to half of Europe's population**, and many more in Asia and the Middle East."
+    },
+    {
+     "p": "Other regions flourished too. In Africa, **Mali, Great Zimbabwe and the Swahili coast** prospered, and **Mansa Musa of Mali became a legend of wealth**. In **the Americas, the Maya and then the Aztecs and Inca built large cities and empires**, entirely unconnected to the rest of the world, until 1492."
+    }
+   ]
+  },
+  {
+   "unit": "world-history/early-modern",
+   "title": "The early modern world: printing, ships and gunpowder",
+   "blocks": [
+    {
+     "p": "**Gutenberg's printing press of about 1440 made books cheap** and spread ideas fast. It helped **Luther's protest of 1517 split Western Christianity**, leading to a century of religious wars, and it powered **the Scientific Revolution of Copernicus, Galileo and Newton**, who changed how people saw the universe."
+    },
+    {
+     "p": "Ocean voyages tied the world together. After Columbus reached the Americas in 1492, **the Columbian Exchange carried crops, animals and diseases between hemispheres**. **Potatoes and maize fed Europe and Asia**, while **smallpox and other diseases killed most of the Americas' Indigenous people**. Europeans built plantation economies, and **about 12.5 million Africans were shipped across the Atlantic in the slave trade between the 1500s and 1800s**."
+    },
+    {
+     "p": "On land, great Islamic states used new weapons. **The Ottoman, Safavid and Mughal empires used cannons to build huge \"gunpowder empires\"** stretching from the Balkans to Bengal. China under the Ming and Qing remained enormous and wealthy. Europe was only one power centre among several, but its ships, finance and science would soon tip the balance."
+    }
+   ]
+  },
+  {
+   "unit": "world-history/revolutions",
+   "title": "The age of revolutions",
+   "blocks": [
+    {
+     "p": "From the late 1700s, two kinds of revolution remade the world. The first was economic: **the Industrial Revolution began in Britain around 1760, with steam power and factories** that transformed how people lived and worked, moving them from farms to cities."
+    },
+    {
+     "p": "The second was political. **The American (1776), French (1789) and Haitian (1791–1804) revolutions spread ideas of rights and self-rule**. Haiti's was the only successful slave revolt to found a nation. In Latin America, **Bolívar, San Martín and others freed most of the region from Spain by the 1820s**."
+    },
+    {
+     "p": "Nationalism, the idea that each people should have its own state, reshaped Europe: **Italy unified in 1861 and Germany in 1871**. Slavery was slowly abolished: **Britain ended it in its empire in 1833, the US in 1865, and Brazil in 1888**."
+    },
+    {
+     "p": "But industrial power also fuelled conquest. In the **\"new imperialism\", European powers divided almost all of Africa after the Berlin Conference of 1884–85**, and much of Asia came under European control. By 1914, Europe dominated the globe, just before tearing itself apart."
+    }
+   ]
+  },
+  {
+   "unit": "world-history/world-wars",
+   "title": "The world wars",
+   "blocks": [
+    {
+     "p": "**From 1914 to 1918, World War I killed about 17 million people**. When it ended, **four empires had collapsed: the German, Austro-Hungarian, Ottoman and Russian**. In Russia, **the Bolsheviks seized power in 1917, creating the Soviet Union**, the first communist state."
+    },
+    {
+     "p": "The peace was fragile. **The Wall Street crash of 1929 began the Great Depression, bringing mass unemployment that helped extremists rise**, including Hitler in Germany. Japan and Italy also turned to militarism."
+    },
+    {
+     "p": "**World War II, from 1939 to 1945, killed about 70 to 85 million people, the deadliest conflict in history**. **In the Holocaust, Nazi Germany murdered about six million Jews and millions of others**. The war ended in a new age: **the US dropped atomic bombs on Hiroshima and Nagasaki in August 1945**. Europe lay in ruins, and two new superpowers, the US and the USSR, faced each other."
+    }
+   ]
+  },
+  {
+   "unit": "world-history/cold-war-today",
+   "title": "From the Cold War to today",
+   "blocks": [
+    {
+     "p": "**The United Nations was founded in 1945**, to prevent another world war. Instead **the US and USSR competed for 45 years in a Cold War, without fighting each other directly**, though proxy wars in Korea, Vietnam and Afghanistan killed millions."
+    },
+    {
+     "p": "Empires dissolved: **over 80 former colonies became independent, mostly between 1945 and 1975**, across Asia and Africa. Communist China under Mao went through upheaval, but **after Mao, Deng Xiaoping's reforms made China an economic giant**."
+    },
+    {
+     "p": "**The Berlin Wall fell in 1989, and the Soviet Union dissolved in 1991**, leaving the US as the sole superpower for a time. Technology changed daily life: **the World Wide Web arrived in 1991 and the smartphone in 2007**. The 21st century has been shaped by **the 9/11 attacks (2001), the 2008 financial crisis, the COVID-19 pandemic (2020) and Russia's invasion of Ukraine (2022)**, along with China's rise and climate change."
+    }
+   ]
+  }
+ ]
+}
