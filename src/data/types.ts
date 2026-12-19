@@ -20,7 +20,8 @@ export interface Card {
   category?: string
   as_of?: string
   // ---- app-only fields (generated questions) ----
-  image?: string // image shown above the question (e.g. a flag)
+  image?: string // image shown above the question (e.g. a flag), or a picture on a fact card (e.g. an artwork)
+  image_credit?: string
   optionImages?: string[] // options are images (same order as options)
   accept?: string[] // extra accepted answers for typed mode
   typedPool?: string // 'capitals' | 'countries' : enables typed-answer mode once well known

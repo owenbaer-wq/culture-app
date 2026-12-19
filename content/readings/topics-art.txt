@@ -1,0 +1,105 @@
+@@ art-history/prehistoric-ancient | Prehistoric and ancient art
+The oldest art we know was painted deep in caves. **The caves of Lascaux and Chauvet in France hold paintings over 17,000 and 30,000 years old**: horses, bulls, lions and rhinos, drawn with charcoal and ochre by the light of flickering lamps. Nobody knows exactly why. They may have been part of hunting magic, rituals or storytelling, but their artists clearly watched animals closely and drew them with real skill.
+
+![Horses and an aurochs on the wall of Lascaux cave, France, about 17,000 years old](@lascaux)
+
+Spain has its own masterpiece: **Altamira, the painted cave in northern Spain**, famous for its bison painted in red and black, using the bumps of the rock to give them a sense of bulk. When it was discovered in 1879, many experts refused to believe "primitive" people could have made it.
+
+![Bison on the ceiling of the Cave of Altamira, Spain](@altamira)
+
+In ancient Egypt art followed strict rules that lasted for thousands of years. **Egyptian figures were shown with the head in profile and the body facing forward**, with both shoulders visible, so that each part of the body appeared in its most recognisable view. Important people were drawn bigger than servants. The aim was not realism but permanence: images in tombs were meant to serve the dead for eternity.
+
+![Nebamun hunting in the marshes, tomb painting from Thebes, about 1350 BC (British Museum)](@nebamun)
+
+The Greeks broke with that stiffness. **Greek sculptors idealised the human body**, studying anatomy and proportion to show perfect athletes and gods. A key discovery was **contrapposto: the figure rests its weight on one leg, so the hips and shoulders tilt in opposite directions**, making the body look relaxed and alive. Polykleitos's Spear-Bearer became the model for centuries of sculpture, and the Romans copied Greek statues in great numbers, which is how many of them survive.
+
+![The Doryphoros (Spear-Bearer), a Roman copy of Polykleitos's statue, showing contrapposto (Naples)](@doryphoros)
+
+@@ art-history/renaissance | The Renaissance
+**The Renaissance, French for "rebirth", revived the ideals of ancient Greece and Rome in Italy in the 1400s and 1500s**. Rich cities like Florence, and patrons like the Medici family and the popes, paid artists to make work that celebrated human beings, beauty and classical learning, alongside religious faith.
+
+A technical breakthrough made it possible. **Around 1415 the architect Filippo Brunelleschi worked out linear perspective**, a mathematical way of making parallel lines meet at a vanishing point so a flat picture looks deep. The painter Masaccio used it in his Holy Trinity fresco, which seemed to open a real chapel in the church wall.
+
+![Masaccio, Holy Trinity, about 1427, Santa Maria Novella, Florence: one of the first paintings using linear perspective](@trinity)
+
+The High Renaissance produced its most famous names. **Leonardo da Vinci painted the Mona Lisa and The Last Supper**. He was also an engineer, anatomist and inventor, filling notebooks with drawings of flying machines and the human body. In the Mona Lisa he used sfumato, soft blurred shading that makes her smile hard to pin down.
+
+![Leonardo da Vinci, Mona Lisa, about 1503–1519 (Louvre, Paris)](@monalisa)
+
+![Leonardo da Vinci, The Last Supper, 1495–1498 (Milan)](@supper)
+
+**Michelangelo carved David**, a 5-metre marble giant finished in 1504, **and painted the Sistine Chapel ceiling** in Rome between 1508 and 1512, lying on scaffolding for four years. Its most famous scene shows God reaching out to give life to Adam.
+
+![Michelangelo, David, 1501–1504 (Florence)](@david)
+
+![Michelangelo, The Creation of Adam, Sistine Chapel ceiling, about 1512](@adam)
+
+North of the Alps there was a parallel flowering. **In the Northern Renaissance, Jan van Eyck and Albrecht Dürer made extraordinarily detailed oil paintings and prints**. Van Eyck perfected oil paint, building up thin glowing layers, and Dürer spread his images across Europe through woodcuts and engravings.
+
+![Jan van Eyck, The Arnolfini Portrait, 1434 (National Gallery, London)](@arnolfini)
+
+![Albrecht Dürer, Self-Portrait, 1500 (Alte Pinakothek, Munich)](@durer)
+
+@@ art-history/baroque | Baroque and the Dutch Golden Age
+In the 1600s art became more dramatic, emotional and theatrical. The Catholic Church wanted art that would move believers, and **Baroque artists used dramatic light, like Caravaggio's chiaroscuro**: figures emerging from deep shadow into a beam of light, as if lit by a spotlight. Caravaggio painted saints as ordinary working people, which shocked some patrons.
+
+![Caravaggio, The Calling of Saint Matthew, 1599–1600 (Rome): a beam of light picks out Matthew as Christ points to him](@matthew)
+
+In Spain, Diego Velázquez painted Las Meninas, a puzzle of mirrors and gazes that artists still study.
+
+![Diego Velázquez, Las Meninas, 1656 (Prado, Madrid)](@meninas)
+
+The Protestant Dutch Republic had few church commissions, so painters sold to merchants and ordinary citizens instead. **Dutch painters showed everyday life**: kitchens, streets, group portraits and landscapes. **Rembrandt** painted brilliant self-portraits and The Night Watch, a group portrait full of movement. **Vermeer painted "Girl with a Pearl Earring"** and quiet interiors bathed in soft window light.
+
+![Rembrandt, The Night Watch, 1642 (Rijksmuseum, Amsterdam)](@nightwatch)
+
+![Johannes Vermeer, Girl with a Pearl Earring, about 1665 (Mauritshuis, The Hague)](@pearl)
+
+![Johannes Vermeer, The Milkmaid, about 1658 (Rijksmuseum, Amsterdam)](@milkmaid)
+
+@@ art-history/impressionism | Impressionism and Post-Impressionism
+In 1874 a group of young painters rejected by the official Paris Salon held their own exhibition. One work was **Claude Monet's "Impression, Sunrise" (1872)**, a hazy view of the port of Le Havre. A critic mocked the group as mere "Impressionists", and **the painting gave the movement its name**.
+
+![Claude Monet, Impression, Sunrise, 1872 (Musée Marmottan Monet, Paris)](@sunrise)
+
+**The Impressionists painted outdoors to capture light**, using new paint in tubes. They worked fast, with visible brushstrokes and bright colour, trying to catch a passing moment: sunlight on water, smoke at a station, people dancing. Monet later painted his water-lily pond at Giverny again and again, and Renoir painted the crowds of Montmartre.
+
+![Claude Monet, Reflections of Clouds on the Water-Lily Pond, about 1920 (Museum of Modern Art)](@lilies)
+
+![Pierre-Auguste Renoir, Dance at Le Moulin de la Galette, 1876 (Musée d'Orsay, Paris)](@galette)
+
+The Post-Impressionists pushed further. **Vincent van Gogh sold almost no paintings in his lifetime**, struggling with poverty and mental illness, yet **"The Starry Night" is now one of the most famous paintings in the world**. He used swirling brushstrokes and intense colour to show feeling rather than simply what he saw.
+
+![Vincent van Gogh, The Starry Night, 1889 (Museum of Modern Art, New York)](@starry)
+
+**Paul Cézanne** reduced nature to solid forms, saying artists should treat it "by the cylinder, the sphere and the cone". **His shapes paved the way for Cubism**, and Picasso called him "the father of us all".
+
+![Paul Cézanne, Mont Sainte-Victoire, 1880s](@cezanne)
+
+@@ art-history/modern | Modern art
+In the 1900s artists stopped trying to copy what the eye sees. In **Cubism, Pablo Picasso and Georges Braque broke objects into geometric shapes**, showing several viewpoints at once. Their friend Juan Gris painted this portrait of Picasso in the new style.
+
+![Juan Gris, Portrait of Pablo Picasso, 1912 (Art Institute of Chicago)](@gris)
+
+Others went further still. **Wassily Kandinsky and later Jackson Pollock abandoned depicting objects altogether**: Kandinsky believed colours and shapes could work like music, and Pollock dripped paint onto canvases on the floor.
+
+![Wassily Kandinsky, Composition VII, 1913 (Tretyakov Gallery, Moscow)](@kandinsky)
+
+After World War I, **Surrealists like Salvador Dalí and René Magritte painted dreamlike scenes**, inspired by Freud's ideas about the unconscious. Dalí's melting clocks in The Persistence of Memory (1931) are the most famous image. In the 1960s **Pop Art turned to mass culture: Andy Warhol painted Campbell's soup cans and Marilyn Monroe**, asking whether advertising images could be art. (Works by Picasso, Dalí, Magritte, Pollock and Warhol are still under copyright, so they aren't shown here; tap a source link to see them.)
+
+sources: https://en.wikipedia.org/wiki/Cubism https://en.wikipedia.org/wiki/Surrealism https://en.wikipedia.org/wiki/Pop_art https://en.wikipedia.org/wiki/The_Persistence_of_Memory
+
+@@ art-history/world | Art beyond Europe
+In Japan, woodblock prints called ukiyo-e, "pictures of the floating world", showed actors, beauties and landscapes and were sold cheaply to city dwellers. **Katsushika Hokusai's "Great Wave off Kanagawa", about 1831, is a Japanese woodblock print** and perhaps the most reproduced artwork in the world. When Japanese prints reached Europe, they inspired Monet, Van Gogh and others.
+
+![Katsushika Hokusai, The Great Wave off Kanagawa, about 1831](@wave)
+
+**Islamic art uses geometry and calligraphy**: because many traditions avoid showing people in religious settings, artists covered mosques and palaces with endless geometric patterns, flowing plant designs and beautiful Arabic script, as in the tilework of Isfahan's Shah Mosque.
+
+![The Shah Mosque in Isfahan, Iran, completed in 1629, covered in tilework](@isfahan)
+
+Africa has rich traditions of sculpture in wood, bronze and ivory. The kingdom of Benin made famous bronzes and ivory masks. **African masks influenced Picasso**: after he saw African sculpture in Paris around 1907, it helped push him toward the bold, simplified faces of early Cubism.
+
+![Queen Mother pendant mask (Iyoba), Edo people, Benin kingdom, 1500s (Metropolitan Museum of Art)](@iyoba)
+
+![Ngontang helmet mask with four faces, Fang people, Gabon (Royal Museum for Central Africa)](@fang)

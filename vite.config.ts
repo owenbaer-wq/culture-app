@@ -81,7 +81,7 @@ export default defineConfig({
         // Artwork pictures in the readings come from Wikimedia Commons: keep them once seen, for offline use.
         runtimeCaching: [
           {
-            urlPattern: /^https:\/\/upload\.wikimedia\.org\//,
+            urlPattern: /^https:\/\/(upload|thumb)\.wikimedia\.org\//,
             handler: 'CacheFirst',
             options: { cacheName: 'artwork-images', expiration: { maxEntries: 500, maxAgeSeconds: 365 * 86400 }, cacheableResponse: { statuses: [0, 200] } },
           },

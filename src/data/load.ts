@@ -40,6 +40,8 @@ function normCard(c: Partial<Card>, unit: string, unitTitle: string, topic: stri
     confidence: c.confidence || 'high',
     category: c.category,
     as_of: c.as_of,
+    image: typeof c.image === 'string' && /^https?:/.test(c.image) ? c.image : undefined,
+    image_credit: c.image_credit,
   }
   // A question needs a usable answer among its options; otherwise show it as a self-graded card.
   if (card.type === 'question' && !card.question) card.type = 'fact'

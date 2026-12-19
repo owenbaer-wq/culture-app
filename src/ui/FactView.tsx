@@ -39,6 +39,12 @@ export default function FactView({ card, index, total, storyLink = true }: { car
       </div>
       <div className="fact-unit">{card.unit_title}</div>
       <h1 className="fact-title">{card.title}</h1>
+      {card.image && (
+        <figure className="fact-img">
+          <img src={card.image} alt={card.title} loading="lazy" />
+          {card.image_credit && <figcaption>{card.image_credit}</figcaption>}
+        </figure>
+      )}
       <p className="fact-body">{card.body}</p>
       {card.as_of && <div className="asof">As of {card.as_of}</div>}
       {card.confidence === 'check' && <div className="check-note">Marked for checking: this fact may be imprecise.</div>}

@@ -14,6 +14,7 @@ import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'content', 'readings')
 OUT = os.path.join(ROOT, 'public', 'data', 'readings')
+ART = json.load(open(os.path.join(ROOT, 'content', 'art_images.json'), encoding='utf8'))
 IMG = re.compile(r'^!\[(.*?)\]\((\S+)(?:\s+"(.*?)")?(?:\s+(\S+))?\)$')
 
 def lesson_sources():
@@ -61,6 +62,9 @@ def parse(text):
             b = {'img': m.group(2), 'caption': m.group(1)}
             if m.group(3): b['credit'] = m.group(3)
             if m.group(4): b['link'] = m.group(4)
+            if b['img'].startswith('@'):  # named picture from content/art_images.json
+                a = ART[b['img'][1:]]
+                b.update({'img': a['src'], 'credit': a['credit'], 'link': a['link']})
             cur['blocks'].append(b)
         elif line.startswith('sources:'):
             flush()

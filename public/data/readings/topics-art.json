@@ -1,0 +1,275 @@
+{
+ "schema": "reading-v1",
+ "readings": [
+  {
+   "unit": "art-history/prehistoric-ancient",
+   "title": "Prehistoric and ancient art",
+   "blocks": [
+    {
+     "p": "The oldest art we know was painted deep in caves. **The caves of Lascaux and Chauvet in France hold paintings over 17,000 and 30,000 years old**: horses, bulls, lions and rhinos, drawn with charcoal and ochre by the light of flickering lamps. Nobody knows exactly why. They may have been part of hunting magic, rituals or storytelling, but their artists clearly watched animals closely and drew them with real skill."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg",
+     "caption": "Horses and an aurochs on the wall of Lascaux cave, France, about 17,000 years old",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg"
+    },
+    {
+     "p": "Spain has its own masterpiece: **Altamira, the painted cave in northern Spain**, famous for its bison painted in red and black, using the bumps of the rock to give them a sense of bulk. When it was discovered in 1879, many experts refused to believe \"primitive\" people could have made it."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg/960px-9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg",
+     "caption": "Bison on the ceiling of the Cave of Altamira, Spain",
+     "credit": "Photo: Museo de Altamira y D. Rodríguez, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg"
+    },
+    {
+     "p": "In ancient Egypt art followed strict rules that lasted for thousands of years. **Egyptian figures were shown with the head in profile and the body facing forward**, with both shoulders visible, so that each part of the body appeared in its most recognisable view. Important people were drawn bigger than servants. The aim was not realism but permanence: images in tombs were meant to serve the dead for eternity."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nebamun-Detail.JPG",
+     "caption": "Nebamun hunting in the marshes, tomb painting from Thebes, about 1350 BC (British Museum)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Nebamun-Detail.JPG"
+    },
+    {
+     "p": "The Greeks broke with that stiffness. **Greek sculptors idealised the human body**, studying anatomy and proportion to show perfect athletes and gods. A key discovery was **contrapposto: the figure rests its weight on one leg, so the hips and shoulders tilt in opposite directions**, making the body look relaxed and alive. Polykleitos's Spear-Bearer became the model for centuries of sculpture, and the Romans copied Greek statues in great numbers, which is how many of them survive."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg/960px-thumbnail.jpg",
+     "caption": "The Doryphoros (Spear-Bearer), a Roman copy of Polykleitos's statue, showing contrapposto (Naples)",
+     "credit": "Photo: Paolo Villa, CC BY 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg"
+    }
+   ]
+  },
+  {
+   "unit": "art-history/renaissance",
+   "title": "The Renaissance",
+   "blocks": [
+    {
+     "p": "**The Renaissance, French for \"rebirth\", revived the ideals of ancient Greece and Rome in Italy in the 1400s and 1500s**. Rich cities like Florence, and patrons like the Medici family and the popes, paid artists to make work that celebrated human beings, beauty and classical learning, alongside religious faith."
+    },
+    {
+     "p": "A technical breakthrough made it possible. **Around 1415 the architect Filippo Brunelleschi worked out linear perspective**, a mathematical way of making parallel lines meet at a vanishing point so a flat picture looks deep. The painter Masaccio used it in his Holy Trinity fresco, which seemed to open a real chapel in the church wall."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Masaccio%2C_trinit%C3%A0.jpg/960px-Masaccio%2C_trinit%C3%A0.jpg",
+     "caption": "Masaccio, Holy Trinity, about 1427, Santa Maria Novella, Florence: one of the first paintings using linear perspective",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Masaccio%2C_trinit%C3%A0.jpg"
+    },
+    {
+     "p": "The High Renaissance produced its most famous names. **Leonardo da Vinci painted the Mona Lisa and The Last Supper**. He was also an engineer, anatomist and inventor, filling notebooks with drawings of flying machines and the human body. In the Mona Lisa he used sfumato, soft blurred shading that makes her smile hard to pin down."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/960px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+     "caption": "Leonardo da Vinci, Mona Lisa, about 1503–1519 (Louvre, Paris)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg/960px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
+     "caption": "Leonardo da Vinci, The Last Supper, 1495–1498 (Milan)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
+    },
+    {
+     "p": "**Michelangelo carved David**, a 5-metre marble giant finished in 1504, **and painted the Sistine Chapel ceiling** in Rome between 1508 and 1512, lying on scaffolding for four years. Its most famous scene shows God reaching out to give life to Adam."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/%27David%27_by_Michelangelo_Fir_JBU004.jpg/960px-%27David%27_by_Michelangelo_Fir_JBU004.jpg",
+     "caption": "Michelangelo, David, 1501–1504 (Florence)",
+     "credit": "Photo: Jörg Bittner Unna, CC BY 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU004.jpg"
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/960px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
+     "caption": "Michelangelo, The Creation of Adam, Sistine Chapel ceiling, about 1512",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg"
+    },
+    {
+     "p": "North of the Alps there was a parallel flowering. **In the Northern Renaissance, Jan van Eyck and Albrecht Dürer made extraordinarily detailed oil paintings and prints**. Van Eyck perfected oil paint, building up thin glowing layers, and Dürer spread his images across Europe through woodcuts and engravings."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/The_Arnolfini_portrait_%281434%29.jpg/960px-The_Arnolfini_portrait_%281434%29.jpg",
+     "caption": "Jan van Eyck, The Arnolfini Portrait, 1434 (National Gallery, London)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_%281434%29.jpg"
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/D%C3%BCrer_Alte_Pinakothek.jpg/960px-D%C3%BCrer_Alte_Pinakothek.jpg",
+     "caption": "Albrecht Dürer, Self-Portrait, 1500 (Alte Pinakothek, Munich)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Alte_Pinakothek.jpg"
+    }
+   ]
+  },
+  {
+   "unit": "art-history/baroque",
+   "title": "Baroque and the Dutch Golden Age",
+   "blocks": [
+    {
+     "p": "In the 1600s art became more dramatic, emotional and theatrical. The Catholic Church wanted art that would move believers, and **Baroque artists used dramatic light, like Caravaggio's chiaroscuro**: figures emerging from deep shadow into a beam of light, as if lit by a spotlight. Caravaggio painted saints as ordinary working people, which shocked some patrons."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg/960px-Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
+     "caption": "Caravaggio, The Calling of Saint Matthew, 1599–1600 (Rome): a beam of light picks out Matthew as Christ points to him",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg"
+    },
+    {
+     "p": "In Spain, Diego Velázquez painted Las Meninas, a puzzle of mirrors and gazes that artists still study."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/960px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+     "caption": "Diego Velázquez, Las Meninas, 1656 (Prado, Madrid)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg"
+    },
+    {
+     "p": "The Protestant Dutch Republic had few church commissions, so painters sold to merchants and ordinary citizens instead. **Dutch painters showed everyday life**: kitchens, streets, group portraits and landscapes. **Rembrandt** painted brilliant self-portraits and The Night Watch, a group portrait full of movement. **Vermeer painted \"Girl with a Pearl Earring\"** and quiet interiors bathed in soft window light."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/960px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
+     "caption": "Rembrandt, The Night Watch, 1642 (Rijksmuseum, Amsterdam)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg"
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/960px-1665_Girl_with_a_Pearl_Earring.jpg",
+     "caption": "Johannes Vermeer, Girl with a Pearl Earring, about 1665 (Mauritshuis, The Hague)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png/960px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png",
+     "caption": "Johannes Vermeer, The Milkmaid, about 1658 (Rijksmuseum, Amsterdam)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png"
+    }
+   ]
+  },
+  {
+   "unit": "art-history/impressionism",
+   "title": "Impressionism and Post-Impressionism",
+   "blocks": [
+    {
+     "p": "In 1874 a group of young painters rejected by the official Paris Salon held their own exhibition. One work was **Claude Monet's \"Impression, Sunrise\" (1872)**, a hazy view of the port of Le Havre. A critic mocked the group as mere \"Impressionists\", and **the painting gave the movement its name**."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/960px-Monet_-_Impression%2C_Sunrise.jpg",
+     "caption": "Claude Monet, Impression, Sunrise, 1872 (Musée Marmottan Monet, Paris)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg"
+    },
+    {
+     "p": "**The Impressionists painted outdoors to capture light**, using new paint in tubes. They worked fast, with visible brushstrokes and bright colour, trying to catch a passing moment: sunlight on water, smoke at a station, people dancing. Monet later painted his water-lily pond at Giverny again and again, and Renoir painted the crowds of Montmartre."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg/960px-Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg",
+     "caption": "Claude Monet, Reflections of Clouds on the Water-Lily Pond, about 1920 (Museum of Modern Art)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg"
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg/960px-Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg",
+     "caption": "Pierre-Auguste Renoir, Dance at Le Moulin de la Galette, 1876 (Musée d'Orsay, Paris)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg"
+    },
+    {
+     "p": "The Post-Impressionists pushed further. **Vincent van Gogh sold almost no paintings in his lifetime**, struggling with poverty and mental illness, yet **\"The Starry Night\" is now one of the most famous paintings in the world**. He used swirling brushstrokes and intense colour to show feeling rather than simply what he saw."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/VanGogh-starry_night_ballance1.jpg/960px-VanGogh-starry_night_ballance1.jpg",
+     "caption": "Vincent van Gogh, The Starry Night, 1889 (Museum of Modern Art, New York)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg"
+    },
+    {
+     "p": "**Paul Cézanne** reduced nature to solid forms, saying artists should treat it \"by the cylinder, the sphere and the cone\". **His shapes paved the way for Cubism**, and Picasso called him \"the father of us all\"."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg/960px-Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg",
+     "caption": "Paul Cézanne, Mont Sainte-Victoire, 1880s",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg"
+    }
+   ]
+  },
+  {
+   "unit": "art-history/modern",
+   "title": "Modern art",
+   "blocks": [
+    {
+     "p": "In the 1900s artists stopped trying to copy what the eye sees. In **Cubism, Pablo Picasso and Georges Braque broke objects into geometric shapes**, showing several viewpoints at once. Their friend Juan Gris painted this portrait of Picasso in the new style."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg/960px-Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg",
+     "caption": "Juan Gris, Portrait of Pablo Picasso, 1912 (Art Institute of Chicago)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg"
+    },
+    {
+     "p": "Others went further still. **Wassily Kandinsky and later Jackson Pollock abandoned depicting objects altogether**: Kandinsky believed colours and shapes could work like music, and Pollock dripped paint onto canvases on the floor."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg/960px-Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg",
+     "caption": "Wassily Kandinsky, Composition VII, 1913 (Tretyakov Gallery, Moscow)",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg"
+    },
+    {
+     "p": "After World War I, **Surrealists like Salvador Dalí and René Magritte painted dreamlike scenes**, inspired by Freud's ideas about the unconscious. Dalí's melting clocks in The Persistence of Memory (1931) are the most famous image. In the 1960s **Pop Art turned to mass culture: Andy Warhol painted Campbell's soup cans and Marilyn Monroe**, asking whether advertising images could be art. (Works by Picasso, Dalí, Magritte, Pollock and Warhol are still under copyright, so they aren't shown here; tap a source link to see them.)"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cubism",
+    "https://en.wikipedia.org/wiki/Surrealism",
+    "https://en.wikipedia.org/wiki/Pop_art",
+    "https://en.wikipedia.org/wiki/The_Persistence_of_Memory"
+   ]
+  },
+  {
+   "unit": "art-history/world",
+   "title": "Art beyond Europe",
+   "blocks": [
+    {
+     "p": "In Japan, woodblock prints called ukiyo-e, \"pictures of the floating world\", showed actors, beauties and landscapes and were sold cheaply to city dwellers. **Katsushika Hokusai's \"Great Wave off Kanagawa\", about 1831, is a Japanese woodblock print** and perhaps the most reproduced artwork in the world. When Japanese prints reached Europe, they inspired Monet, Van Gogh and others."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/960px-Tsunami_by_hokusai_19th_century.jpg",
+     "caption": "Katsushika Hokusai, The Great Wave off Kanagawa, about 1831",
+     "credit": "Public domain, via Wikimedia Commons",
+     "link": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+    },
+    {
+     "p": "**Islamic art uses geometry and calligraphy**: because many traditions avoid showing people in religious settings, artists covered mosques and palaces with endless geometric patterns, flowing plant designs and beautiful Arabic script, as in the tilework of Isfahan's Shah Mosque."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Isfahan_Royal_Mosque_general_%28retouched%29.jpg/960px-Isfahan_Royal_Mosque_general_%28retouched%29.jpg",
+     "caption": "The Shah Mosque in Isfahan, Iran, completed in 1629, covered in tilework",
+     "credit": "Photo: Patrickringgenberg, CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Isfahan_Royal_Mosque_general_%28retouched%29.jpg"
+    },
+    {
+     "p": "Africa has rich traditions of sculpture in wood, bronze and ivory. The kingdom of Benin made famous bronzes and ivory masks. **African masks influenced Picasso**: after he saw African sculpture in Paris around 1907, it helped push him toward the bold, simplified faces of early Cubism."
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Queen_Mother_Pendant_Mask-_Iyoba_MET_DP231460.jpg/960px-Queen_Mother_Pendant_Mask-_Iyoba_MET_DP231460.jpg",
+     "caption": "Queen Mother pendant mask (Iyoba), Edo people, Benin kingdom, 1500s (Metropolitan Museum of Art)",
+     "credit": "Metropolitan Museum of Art, CC0",
+     "link": "https://commons.wikimedia.org/wiki/File:Queen_Mother_Pendant_Mask-_Iyoba_MET_DP231460.jpg"
+    },
+    {
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Ngontang_helmet_mask_with_four_faces_-_Fang_people%2C_Gazbon_-_Royal_Museum_for_Central_Africa_-_DSC06615.JPG/960px-Ngontang_helmet_mask_with_four_faces_-_Fang_people%2C_Gazbon_-_Royal_Museum_for_Central_Africa_-_DSC06615.JPG",
+     "caption": "Ngontang helmet mask with four faces, Fang people, Gabon (Royal Museum for Central Africa)",
+     "credit": "Photo: Daderot, CC0",
+     "link": "https://commons.wikimedia.org/wiki/File:Ngontang_helmet_mask_with_four_faces_-_Fang_people%2C_Gazbon_-_Royal_Museum_for_Central_Africa_-_DSC06615.JPG"
+    }
+   ]
+  }
+ ]
+}
