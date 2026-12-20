@@ -1,0 +1,137 @@
+{
+ "lascaux": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg"
+ },
+ "altamira": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg/960px-9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg",
+  "credit": "Photo: Museo de Altamira y D. Rodríguez, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg"
+ },
+ "nebamun": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nebamun-Detail.JPG",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Nebamun-Detail.JPG"
+ },
+ "doryphoros": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg/960px-thumbnail.jpg",
+  "credit": "Photo: Paolo Villa, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg"
+ },
+ "trinity": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Masaccio%2C_trinit%C3%A0.jpg/960px-Masaccio%2C_trinit%C3%A0.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Masaccio%2C_trinit%C3%A0.jpg"
+ },
+ "monalisa": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/960px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"
+ },
+ "supper": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg/960px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
+ },
+ "david": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/%27David%27_by_Michelangelo_Fir_JBU004.jpg/960px-%27David%27_by_Michelangelo_Fir_JBU004.jpg",
+  "credit": "Photo: Jörg Bittner Unna, CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU004.jpg"
+ },
+ "adam": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/960px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg"
+ },
+ "arnolfini": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/The_Arnolfini_portrait_%281434%29.jpg/960px-The_Arnolfini_portrait_%281434%29.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_%281434%29.jpg"
+ },
+ "durer": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/D%C3%BCrer_Alte_Pinakothek.jpg/960px-D%C3%BCrer_Alte_Pinakothek.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Alte_Pinakothek.jpg"
+ },
+ "matthew": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg/960px-Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg"
+ },
+ "nightwatch": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/960px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg"
+ },
+ "pearl": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/960px-1665_Girl_with_a_Pearl_Earring.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
+ },
+ "milkmaid": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png/960px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png"
+ },
+ "meninas": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/960px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg"
+ },
+ "sunrise": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/960px-Monet_-_Impression%2C_Sunrise.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg"
+ },
+ "lilies": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg/960px-Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg"
+ },
+ "galette": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg/960px-Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg"
+ },
+ "starry": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/VanGogh-starry_night_ballance1.jpg/960px-VanGogh-starry_night_ballance1.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg"
+ },
+ "cezanne": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg/960px-Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg"
+ },
+ "gris": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg/960px-Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg"
+ },
+ "kandinsky": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg/960px-Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg"
+ },
+ "wave": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/960px-Tsunami_by_hokusai_19th_century.jpg",
+  "credit": "Public domain, via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+ },
+ "isfahan": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Isfahan_Royal_Mosque_general_%28retouched%29.jpg/960px-Isfahan_Royal_Mosque_general_%28retouched%29.jpg",
+  "credit": "Photo: Patrickringgenberg, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Isfahan_Royal_Mosque_general_%28retouched%29.jpg"
+ },
+ "fang": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Ngontang_helmet_mask_with_four_faces_-_Fang_people%2C_Gazbon_-_Royal_Museum_for_Central_Africa_-_DSC06615.JPG/960px-Ngontang_helmet_mask_with_four_faces_-_Fang_people%2C_Gazbon_-_Royal_Museum_for_Central_Africa_-_DSC06615.JPG",
+  "credit": "Photo: Daderot, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ngontang_helmet_mask_with_four_faces_-_Fang_people%2C_Gazbon_-_Royal_Museum_for_Central_Africa_-_DSC06615.JPG"
+ },
+ "iyoba": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Queen_Mother_Pendant_Mask-_Iyoba_MET_DP231460.jpg/960px-Queen_Mother_Pendant_Mask-_Iyoba_MET_DP231460.jpg",
+  "credit": "Metropolitan Museum of Art, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Queen_Mother_Pendant_Mask-_Iyoba_MET_DP231460.jpg"
+ }
+}

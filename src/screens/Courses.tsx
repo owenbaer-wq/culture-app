@@ -8,6 +8,7 @@ import FactView from '../ui/FactView'
 import QuestionView from '../ui/QuestionView'
 import { introduce } from '../srs/store'
 import { flagUrl } from '../data/load'
+import { readDone } from './Reading'
 
 const TOPIC_ICON: Record<string, string> = {
   'world-history': '🌍',
@@ -98,11 +99,16 @@ export function CourseScreen({ id }: { id: string }) {
             const p = unitProgress(u)
             const ctry = u.country ? content.byIso.get(u.country) : undefined
             return (
-              <button key={u.key} className="unit-row" onClick={() => nav.push({ name: 'unit', key: u.key })}>
+              <button
+                key={u.key}
+                className="unit-row"
+                onClick={() => nav.push(u.reading && !readDone(u.key) ? { name: 'reading', key: u.key, then: true } : { name: 'unit', key: u.key })}
+              >
                 {ctry ? <img className="unit-flag" src={flagUrl(ctry)} alt="" loading="lazy" /> : <div className="unit-num">{u.order + 1}</div>}
                 <div className="unit-main">
                   <div className="unit-title">{u.title}</div>
                   <div className="unit-sub">
+                    {u.reading ? (readDone(u.key) ? '📖 Read · ' : '📖 Story · ') : ''}
                     {p.done ? 'Done ✓' : `${p.factsSeen}/${p.facts} cards · ${p.qsDone}/${p.qs} questions`}
                   </div>
                   <Bar pct={p.pct} />
@@ -137,7 +143,20 @@ export function UnitPlayer({ unitKey }: { unitKey: string }) {
   const count = cards.length + 1
   return (
     <div className="screen">
-      <Header title={u.title} right={u.country ? <button className="link" onClick={() => nav.push({ name: 'country', iso: u.country! })}>Country</button> : undefined} />
+      <Header
+        title={u.title}
+        right={
+          u.reading ? (
+            <button className="link" onClick={() => nav.push({ name: 'reading', key: u.key })}>
+              📖 Story
+            </button>
+          ) : u.country ? (
+            <button className="link" onClick={() => nav.push({ name: 'country', iso: u.country! })}>
+              Country
+            </button>
+          ) : undefined
+        }
+      />
       <div className="screen-body">
         <Pager
           count={count}
@@ -163,7 +182,7 @@ export function UnitPlayer({ unitKey }: { unitKey: string }) {
             if (c.type !== 'question')
               return (
                 <div className="slide-inner">
-                  <FactView card={c} index={i + 1} total={facts.length} />
+                  <FactView card={c} index={i + 1} total={facts.length} storyLink={false} />
                   {i === 0 && <div className="swipe-hint">Swipe up</div>}
                 </div>
               )

@@ -1,0 +1,296 @@
+{
+ "schema": "reading-v1",
+ "readings": [
+  {
+   "unit": "empires/persian",
+   "title": "Achaemenid Persia: the first superpower",
+   "blocks": [
+    {
+     "p": "In the 500s BC a Persian prince from what is now southern Iran built the largest empire the world had yet seen. **Cyrus the Great founded the Achaemenid Empire around 550 BC**, conquering the Medes, the rich kingdom of Lydia and then Babylon. His successors added Egypt and pushed into India, so that **the empire stretched from Egypt to India and held perhaps 40% of the world's people**."
+    },
+    {
+     "p": "What made Persia unusual was how it ruled. **Cyrus let conquered peoples keep their religions and customs**, and **the Bible praises him for letting the Jews return to Jerusalem** from exile in Babylon. The empire was divided into provinces run by governors, called satraps, who collected taxes and kept order. Darius I built a magnificent ceremonial capital at Persepolis."
+    },
+    {
+     "p": "To hold such a huge realm together, the Persians built **the Royal Road, about 2,700 km long, with relay stations where fresh horses waited, so messages could cross the empire in about a week**. Herodotus admired its couriers so much that his words became the unofficial motto of the US Postal Service."
+    },
+    {
+     "p": "Persia's attempts to conquer Greece failed at Marathon and Salamis, and in the end a Greek army undid it: **Alexander the Great conquered the empire in 330 BC** and burned Persepolis. But its model of a tolerant, multi-ethnic empire with roads and provinces influenced every empire that followed."
+    }
+   ]
+  },
+  {
+   "unit": "empires/roman",
+   "title": "The Roman Empire",
+   "blocks": [
+    {
+     "p": "**Rome was a republic for nearly 500 years**, governed by elected magistrates and a Senate, while it conquered Italy and then the Mediterranean. Civil wars tore that republic apart, and **in 27 BC Augustus became the first emperor**."
+    },
+    {
+     "p": "What followed was **the Pax Romana, about 200 years of relative peace that let trade and cities flourish** from Britain to Syria. Roman **engineering** made it possible: **aqueducts, roads and concrete domes**. **The Pantheon's dome in Rome is still the largest unreinforced concrete dome in the world**, nearly 1,900 years after it was built."
+    },
+    {
+     "p": "Crises in the 200s nearly broke the empire. To manage it, emperors divided it, and **the empire split into West and East**. **The West fell in 476**, overrun by Germanic peoples, but **the East, the Byzantine Empire, lasted until 1453**."
+    },
+    {
+     "p": "Rome's **legacy** is everywhere. **Latin evolved into the Romance languages** such as Italian, Spanish and French, **Roman law shaped many legal systems**, and **the Catholic Church grew from Rome**. Even our calendar months and many English words come from Rome."
+    }
+   ]
+  },
+  {
+   "unit": "empires/han-tang",
+   "title": "Chinese dynasties",
+   "blocks": [
+    {
+     "p": "China's history is often told as a series of dynasties. It begins with unification: **Qin Shi Huang unified China in 221 BC, standardising writing, coins and even the width of cart axles**, and he was buried with the Terracotta Army. His dynasty lasted only 15 years, but the idea of one China endured."
+    },
+    {
+     "p": "**The Han dynasty set the model for Chinese government, run by officials trained in Confucian ideas**. Later, officials were chosen by exams, a merit system centuries ahead of Europe. **The Tang dynasty (618–907) was a cosmopolitan golden age**, open to foreign traders and religions, and **its capital Chang'an may have been the world's largest city**. The Song that followed was an age of technology and commerce."
+    },
+    {
+     "p": "After Mongol rule under the Yuan, **the Ming (1368–1644) built most of the Great Wall seen today and sent Zheng He's huge treasure fleets as far as East Africa**, decades before Columbus. The Ming then turned inward. **The last dynasty, the Qing**, founded by the Manchus, ruled a vast territory but was weakened by the Opium Wars and rebellions, and **it fell in 1912**, ending more than 2,000 years of imperial rule."
+    }
+   ]
+  },
+  {
+   "unit": "empires/islamic",
+   "title": "The Islamic caliphates",
+   "blocks": [
+    {
+     "p": "After Muhammad's death in 632, his successors, the caliphs, led the Muslim community. Arab armies defeated the exhausted Byzantine and Persian empires, and **within a century of 632, the caliphate stretched from Spain to Central Asia**."
+    },
+    {
+     "p": "**The Umayyad dynasty ruled from Damascus**, but in 750 they were overthrown, and **the Abbasids moved the capital to the new city of Baghdad in 762**. Baghdad grew into one of the world's greatest cities. At **the House of Wisdom, scholars translated Greek, Persian and Indian works and advanced algebra**, astronomy and medicine. **The word \"algorithm\" comes from the name of the mathematician al-Khwarizmi**, and \"algebra\" from the title of his book."
+    },
+    {
+     "p": "Political unity broke down over time, with rival caliphates in Spain and Egypt. The end of the classical era came when **the Mongols sacked Baghdad in 1258**, killing the caliph and many thousands of people. Islamic civilisation went on, under the Mamluks, Ottomans, Safavids and Mughals, but Baghdad's golden age was over."
+    }
+   ]
+  },
+  {
+   "unit": "empires/mongol",
+   "title": "The Mongol Empire",
+   "blocks": [
+    {
+     "p": "In the late 1100s the Mongols were a set of feuding nomadic tribes. **Temüjin united them and in 1206 took the title Genghis Khan**. With superb horse archers, strict discipline and terror against cities that resisted, the Mongols swept across Asia."
+    },
+    {
+     "p": "**At its height the empire covered about 24 million km², from Korea to Hungary**, the largest contiguous land empire in history. Conquest was brutal, but once the empire was in place it brought the **Pax Mongolica**: **safe trade routes across Eurasia that let travellers like Marco Polo reach China**. Goods, ideas and technologies moved more freely than ever, though so did the plague."
+    },
+    {
+     "p": "The empire was too big for one ruler. **It split into khanates**: the Golden Horde in Russia, the Ilkhanate in Persia, the Chagatai in Central Asia, and **Kublai Khan's Yuan dynasty in China**. Within a century most of them had broken up or been absorbed, but they reshaped the map of Asia and Russia for good."
+    }
+   ]
+  },
+  {
+   "unit": "empires/ottoman",
+   "title": "The Ottoman Empire",
+   "blocks": [
+    {
+     "p": "**The Ottoman Empire was founded around 1299 by Osman I**, a Turkish chief in northwest Anatolia. It expanded into the Balkans, and **in 1453 it took Constantinople**, ending the Byzantine Empire and making the city, Istanbul, its capital."
+    },
+    {
+     "p": "**Under Suleiman the Magnificent (1520–1566) it reached its peak**, ruling much of southeastern Europe, the Middle East and North Africa, and besieging Vienna. Its sultans were also caliphs, leaders of Sunni Islam, and the empire was home to many peoples and faiths."
+    },
+    {
+     "p": "From the late 1600s it began losing wars and territory. **In the 1800s it was called \"the sick man of Europe\"**, as Greece, Serbia and others broke away and European powers took its lands. It sided with Germany in World War I and **collapsed after the war**; the Republic of Turkey was declared in 1923. **Over 40 countries were once part of the empire, from Algeria to Iraq**, and its legacy is visible in their food, architecture and borders."
+    }
+   ]
+  },
+  {
+   "unit": "empires/spanish-portuguese",
+   "title": "The Spanish and Portuguese empires",
+   "blocks": [
+    {
+     "p": "Spain and Portugal led Europe's expansion across the oceans. Portugal sailed around Africa to India, while Spain followed Columbus to the Americas. To avoid a fight, **in the Treaty of Tordesillas in 1494 Spain and Portugal divided the non-European world between them**, along a line through the Atlantic, which is why Brazil speaks Portuguese."
+    },
+    {
+     "p": "Spain conquered the Aztec and Inca empires, and **American silver from Potosí and Mexico flowed to Spain and on to China**, creating one of the first truly global trade systems. **Under Philip II, who also became king of Portugal in 1580, Spain was the first empire on which \"the sun never set\"**, stretching from the Americas to the Philippines."
+    },
+    {
+     "p": "Both empires rested on forced Indigenous labour and the African slave trade. Weakened by wars in Europe and Napoleon's invasion, Spain lost control, and **most of Spanish America became independent in the 1810s and 1820s**. Brazil followed in 1822. Portugal held on to its African colonies until 1975."
+    }
+   ]
+  },
+  {
+   "unit": "empires/british",
+   "title": "The British Empire",
+   "blocks": [
+    {
+     "p": "**By 1920 the British Empire covered about a quarter of the world's land and a fifth of its people**, the largest empire in history. It grew in stages: colonies in North America and the Caribbean, then Asia, Africa and the Pacific."
+    },
+    {
+     "p": "Much of it was built for profit. **Companies like the East India Company built large parts of the empire**, with their own armies. In India the Company took over vast territories, and after a great rebellion in 1857 the British Crown ruled directly. **India was called \"the jewel in the crown\" until independence in 1947**."
+    },
+    {
+     "p": "The empire spread English, railways, legal systems and sport, but it also rested on conquest, the slave trade (which Britain abolished in 1807) and famines under colonial rule. After World War II Britain was exhausted, and nationalist movements were strong, so **most colonies became independent after 1945**. **Hong Kong's return to China in 1997** is often seen as the symbolic end. Many former colonies still meet in the Commonwealth."
+    }
+   ]
+  },
+  {
+   "unit": "empires/inca-aztec",
+   "title": "The Inca and Aztec empires",
+   "blocks": [
+    {
+     "p": "In 1500 the Americas had two great empires. **The Aztec capital Tenochtitlan, built on an island in a lake where Mexico City now stands, was among the largest cities in the world**, with canals, causeways, temples and markets. The Aztecs ruled by demanding tribute from conquered peoples and were known for human sacrifice."
+    },
+    {
+     "p": "**The Inca Empire ran along the Andes, linked by about 40,000 km of roads**, rope bridges and relay runners. Remarkably, **the Inca had no writing; they recorded data on knotted cords called quipu**. The state organised labour, stored food and moved whole populations."
+    },
+    {
+     "p": "Both fell astonishingly fast. **Small Spanish forces, helped by many Indigenous allies who hated their overlords, and by smallpox, conquered both within decades**: Cortés took Tenochtitlan in 1521, and Pizarro captured the Inca emperor in 1532. Epidemics killed most of the population over the following century."
+    }
+   ]
+  },
+  {
+   "unit": "empires/mughal",
+   "title": "The Mughal Empire",
+   "blocks": [
+    {
+     "p": "**Babur, a descendant of both Timur and Genghis Khan, founded the Mughal Empire in 1526** after defeating the Sultan of Delhi. His grandson **Akbar** (1556–1605) expanded it across most of northern India and **promoted religious tolerance**, inviting scholars of many faiths to debate and marrying Hindu princesses."
+    },
+    {
+     "p": "The empire was immensely rich, producing perhaps a quarter of the world's output at its peak. Its art and architecture blended Persian and Indian styles. **Shah Jahan built the Taj Mahal in Agra as a tomb for his wife Mumtaz Mahal**, who died in 1631."
+    },
+    {
+     "p": "Under Aurangzeb, the empire reached its greatest size but faced revolts. **It weakened in the 1700s** as regional powers and the British East India Company rose, and **Britain ended it in 1857**, exiling the last emperor after the Indian Rebellion."
+    }
+   ]
+  },
+  {
+   "unit": "wars/thirty-years",
+   "title": "The Thirty Years' War (1618–1648)",
+   "blocks": [
+    {
+     "p": "**It began as a Catholic–Protestant conflict in the Holy Roman Empire**, when Protestant nobles in Bohemia threw two imperial officials out of a window in Prague in 1618. The fighting soon drew in Denmark, Sweden and Catholic France, which joined the Protestants to weaken the Habsburgs, so it became a struggle for power as much as faith."
+    },
+    {
+     "p": "The war was a catastrophe. Armies lived off the land, plundering villages, and plague and hunger followed them. **Parts of Germany lost a third or more of their population**."
+    },
+    {
+     "p": "It ended with **the Peace of Westphalia in 1648**. These treaties **created the idea of sovereign states**, each with control over its own territory and religion, free from outside interference. That principle became **the basis of international law** and of the system of states we still live in."
+    }
+   ]
+  },
+  {
+   "unit": "wars/seven-years",
+   "title": "The Seven Years' War (1756–1763)",
+   "blocks": [
+    {
+     "p": "Some historians call it the real first world war, because **fighting spanned Europe, North America, India and the Caribbean**. Britain and Prussia fought France, Austria and Russia. In America it is known as the French and Indian War, and a young George Washington fought in it."
+    },
+    {
+     "p": "**Britain won big, gaining Canada from France and dominance in India**. But victory was costly. **War debts led Britain to tax its American colonies**, and colonists' anger at \"taxation without representation\" **sparked the American Revolution** little more than a decade later. France, wanting revenge, helped the Americans, and its own debts helped bring on the French Revolution."
+    }
+   ]
+  },
+  {
+   "unit": "wars/napoleonic",
+   "title": "The Napoleonic Wars (1803–1815)",
+   "blocks": [
+    {
+     "p": "Out of the French Revolution rose a brilliant general, Napoleon Bonaparte, who made himself emperor in 1804. With mass armies and fast manoeuvres, **Napoleon conquered most of Europe**, defeating Austria, Prussia and Russia, and spread revolutionary laws such as the Napoleonic Code."
+    },
+    {
+     "p": "His downfall began in the east: **his invasion of Russia in 1812 lost most of his army** to winter, hunger and Russian resistance. Defeated in 1814 and exiled, he escaped, and **he was finally defeated in 1815 at Waterloo** by British and Prussian armies."
+    },
+    {
+     "p": "**The Congress of Vienna in 1815 redrew Europe's map** and tried to restore the old monarchies and keep a balance of power. It brought a long period without a general European war, though the ideas of nationalism and liberty Napoleon had spread kept stirring revolutions."
+    }
+   ]
+  },
+  {
+   "unit": "wars/american-civil",
+   "title": "The American Civil War (1861–1865)",
+   "blocks": [
+    {
+     "p": "**Southern states seceded to protect slavery** after Abraham Lincoln, who opposed its spread, was elected in 1860. They formed the Confederacy, and war began at Fort Sumter in 1861."
+    },
+    {
+     "p": "It was industrial war, with railways, rifles and huge armies. **An estimated 620,000 to 750,000 soldiers died, more than in any other US war**. Turning points came in 1863 at Gettysburg and Vicksburg, and Lincoln's Emancipation Proclamation made ending slavery a war aim."
+    },
+    {
+     "p": "**The Union won in 1865, and slavery was abolished by the 13th Amendment**. Lincoln was assassinated days after victory. Reconstruction gave formerly enslaved people rights, but these were rolled back in the South for nearly a century."
+    }
+   ]
+  },
+  {
+   "unit": "wars/ww1",
+   "title": "World War I (1914–1918)",
+   "blocks": [
+    {
+     "p": "Europe in 1914 was divided into two alliances. **The assassination of Archduke Franz Ferdinand in Sarajevo triggered those alliances**: Austria-Hungary attacked Serbia, Russia mobilised to defend Serbia, Germany declared war on Russia and France, and Britain joined when Germany invaded Belgium."
+    },
+    {
+     "p": "Everyone expected a short war, but on the Western Front it bogged down into **trenches**. **Battles like the Somme killed hundreds of thousands for little ground**. Machine guns, artillery and poison gas made attack suicidal. The US joined in 1917, and Germany asked for an armistice in November 1918."
+    },
+    {
+     "p": "The war created **a new world**. **Empires collapsed, and new states like Poland and Czechoslovakia formed**. **The harsh 1919 Treaty of Versailles**, which blamed Germany and demanded reparations, **fed German resentment** that Hitler would later exploit."
+    }
+   ]
+  },
+  {
+   "unit": "wars/ww2",
+   "title": "World War II (1939–1945)",
+   "blocks": [
+    {
+     "p": "After Hitler rearmed Germany and took Austria and Czechoslovakia, **the war began when Germany invaded Poland on 1 September 1939**. Germany conquered France in 1940 and invaded the Soviet Union in 1941."
+    },
+    {
+     "p": "The war became truly **global** when **Japan attacked Pearl Harbor in December 1941, bringing the US in**. **Turning points came at Stalingrad (1942–43)**, where the Soviets destroyed a German army, **and with D-Day (1944)**, when the Allies landed in Normandy. Germany surrendered in May 1945, and Japan in August after the atomic bombings."
+    },
+    {
+     "p": "In the **aftermath**, **the United Nations was created, and the US and USSR emerged as rival superpowers**. Europe was divided, and the Cold War began."
+    }
+   ]
+  },
+  {
+   "unit": "wars/korean",
+   "title": "The Korean War (1950–1953)",
+   "blocks": [
+    {
+     "p": "After 1945 Korea was split at the 38th parallel into a Soviet-backed North and a US-backed South. **In June 1950 North Korea invaded the South**. **A US-led UN force fought for the South** and pushed almost to the Chinese border, then **China joined the war on the North's side**, driving them back."
+    },
+    {
+     "p": "The front settled near the old line, and **an armistice in 1953 ended the fighting, but no peace treaty was ever signed**. Technically the war has never ended. Millions died, and the peninsula remains divided by one of the world's most heavily armed borders."
+    }
+   ]
+  },
+  {
+   "unit": "wars/vietnam",
+   "title": "The Vietnam War (1955–1975)",
+   "blocks": [
+    {
+     "p": "After France left Indochina in 1954, Vietnam was split. **The war became a Cold War proxy: the communist North fought the US-backed South**. The US sent advisers and, from 1965, hundreds of thousands of troops, and bombed the North and neighbouring Laos and Cambodia."
+    },
+    {
+     "p": "The war became deeply unpopular in America. **Over 58,000 Americans and millions of Vietnamese died**. US troops left in 1973, and **Saigon fell in 1975, uniting Vietnam under communist rule**. The defeat shaped US foreign policy for decades."
+    }
+   ]
+  },
+  {
+   "unit": "wars/gulf-iraq",
+   "title": "The Gulf Wars (1991 and 2003)",
+   "blocks": [
+    {
+     "p": "**In 1991 a US-led coalition expelled Iraq from Kuwait**, which Saddam Hussein had invaded the year before. The war was quick, but Saddam stayed in power."
+    },
+    {
+     "p": "**In 2003 the US invaded Iraq, toppling Saddam Hussein**, arguing that he had weapons of mass destruction. **No such weapons were found**. In the **aftermath, insurgency and sectarian war followed, and later ISIS rose**, seizing large parts of Iraq and Syria in 2014 before being defeated."
+    }
+   ]
+  },
+  {
+   "unit": "wars/ukraine",
+   "title": "The Russia–Ukraine war (2014–)",
+   "blocks": [
+    {
+     "p": "**In 2014, after protests ousted Ukraine's pro-Russian president, Russia annexed Crimea and backed separatists in the Donbas**, starting a smaller war in the east."
+    },
+    {
+     "p": "**On 24 February 2022 Russia launched a full-scale invasion**, aiming to take Kyiv. Ukraine held the capital and pushed Russia back in places, and the war became a grinding conflict of drones, artillery and trenches. **It is Europe's largest war since 1945**, and it **led Finland and Sweden to join NATO**."
+    }
+   ]
+  }
+ ]
+}

@@ -63,8 +63,13 @@ export default function CountryScreen({ iso }: { iso: string }) {
           {m ? ` · ${m.n} items · ${Math.round(m.r * 100)}% recall` : ''}
         </div>
         <div className="row wrap">
+          {unit?.reading && (
+            <button className="btn" onClick={() => nav.push({ name: 'reading', key: unit.key, then: !p?.factsSeen })}>
+              📖 Read the story
+            </button>
+          )}
           {unit && (
-            <button className="btn" onClick={() => nav.push({ name: 'unit', key: unit.key })}>
+            <button className={'btn' + (unit.reading ? ' ghost' : '')} onClick={() => nav.push({ name: 'unit', key: unit.key })}>
               {p?.done ? 'Re-read lessons' : p && p.factsSeen ? 'Continue lessons' : 'Start lessons'}
             </button>
           )}

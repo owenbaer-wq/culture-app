@@ -1,0 +1,176 @@
+{
+ "schema": "reading-v1",
+ "readings": [
+  {
+   "unit": "international-organizations/un",
+   "title": "The United Nations",
+   "blocks": [
+    {
+     "p": "After two world wars, the victors tried again to build a system to keep the peace. **The UN was founded in 1945 with 51 members; it now has 193**, nearly every country on Earth. Every member has one vote in the General Assembly, but real power lies in **the Security Council, where five permanent members, the US, UK, France, Russia and China, can veto any resolution**. That veto often leaves the UN paralysed when great powers disagree."
+    },
+    {
+     "p": "Much of the UN's work happens in its **agencies, such as the World Health Organization, UNESCO, UNICEF and the World Food Programme**. Some states are not full members: **Palestine and the Vatican are non-member observer states**."
+    }
+   ]
+  },
+  {
+   "unit": "international-organizations/eu",
+   "title": "The European Union",
+   "blocks": [
+    {
+     "p": "**The EU grew from the 1951 European Coal and Steel Community of six countries**: France, West Germany, Italy, Belgium, the Netherlands and Luxembourg. The idea was to tie the coal and steel industries together so war between France and Germany would become impossible. It expanded into a single market with shared laws, a parliament and a court."
+    },
+    {
+     "p": "**The EU has 27 members since the UK left in 2020**. **21 EU countries use the euro, with Bulgaria joining in 2026**, and **29 countries are in the Schengen Area, which has no routine border checks**, including some non-EU states like Switzerland and Norway."
+    }
+   ]
+  },
+  {
+   "unit": "international-organizations/nato",
+   "title": "NATO",
+   "blocks": [
+    {
+     "p": "**NATO was founded by 12 countries in 1949** to defend Western Europe against the Soviet Union. Its heart is **Article 5: an attack on one is an attack on all**. It has been **invoked only once, after the 9/11 attacks** on the US. After the Cold War NATO expanded east, and **it now has 32 members, with Finland and Sweden the latest**, joining after Russia's invasion of Ukraine."
+    }
+   ]
+  },
+  {
+   "unit": "international-organizations/regional",
+   "title": "Regional blocs",
+   "blocks": [
+    {
+     "p": "Most regions have their own clubs. **The African Union has 55 members and is headquartered in Addis Ababa**. **ASEAN has 11 Southeast Asian members after Timor-Leste joined in 2025**. In South America, **Mercosur links Argentina, Brazil, Paraguay, Uruguay and Bolivia** in a trade bloc. **The Arab League, founded in 1945, has 22 members**. These blocs range from loose talking shops to real trade unions."
+    }
+   ]
+  },
+  {
+   "unit": "international-organizations/economic",
+   "title": "Economic clubs",
+   "blocks": [
+    {
+     "p": "Some groups are defined by money. **The G7 brings together the US, UK, France, Germany, Italy, Japan and Canada**, the big rich democracies. **The G20 adds the big emerging economies: 19 countries plus the EU and the African Union, together about 85% of world GDP**. **OPEC links 12 oil exporters, led by Saudi Arabia**, which try to manage oil prices. And **BRICS began as Brazil, Russia, India, China and South Africa, and has added Egypt, Ethiopia, Iran, the UAE and Indonesia**, as a counterweight to Western-led institutions."
+    }
+   ]
+  },
+  {
+   "unit": "international-organizations/commonwealth",
+   "title": "The Commonwealth and the Francophonie",
+   "blocks": [
+    {
+     "p": "**The Commonwealth has 56 countries, mostly former British colonies**, linked by language, law and sport, such as the Commonwealth Games. It has also attracted others: **Mozambique, Rwanda, Gabon and Togo joined without British colonial ties**. France has a parallel club: **the OIF, or Francophonie, links French-speaking countries** and those that want closer ties with the French-speaking world."
+    }
+   ]
+  },
+  {
+   "unit": "economics/basics",
+   "title": "Supply, demand and markets",
+   "blocks": [
+    {
+     "p": "Economics is about choices under scarcity. Prices tell people what to make and what to buy: **prices rise when demand exceeds supply, and fall when supply exceeds demand**. Every choice has a hidden cost: **opportunity cost, what you give up to get something**. An hour spent on one thing is an hour not spent on another."
+    },
+    {
+     "p": "In 1776 **Adam Smith argued that self-interest in markets can benefit society**, as if guided by an **\"invisible hand\"**: the baker bakes not from kindness but to earn a living, and we get bread. Economists since have studied when markets work well, and when they fail, such as with pollution or monopolies."
+    }
+   ]
+  },
+  {
+   "unit": "economics/gdp-growth",
+   "title": "GDP and growth",
+   "blocks": [
+    {
+     "p": "**Gross domestic product, GDP, measures the value of everything a country produces in a year**. It is the most common measure of an economy's size. But a dollar buys more in some countries than others, so **purchasing power parity (PPP) adjusts for local prices**. And because big countries naturally have big GDPs, **GDP per person shows average living standards** better. GDP misses a lot, such as unpaid work, inequality and environmental damage, but growth in it has lifted billions out of poverty."
+    }
+   ]
+  },
+  {
+   "unit": "economics/money",
+   "title": "Money, inflation and central banks",
+   "blocks": [
+    {
+     "p": "**Inflation is the general rise in prices over time**. A little is normal; too much destroys savings. **Central banks**, such as the US Federal Reserve or the European Central Bank, **raise interest rates to cool inflation**, making borrowing costlier, and cut them to boost a weak economy. When governments simply print money to pay bills, **hyperinflation** can follow: **Weimar Germany in 1923 and Zimbabwe in 2008 saw prices doubling within days**."
+    }
+   ]
+  },
+  {
+   "unit": "economics/trade",
+   "title": "Trade",
+   "blocks": [
+    {
+     "p": "Why trade at all? **David Ricardo showed that both countries gain from trade by specialising** in what they are relatively best at, even if one is better at everything: this is **comparative advantage**. Countries still protect industries with **tariffs, taxes on imports**, which raise prices for consumers. **The World Trade Organization sets global trade rules** and settles disputes, though it has weakened as tariffs have returned."
+    }
+   ]
+  },
+  {
+   "unit": "economics/systems",
+   "title": "Economic systems",
+   "blocks": [
+    {
+     "p": "Under **capitalism, private owners run businesses and markets set prices**. Under **socialism, the means of production are owned collectively**, by the state or by workers. In practice **most countries are mixed economies**, combining markets with public services, regulation and welfare. In the Great Depression, **John Maynard Keynes argued that governments should spend more in recessions** to replace missing demand, an idea that shaped policy for decades."
+    }
+   ]
+  },
+  {
+   "unit": "economics/crises",
+   "title": "Crises",
+   "blocks": [
+    {
+     "p": "Economies boom and bust. **Tulip mania in the Netherlands in 1637 is a famous early bubble**, when single tulip bulbs sold for the price of a house. **The Wall Street Crash of 1929 began the Great Depression**, the worst economic disaster of the 20th century. **In 2008, risky US housing loans triggered a global financial crisis**, and governments rescued banks to stop a collapse. Each crisis changed how economies are regulated."
+    }
+   ]
+  },
+  {
+   "unit": "geopolitics/us-china",
+   "title": "US–China rivalry",
+   "blocks": [
+    {
+     "p": "**The US and China compete in trade, technology and military power**, the defining rivalry of the 2020s. Trade has been a battlefield: **tariffs escalated in 2018 and again in 2025**. Technology is another: **US export controls target advanced chips and AI**, aiming to slow China's progress. Yet the two economies remain deeply linked, which makes the rivalry different from the Cold War."
+    }
+   ]
+  },
+  {
+   "unit": "geopolitics/taiwan",
+   "title": "The Taiwan Strait",
+   "blocks": [
+    {
+     "p": "**China claims Taiwan and has not ruled out using force** to take it, while Taiwan governs itself as a democracy. The US is committed to helping Taiwan defend itself, but is deliberately vague about whether it would fight. What makes Taiwan matter to everyone is technology: **Taiwan's chips, especially from TSMC, make it globally important**, so a war there could stall the world economy."
+    }
+   ]
+  },
+  {
+   "unit": "geopolitics/russia-ukraine",
+   "title": "Russia, Ukraine and Europe",
+   "blocks": [
+    {
+     "p": "**Russia's full-scale invasion of Ukraine since 2022 is Europe's largest war since 1945**. It transformed Europe's security: **Finland and Sweden joined NATO**, European defence spending rose, and **Europe cut its imports of Russian gas sharply**, after decades of dependence. The war's outcome will shape Europe for a generation."
+    }
+   ]
+  },
+  {
+   "unit": "geopolitics/middle-east",
+   "title": "The Middle East",
+   "blocks": [
+    {
+     "p": "The region has changed fast. **War in Gaza followed the 7 October 2023 Hamas attack on Israel, and a ceasefire was agreed in October 2025**. Israel also fought Hezbollah in Lebanon, and **Israel and the US struck Iran's nuclear sites in June 2025**. In Syria, **Bashar al-Assad fell in December 2024**, after 13 years of civil war."
+    }
+   ]
+  },
+  {
+   "unit": "geopolitics/global-south",
+   "title": "The Global South and new blocs",
+   "blocks": [
+    {
+     "p": "Power is spreading beyond the West. **BRICS grew from 5 to 10 members by 2025**, giving emerging economies a louder voice. **India is the most populous country and a fast-growing economy**, courted by all sides. In West Africa, military juntas in **Mali, Burkina Faso and Niger left ECOWAS in 2025**, turning away from France and toward Russia."
+    }
+   ]
+  },
+  {
+   "unit": "geopolitics/climate",
+   "title": "Climate and resources",
+   "blocks": [
+    {
+     "p": "**The 2015 Paris Agreement aims to limit global warming to well below 2°C**, but emissions are still too high to meet it. The energy transition creates new competition: **lithium, cobalt and rare earths are strategic minerals** for batteries and electronics, and China dominates their processing. In the far north, **melting Arctic ice opens shipping routes and competition** for resources."
+    }
+   ]
+  }
+ ]
+}

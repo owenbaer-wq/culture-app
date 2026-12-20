@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useState, useSyncExternalStore, type ReactNode } from 'react'
 import type { Content } from './data/types'
+import type { GameOpts } from './games/scope'
 import { getVersion, subscribe } from './srs/store'
 
 export const ContentCtx = createContext<Content | null>(null)
@@ -29,7 +30,9 @@ export type Route =
   | { name: 'course'; id: string }
   | { name: 'unit'; key: string }
   | { name: 'country'; iso: string }
-  | { name: 'game'; id: string; region?: string; iso?: string }
+  | { name: 'game'; id: string; region?: string; iso?: string; opts?: GameOpts }
+  | { name: 'gamesetup'; id: string }
+  | { name: 'reading'; key: string; then?: boolean }
   | { name: 'settings' }
   | { name: 'install' }
 
@@ -38,6 +41,8 @@ interface Nav {
   setTab: (t: Tab) => void
   stack: Route[]
   push: (r: Route) => void
+  /** swap the top screen for another (no extra back step) */
+  replace: (r: Route) => void
   pop: () => void
 }
 const NavCtx = createContext<Nav | null>(null)
@@ -61,6 +66,9 @@ export function NavProvider({ children }: { children: ReactNode }) {
       return [...s, r]
     })
   }, [])
+  const replace = useCallback((r: Route) => {
+    setStack((s) => [...s.slice(0, -1), r])
+  }, [])
   const pop = useCallback(() => {
     history.back()
   }, [])
@@ -71,5 +79,5 @@ export function NavProvider({ children }: { children: ReactNode }) {
       return s
     })
   }, [])
-  return <NavCtx.Provider value={{ tab, setTab, stack, push, pop }}>{children}</NavCtx.Provider>
+  return <NavCtx.Provider value={{ tab, setTab, stack, push, replace, pop }}>{children}</NavCtx.Provider>
 }

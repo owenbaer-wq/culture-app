@@ -28,7 +28,9 @@
       "theme:art"
      ],
      "source": "https://en.wikipedia.org/wiki/Prehistoric_art",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-prehistoric-ancient-02",
@@ -49,7 +51,9 @@
       "theme:art"
      ],
      "source": "https://en.wikipedia.org/wiki/Prehistoric_art",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nebamun-Detail.JPG",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-prehistoric-ancient-03",
@@ -70,7 +74,9 @@
       "theme:art"
      ],
      "source": "https://en.wikipedia.org/wiki/Prehistoric_art",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg/960px-thumbnail.jpg",
+     "image_credit": "Photo: Paolo Villa, CC BY 4.0"
     },
     {
      "id": "art-history-prehistoric-ancient-04",
@@ -175,7 +181,9 @@
       "era:early-modern"
      ],
      "source": "https://en.wikipedia.org/wiki/Renaissance_art",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Masaccio%2C_trinit%C3%A0.jpg/960px-Masaccio%2C_trinit%C3%A0.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-renaissance-03",
@@ -197,7 +205,9 @@
       "era:early-modern"
      ],
      "source": "https://en.wikipedia.org/wiki/Renaissance_art",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/960px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-renaissance-04",
@@ -219,7 +229,9 @@
       "era:early-modern"
      ],
      "source": "https://en.wikipedia.org/wiki/Renaissance_art",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/960px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-renaissance-05",
@@ -241,7 +253,9 @@
       "era:early-modern"
      ],
      "source": "https://en.wikipedia.org/wiki/Renaissance_art",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/The_Arnolfini_portrait_%281434%29.jpg/960px-The_Arnolfini_portrait_%281434%29.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-renaissance-06",
@@ -353,7 +367,9 @@
       "theme:art"
      ],
      "source": "https://en.wikipedia.org/wiki/Baroque_painting",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg/960px-Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-baroque-02",
@@ -374,7 +390,9 @@
       "theme:art"
      ],
      "source": "https://en.wikipedia.org/wiki/Baroque_painting",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/960px-1665_Girl_with_a_Pearl_Earring.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-baroque-03",
@@ -457,7 +475,9 @@
       "era:modern"
      ],
      "source": "https://en.wikipedia.org/wiki/Impressionism",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/960px-Monet_-_Impression%2C_Sunrise.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-impressionism-02",
@@ -479,7 +499,9 @@
       "era:modern"
      ],
      "source": "https://en.wikipedia.org/wiki/Impressionism",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg/960px-Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-impressionism-03",
@@ -501,7 +523,9 @@
       "era:modern"
      ],
      "source": "https://en.wikipedia.org/wiki/Impressionism",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/VanGogh-starry_night_ballance1.jpg/960px-VanGogh-starry_night_ballance1.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-impressionism-04",
@@ -523,7 +547,9 @@
       "era:modern"
      ],
      "source": "https://en.wikipedia.org/wiki/Impressionism",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg/960px-Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-impressionism-05",
@@ -608,7 +634,9 @@
       "era:modern"
      ],
      "source": "https://en.wikipedia.org/wiki/Modern_art",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg/960px-Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-modern-02",
@@ -652,7 +680,9 @@
       "era:modern"
      ],
      "source": "https://en.wikipedia.org/wiki/Modern_art",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg/960px-Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-modern-04",
@@ -786,7 +816,9 @@
       "theme:art"
      ],
      "source": "https://en.wikipedia.org/wiki/Ukiyo-e",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/960px-Tsunami_by_hokusai_19th_century.jpg",
+     "image_credit": "Public domain, via Wikimedia Commons"
     },
     {
      "id": "art-history-world-02",
@@ -807,7 +839,9 @@
       "theme:art"
      ],
      "source": "https://en.wikipedia.org/wiki/Ukiyo-e",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Isfahan_Royal_Mosque_general_%28retouched%29.jpg/960px-Isfahan_Royal_Mosque_general_%28retouched%29.jpg",
+     "image_credit": "Photo: Patrickringgenberg, CC BY-SA 4.0"
     },
     {
      "id": "art-history-world-03",
@@ -828,7 +862,9 @@
       "theme:art"
      ],
      "source": "https://en.wikipedia.org/wiki/Ukiyo-e",
-     "confidence": "high"
+     "confidence": "high",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Queen_Mother_Pendant_Mask-_Iyoba_MET_DP231460.jpg/960px-Queen_Mother_Pendant_Mask-_Iyoba_MET_DP231460.jpg",
+     "image_credit": "Metropolitan Museum of Art, CC0"
     },
     {
      "id": "art-history-world-04",

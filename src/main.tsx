@@ -8,8 +8,9 @@ import type { Content } from './data/types'
 import { dueItems, getKV, getSettings, initStore, setKV } from './srs/store'
 import Feed from './screens/Feed'
 import { Courses, CourseScreen, UnitPlayer } from './screens/Courses'
+import ReadingScreen from './screens/Reading'
 import Review from './screens/Review'
-import { Games, GameScreen } from './screens/Games'
+import { Games, GameScreen, GameSetup } from './screens/Games'
 import Progress from './screens/Progress'
 import CountryScreen from './screens/Country'
 import Settings, { InstallScreen, InstallSteps } from './screens/Settings'
@@ -39,7 +40,9 @@ function Shell() {
     if (top.name === 'course') screen = <CourseScreen id={top.id} />
     else if (top.name === 'unit') screen = <UnitPlayer unitKey={top.key} />
     else if (top.name === 'country') screen = <CountryScreen iso={top.iso} />
-    else if (top.name === 'game') screen = <GameScreen id={top.id} region={top.region} iso={top.iso} />
+    else if (top.name === 'game') screen = <GameScreen id={top.id} region={top.region} iso={top.iso} opts={top.opts} />
+    else if (top.name === 'gamesetup') screen = <GameSetup id={top.id} />
+    else if (top.name === 'reading') screen = <ReadingScreen unitKey={top.key} then={top.then} />
     else if (top.name === 'settings') screen = <Settings />
     else if (top.name === 'install') screen = <InstallScreen />
   }

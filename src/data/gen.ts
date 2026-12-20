@@ -34,7 +34,7 @@ for (const g of FLAG_LOOKALIKES) for (const c of g) lookalikeMap.set(c, g.filter
 export const flagLookalikes = (iso: string) => lookalikeMap.get(iso) || []
 
 // Countries whose flag is ambiguous or disputed are left out of flag questions.
-const FLAG_EXCLUDE = new Set(['AF'])
+export const FLAG_EXCLUDE = new Set(['AF'])
 
 const regionTag = (c: Country) => 'region:' + (c.region || '').toLowerCase()
 const countryTags = (c: Country) => [`country:${c.iso2}`, regionTag(c)]
@@ -133,11 +133,29 @@ function capitalReverseCard(content: Content, c: Country): Card | null {
   })
 }
 
-function flagCard(content: Content, c: Country): Card | null {
-  if (FLAG_EXCLUDE.has(c.iso2)) return null
+// Flag games can turn look-alike flags off: wrong answers are then random flags from the game's
+// own pool (never a look-alike or a neighbour), so the options don't hint at the region.
+let flagOpts: { similar: boolean; pool: Country[] | null } = { similar: true, pool: null }
+export function setFlagOptions(similar: boolean, pool: Country[] | null = null) {
+  flagOpts = { similar, pool }
+}
+
+function flagDistractors(content: Content, c: Country): string[] {
+  const ok = (x: Country) => !FLAG_EXCLUDE.has(x.iso2) && x !== c
+  if (!flagOpts.similar) {
+    const look = new Set(flagLookalikes(c.iso2))
+    let pool = (flagOpts.pool || []).filter((x) => ok(x) && !look.has(x.iso2))
+    if (pool.length < 3) pool = content.countries.filter((x) => isSovereign(x) && ok(x) && !look.has(x.iso2))
+    return shuffle(pool).slice(0, 3).map((x) => x.name)
+  }
   const look = flagLookalikes(c.iso2).map((i) => content.byIso.get(i)!).filter(Boolean)
-  const ds = pickDistractors(content, c, 3, (x) => (FLAG_EXCLUDE.has(x.iso2) ? undefined : x.name), look)
-  return base(`gen:flag:${c.iso2}`, {
+  return pickDistractors(content, c, 3, (x) => (FLAG_EXCLUDE.has(x.iso2) ? undefined : x.name), look)
+}
+
+function flagCard(content: Content, c: Country, id = `gen:flag:${c.iso2}`): Card | null {
+  if (FLAG_EXCLUDE.has(c.iso2)) return null
+  const ds = flagDistractors(content, c)
+  return base(id, {
     title: 'Flag',
     question: 'Whose flag is this?',
     image: flagUrl(c),
@@ -160,8 +178,7 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 
 function flagPickCard(content: Content, c: Country): Card | null {
   if (FLAG_EXCLUDE.has(c.iso2)) return null
-  const look = flagLookalikes(c.iso2).map((i) => content.byIso.get(i)!).filter(Boolean)
-  const ds = pickDistractors(content, c, 3, (x) => (FLAG_EXCLUDE.has(x.iso2) ? undefined : x.name), look)
+  const ds = flagDistractors(content, c)
   const opts = shuffle([c.name, ...ds])
   return base(`gen:flagpick:${c.iso2}`, {
     title: 'Flag',
@@ -363,6 +380,8 @@ export function buildGenCard(content: Content, id: string): Card | null {
         return c ? capitalReverseCard(content, c) : null
       case 'flag':
         return c ? flagCard(content, c) : null
+      case 'flagmap': // "find this flag on the map": reviewed as a flag question
+        return c ? flagCard(content, c, id) : null
       case 'flagpick':
         return c ? flagPickCard(content, c) : null
       case 'city':

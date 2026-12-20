@@ -1,0 +1,698 @@
+{
+ "schema": "reading-v1",
+ "readings": [
+  {
+   "unit": "countries/AF",
+   "title": "Afghanistan: crossroads and graveyard of empires",
+   "blocks": [
+    {
+     "p": "Afghanistan sits where Central Asia, South Asia and Iran meet, and for thousands of years armies and traders crossed its mountains. **It lay on the Silk Road and was conquered by Alexander the Great and later by Genghis Khan**. Buddhism flourished here for centuries, leaving **the giant Buddhas of Bamiyan, carved into a cliff, which the Taliban destroyed in 2001**. Islam arrived from the 600s. **The great Persian poet Rumi is traditionally said to have been born in Balkh, in today's Afghanistan, in 1207**, though some historians place his birth in Vakhsh, in Tajikistan."
+    },
+    {
+     "p": "Modern Afghanistan took shape in the 1700s. It earned the nickname **\"graveyard of empires\" by resisting Britain in the 1800s, the Soviet Union from 1979 to 1989, and the US-led coalition from 2001 to 2021**. After the Soviets left, civil war brought the Taliban to power in 1996; US-led forces toppled them after the 11 September attacks, but **the Taliban returned to power in 2021 and barred girls from secondary school and university**. **Pashto and Dari are both official**, and **Afghanistan is one of the poorest countries in the world**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Afghanistan"
+   ]
+  },
+  {
+   "unit": "countries/AM",
+   "title": "Armenia: the first Christian nation",
+   "blocks": [
+    {
+     "p": "Armenians are one of the oldest peoples of the Caucasus, and **Armenian is its own branch of the Indo-European family**. In **301 Armenia adopted Christianity, the first country to do so**, and in **405 the monk Mesrop Mashtots created the Armenian alphabet**, still used today. **Mount Ararat, where Noah's Ark is said to have landed, is the national symbol, but it lies in Turkey**, visible from the capital, Yerevan."
+    },
+    {
+     "p": "Over the centuries Armenia was divided among Romans, Persians, Arabs, Ottomans and Russians. **In 1915–1923 the Ottoman Empire killed up to 1.5 million Armenians** in the Armenian Genocide, and survivors scattered across the world, which is why **more Armenians live abroad than in Armenia**. Armenia was a Soviet republic until 1991. It fought Azerbaijan over the Armenian-populated region of Nagorno-Karabakh, but **lost Nagorno-Karabakh to Azerbaijan in 2023**, and its Armenian population fled. **A US-brokered peace framework was signed in 2025**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Armenia"
+   ]
+  },
+  {
+   "unit": "countries/AZ",
+   "title": "Azerbaijan: the land of fire",
+   "blocks": [
+    {
+     "p": "**Burning natural gas vents gave Azerbaijan the name \"Land of Fire\"**, and the old Zoroastrian fire temples near Baku honoured them. The region was ruled by Persians, Arabs, Turks and, from the early 1800s, Russia. **Baku had one of the world's first oil booms** in the late 1800s, when it produced around half of the world's oil."
+    },
+    {
+     "p": "**Azerbaijan became independent in 1991**. **Azerbaijani is a Turkic language**, close to Turkish, and most people are Shia Muslims. A war with Armenia in the early 1990s left Nagorno-Karabakh under Armenian control, but **Azerbaijan retook Nagorno-Karabakh in 2023**. The country **borders the Caspian Sea, the world's largest lake**, and oil and gas still dominate its economy. Its classical **mugham music is UNESCO-listed**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Azerbaijan"
+   ]
+  },
+  {
+   "unit": "countries/BH",
+   "title": "Bahrain: the ancient island of Dilmun",
+   "blocks": [
+    {
+     "p": "**Bahrain is made up of about 50 islands** in the Persian Gulf, and in ancient times it was **the centre of Dilmun**, a trading civilisation that linked Mesopotamia with the Indus Valley. Later it became a centre of pearl diving. Bahrain was a British protectorate until independence in 1971. **Arabic is official**. Bahrain was the first Gulf state to strike oil, in 1932, but its reserves are small, so **banking as well as oil** became important. **The US Navy's Fifth Fleet is based in Bahrain**, and the country **hosts a Formula 1 Grand Prix**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bahrain"
+   ]
+  },
+  {
+   "unit": "countries/BD",
+   "title": "Bangladesh: Bengal's river delta",
+   "blocks": [
+    {
+     "p": "Bangladesh is the eastern part of Bengal, a fertile delta where the Ganges and Brahmaputra meet the sea. **Bengal was rich under the Mughals**, famous for its fine muslin cloth. Britain took it over from the 1750s. When British India was partitioned in 1947, eastern Bengal became East Pakistan, governed from far-off West Pakistan."
+    },
+    {
+     "p": "Language sparked the struggle: **the Bengali Language Movement of 1952, when students were shot defending Bengali, is remembered worldwide on International Mother Language Day**. After a brutal war, **Bangladesh won independence from Pakistan in 1971**. **Its national anthem was written by the poet Rabindranath Tagore**."
+    },
+    {
+     "p": "Bangladesh is one of the most densely populated countries, and **floods and cyclones are a constant challenge**. **It is the world's second-largest clothing exporter**. **In 2024 mass protests led by students ousted the prime minister**. In the south lies **the Sundarbans, the world's largest mangrove forest**, home to Bengal tigers."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bangladesh"
+   ]
+  },
+  {
+   "unit": "countries/BT",
+   "title": "Bhutan: the land of the thunder dragon",
+   "blocks": [
+    {
+     "p": "**Bhutan was unified in the 1600s** by a Tibetan lama, Ngawang Namgyal, and **was never colonised**. It stayed closed to the outside world for centuries; television arrived only in 1999. Since 1907 it has been ruled by the Wangchuck kings, and it became a constitutional monarchy in 2008. **Dzongkha is the national language**. Instead of only measuring economic growth, **Bhutan measures Gross National Happiness**. **India is its closest partner**, and **hydropower sold to India is its biggest export**. With forests covering most of the land, **Bhutan absorbs more carbon than it emits**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bhutan"
+   ]
+  },
+  {
+   "unit": "countries/BN",
+   "title": "Brunei: a sultan on Borneo",
+   "blocks": [
+    {
+     "p": "**The Sultanate of Brunei once ruled much of Borneo** and parts of the Philippines in the 1500s, but it shrank as Europeans and local rivals took territory, becoming a British protectorate in 1888. **Oil and gas**, found in 1929, **made Brunei rich**. It became independent in 1984. **Malay is official**. **Sultan Hassanal Bolkiah has ruled since 1967**, one of the world's longest-reigning monarchs, and **there is no personal income tax**. Many people still live in **Kampong Ayer, a huge village built on stilts over the water**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brunei"
+   ]
+  },
+  {
+   "unit": "countries/KH",
+   "title": "Cambodia: Angkor and the killing fields",
+   "blocks": [
+    {
+     "p": "**The Khmer Empire built Angkor Wat in the 1100s**, the largest religious monument in the world, as the centre of a vast city. **Cambodia's flag shows Angkor Wat**. The empire declined after the 1400s, and France made Cambodia a protectorate in 1863. It became independent in 1953."
+    },
+    {
+     "p": "The Vietnam War spilled over the border, and in 1975 **the Khmer Rouge** took power. Under Pol Pot they emptied the cities and **killed about 1.7 million people in 1975–1979**, roughly a fifth of the population. Vietnam invaded and drove them out. Since the 1990s Cambodia has been rebuilt; **garments are the main export**, and **Cambodia is close to China**. **Khmer is official**, and **Apsara dance**, inspired by Angkor's carvings, is a classical tradition."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cambodia"
+   ]
+  },
+  {
+   "unit": "countries/CN",
+   "title": "China: the oldest continuous civilisation",
+   "blocks": [
+    {
+     "p": "**Chinese civilisation stretches back over 3,500 years**. **Qin Shi Huang unified China in 221 BC and began the Great Wall**, and dynasties such as the Han, Tang, Song, Ming and Qing followed for two thousand years. **China gave the world paper, printing, gunpowder and the compass**. **Mandarin is the most spoken native language in the world**, and **Chinese characters are shared across dialects** that are otherwise hard to understand."
+    },
+    {
+     "p": "**From the Opium Wars (1839–1842) to 1949, China suffered foreign invasions and civil war**, the \"century of humiliation\". The last emperor fell in 1912. **In 1949 Mao Zedong founded the People's Republic**, and his campaigns, including the Great Leap Forward famine, killed tens of millions. **Deng Xiaoping's reforms from 1978 opened the economy**."
+    },
+    {
+     "p": "Today **China is the second-largest economy and the world's biggest exporter and manufacturer**. **It claims Taiwan and most of the South China Sea, and competes with the US** for global influence. **China spans five geographic time zones but uses only one, Beijing time**. **Chinese New Year is the world's biggest annual migration**, as hundreds of millions travel home, and regional cuisines such as **Sichuan and Cantonese** are loved worldwide."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/China"
+   ]
+  },
+  {
+   "unit": "countries/GE",
+   "title": "Georgia: wine, Golden Fleece and the Caucasus",
+   "blocks": [
+    {
+     "p": "**Ancient Colchis, in western Georgia, was the land of the Golden Fleece in Greek myth**, sought by Jason and the Argonauts. **Georgia may be the birthplace of wine, about 8,000 years ago**, and Georgians still ferment wine in clay jars buried in the ground. Georgia became Christian in the 300s, and **Georgian has its own unique alphabet**."
+    },
+    {
+     "p": "**Queen Tamar ruled a golden age in the 1100s**, before Mongol, Persian and Ottoman invasions. Russia annexed Georgia in the 1800s, and it became part of the USSR; **Joseph Stalin was born in Gori, Georgia**. Georgia became independent in 1991. After a short war in 2008, **Russia has occupied the breakaway regions of Abkhazia and South Ossetia**. **Wine and tourism are growing** parts of the economy."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgia_(country)"
+   ]
+  },
+  {
+   "unit": "countries/HK",
+   "title": "Hong Kong: one country, two systems",
+   "blocks": [
+    {
+     "p": "**Britain took Hong Kong Island in 1842 after the First Opium War**, later adding Kowloon and the New Territories, leased for 99 years. Hong Kong grew into a great trading port and, after 1949, a refuge for people fleeing mainland China. **It returned to China in 1997 under \"one country, two systems\"**, promising it its own laws and freedoms for 50 years. **After mass protests in 2019, China imposed a national security law in 2020**, curbing those freedoms. **Chinese and English are official**, and Cantonese is the everyday language. **Hong Kong is a major financial centre** and **has more skyscrapers than any other city**. **Cantonese cinema, dim sum and Bruce Lee** made its culture famous."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hong_Kong"
+   ]
+  },
+  {
+   "unit": "countries/IN",
+   "title": "India: the subcontinent",
+   "blocks": [
+    {
+     "p": "**The Indus Valley civilisation had planned cities with drains around 2500 BC**. Later, Hinduism, Buddhism and Jainism all emerged in India. **The Maurya, Gupta and Mughal empires ruled much of India**, and **the Maurya emperor Ashoka spread Buddhism** across Asia in the 200s BC. The Mughals, Muslim rulers from the 1500s, built the Taj Mahal."
+    },
+    {
+     "p": "The British East India Company took control from the 1750s, and **Britain ruled India until 1947**. **Gandhi led a nonviolent independence movement**, and independence came with **Partition, which created Pakistan**, amid violence that killed hundreds of thousands. **India and Pakistan still dispute Kashmir**."
+    },
+    {
+     "p": "India is the world's largest democracy, and **it became the world's most populous country in 2023**. **Hindi and English are official at national level, and 22 languages are recognised**. **It is one of the fastest-growing big economies and a tech hub**. **Bollywood is the world's biggest film industry by output**, and **cricket is a national passion**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/India"
+   ]
+  },
+  {
+   "unit": "countries/ID",
+   "title": "Indonesia: the archipelago nation",
+   "blocks": [
+    {
+     "p": "**Indonesia has over 17,000 islands**, and it is **the largest Muslim-majority country**. Hindu and Buddhist kingdoms flourished first; **the Majapahit Empire ruled much of the archipelago in the 1300s**. Islam spread through trade from the 1200s onward."
+    },
+    {
+     "p": "**Dutch traders arrived around 1600** for spices and **held parts of the islands for about 350 years**, though much of today's Indonesia only came under Dutch control in the 1800s and early 1900s. Japan occupied the islands in World War II. **Indonesia declared independence in 1945, recognised by the Netherlands in 1949**. Sukarno, then Suharto's long military-backed rule (1967–1998), followed before democracy."
+    },
+    {
+     "p": "**Bahasa Indonesia unites over 700 languages**. **Indonesia is Southeast Asia's largest economy**, a G20 member, and **it joined BRICS in 2025**. **Batik cloth and gamelan music** are famous parts of its culture."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indonesia"
+   ]
+  },
+  {
+   "unit": "countries/IR",
+   "title": "Iran: the Persian heartland",
+   "blocks": [
+    {
+     "p": "**Cyrus the Great founded the Achaemenid Persian Empire in 550 BC**, the largest the world had yet seen, with **Persepolis as its ceremonial capital**. Persian empires rose again under the Parthians and Sasanians until the Arab conquest in the 600s brought Islam. Iran kept its language, though: **Persian (Farsi) is official**, and **poets like Ferdowsi, Rumi and Hafez are beloved**. In the 1500s the Safavids made Shia Islam the state religion."
+    },
+    {
+     "p": "**The 1979 Islamic Revolution overthrew the Shah and created an Islamic Republic** ruled by clerics. **Iran has huge oil and gas reserves but faces heavy sanctions**, largely over its nuclear programme. **It is at odds with the US, Israel and Saudi Arabia**, and **in June 2025 Israel and the US struck its nuclear sites**. **Persian carpets** are world famous, and **Nowruz, Persian New Year, is celebrated at the spring equinox** by many peoples."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iran"
+   ]
+  },
+  {
+   "unit": "countries/IQ",
+   "title": "Iraq: Mesopotamia",
+   "blocks": [
+    {
+     "p": "**Mesopotamia means \"between the rivers\", the Tigris and Euphrates**. Here **Sumer invented writing around 3200 BC**, and **Babylon's King Hammurabi wrote one of the first law codes**. Assyrians and Babylonians built great empires. After the Arab conquest, **Baghdad became the Abbasid capital and a world centre of learning**, until the Mongols sacked it in 1258."
+    },
+    {
+     "p": "Iraq was Ottoman, then British, and became independent in 1932. **Saddam Hussein ruled until the 2003 US-led invasion**, after wars with Iran and Kuwait. Sectarian war followed, and **ISIS held parts of Iraq until 2017**. **Arabic and Kurdish are both official**, and **the Kurdistan Region in the north is autonomous**. **Oil provides almost all government revenue**. A national favourite dish is **masgouf, grilled carp**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iraq"
+   ]
+  },
+  {
+   "unit": "countries/IL",
+   "title": "Israel: an ancient land, a modern state",
+   "blocks": [
+    {
+     "p": "**The kingdoms of Israel and Judah existed around 1000 BC**, and Jerusalem has been holy to Jews for three thousand years. After Roman conquest, most Jews lived in exile for centuries. Zionism, the movement for a Jewish homeland, grew in the late 1800s. **Hebrew was revived as a spoken language in the 1800s–1900s**."
+    },
+    {
+     "p": "**Israel was founded in 1948, after the Holocaust, and wars with Arab neighbours followed**. **The Israeli–Palestinian conflict continues**, and **war in Gaza began after the 7 October 2023 Hamas attack** on Israel. **High-tech is the biggest sector**, and Israel is known as the **\"start-up nation\"**. **The Dead Sea shore is the lowest point on land**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Israel"
+   ]
+  },
+  {
+   "unit": "countries/JP",
+   "title": "Japan: emperors, shoguns and anime",
+   "blocks": [
+    {
+     "p": "**Japan's imperial line is the world's oldest continuous monarchy**. Real power, though, often lay with military rulers: **shoguns ruled from 1192 to 1868**. Under the Tokugawa shoguns, **Japan closed itself off for about 200 years**, until US warships forced it open in 1853. **The Meiji Restoration of 1868 modernised Japan** at astonishing speed."
+    },
+    {
+     "p": "**Japan's empire expanded** across East Asia and the Pacific **until its defeat in 1945, after atomic bombs on Hiroshima and Nagasaki**. It rebuilt as a democracy and **became a top economy with companies like Toyota, Sony and Nintendo**, and **it has a security treaty with the US**."
+    },
+    {
+     "p": "**Japanese uses three scripts: kanji, hiragana and katakana**. **Anime, manga, sushi and video games are global exports**, and **Japan has about one vending machine for every 30 people**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japan"
+   ]
+  },
+  {
+   "unit": "countries/JO",
+   "title": "Jordan: Petra and the Hashemites",
+   "blocks": [
+    {
+     "p": "**The Nabataeans carved the city of Petra into rose-red rock** around 2,000 years ago, controlling desert trade routes. Romans, Byzantines, Arabs and Ottomans followed. After the First World War Britain created Transjordan, and **the Hashemite kingdom became independent in 1946**. **Arabic is official**. Jordan has little oil, so **it relies on aid and tourism**. **It hosts many Palestinian and Syrian refugees**; about half its people are of Palestinian origin. **Mansaf, lamb with rice and yogurt sauce, is the national dish**, and **the desert of Wadi Rum has been used to film Mars scenes** in movies."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jordan"
+   ]
+  },
+  {
+   "unit": "countries/KZ",
+   "title": "Kazakhstan: the great steppe",
+   "blocks": [
+    {
+     "p": "For thousands of years nomads roamed the Kazakh steppe with horses and herds. **Kazakh nomads formed the Kazakh Khanate in 1465**. Russia absorbed the region in the 1700s and 1800s. **Soviet collectivisation caused a famine in the 1930s** that killed over a third of Kazakhs. The Soviets also tested nuclear weapons here, and **the Baikonur Cosmodrome launched Yuri Gagarin, the first person in space, in 1961**."
+    },
+    {
+     "p": "Independent since 1991, **Kazakhstan is the world's largest landlocked country**. **Kazakh is the state language and Russian is widely used**, and **Kazakh is switching to the Latin alphabet**. **It is the world's top uranium producer** and has big oil reserves, and **it balances relations with both Russia and China**. In the mountains, **Kazakh eagle hunters still train golden eagles**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kazakhstan"
+   ]
+  },
+  {
+   "unit": "countries/KW",
+   "title": "Kuwait: pearls, oil and invasion",
+   "blocks": [
+    {
+     "p": "**Kuwait was a trading and pearling port** founded in the 1700s by families from central Arabia, with the Al Sabah family as rulers. It became a British protectorate in 1899 and independent in 1961. Oil, found in 1938, made it very rich: **Kuwait has vast oil reserves**, and **the Kuwaiti dinar is the world's highest-valued currency unit**. **In 1990 Iraq invaded Kuwait**, and **a US-led coalition liberated it in 1991** in **the Gulf War, which was fought to free Kuwait**. Retreating Iraqi troops set hundreds of oil wells on fire. **Arabic is official**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kuwait"
+   ]
+  },
+  {
+   "unit": "countries/KG",
+   "title": "Kyrgyzstan: mountains and the epic of Manas",
+   "blocks": [
+    {
+     "p": "**Kyrgyz nomads lived in yurts**, moving their herds between high mountain pastures; the yurt's roof ring appears on the national flag. Their oral tradition includes **the Epic of Manas, one of the longest poems in the world**. Russia took the region in the 1800s, and it became a Soviet republic. Independent since 1991, Kyrgyzstan has had a turbulent politics: **protests toppled governments in 2005, 2010 and 2020**. **Kyrgyz and Russian are both official**. **The Kumtor gold mine is important** to the economy, and **Issyk-Kul is a huge mountain lake that never freezes**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kyrgyzstan"
+   ]
+  },
+  {
+   "unit": "countries/LA",
+   "title": "Laos: the land of a million elephants",
+   "blocks": [
+    {
+     "p": "**The Lan Xang kingdom, the \"Land of a Million Elephants\", was founded in the 1300s**. Later Siam (Thailand) dominated, and France made Laos part of French Indochina. During the Vietnam War, **the US dropped huge numbers of bombs on Laos**, making it **the most bombed country per person in history**; unexploded bombs still kill people. **Laos has been a communist one-party state** since 1975. **Lao is official**, **sticky rice is the staple food**, and **Laos aims to be the \"battery of Southeast Asia\" with hydropower** dams on the Mekong. **Thousands of ancient stone jars cover the Plain of Jars**, a mystery still being studied."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Laos"
+   ]
+  },
+  {
+   "unit": "countries/LB",
+   "title": "Lebanon: Phoenicians and cedars",
+   "blocks": [
+    {
+     "p": "**The Phoenicians, based in cities like Tyre, Sidon and Byblos in today's Lebanon, created an early alphabet** that became the ancestor of Greek and Latin letters. Their ships traded across the Mediterranean, using timber from Lebanon's famous cedars; **the cedar is on the flag**. Lebanon later passed through Roman, Arab, Crusader and Ottoman hands and was ruled by France after the First World War, becoming independent in 1943."
+    },
+    {
+     "p": "Its mix of Christian and Muslim communities shared power, but **the 1975–1990 civil war killed about 150,000 people**. **Hezbollah is a powerful Shia militia and political party**. **A severe financial crisis began in 2019**, and the 2020 Beirut port explosion devastated the capital. **Arabic is official, and French and English are common**. Lebanese food is loved worldwide: **hummus, tabbouleh and mezze**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lebanon"
+   ]
+  },
+  {
+   "unit": "countries/MO",
+   "title": "Macau: Portugal's corner of China",
+   "blocks": [
+    {
+     "p": "**Portugal established Macau in 1557** as a trading post, the first European settlement in East Asia, and **it returned to China in 1999**, the last European colony in Asia. **It is a Special Administrative Region of China**, and **Chinese and Portuguese are both official**. **Macanese cuisine mixes Portuguese and Chinese flavours**. Today **Macau is the world's biggest gambling centre**, earning more than Las Vegas, and **it is one of the most densely populated places on Earth**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Macau"
+   ]
+  },
+  {
+   "unit": "countries/MY",
+   "title": "Malaysia: the Malacca Strait",
+   "blocks": [
+    {
+     "p": "**The Sultanate of Malacca was a major trading port in the 1400s**, controlling the vital strait between the Indian Ocean and the South China Sea. The Portuguese took Malacca in 1511, then the Dutch, then the British, who brought Chinese and Indian workers to the tin mines and rubber plantations. **Malaya became independent from Britain in 1957, and Malaysia formed in 1963** with Sabah, Sarawak and, briefly, Singapore."
+    },
+    {
+     "p": "**Malay is official, and Chinese and Tamil are widely spoken**. **Malaysia is a major palm oil and computer chip exporter** and **a founding member of ASEAN**. **The Petronas Towers in Kuala Lumpur were the world's tallest buildings from 1998 to 2004**. The national dish is **nasi lemak, rice cooked in coconut milk**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malaysia"
+   ]
+  },
+  {
+   "unit": "countries/MV",
+   "title": "Maldives: the lowest country",
+   "blocks": [
+    {
+     "p": "The Maldives is a chain of about 1,200 coral islands in the Indian Ocean. **It was a sultanate for centuries, converting to Islam in 1153**. It became a British protectorate and then independent in 1965. **Dhivehi is official**. **Tourism dominates the economy**, with **luxury resorts on private islands**. But **the Maldives is the world's lowest country, averaging about 1.5 m above sea level**, so **rising seas threaten its existence**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maldives"
+   ]
+  },
+  {
+   "unit": "countries/MN",
+   "title": "Mongolia: Genghis Khan's homeland",
+   "blocks": [
+    {
+     "p": "**In 1206 Genghis Khan united the Mongol tribes and founded the Mongol Empire, the largest land empire in history**, which stretched from Korea to Hungary. After the empire broke up, Mongolia came under Chinese Qing rule. It broke free in 1911, and **it was a Soviet-aligned communist state until 1990**, when it became a democracy."
+    },
+    {
+     "p": "**Mongolian is written in Cyrillic, but the old vertical script is being revived**. **Mining of copper and coal dominates** the economy. **Mongolia lies between Russia and China** and is **the least densely populated sovereign country**; many people still herd animals and live in gers (yurts). **The Naadam festival features wrestling, horse racing and archery**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mongolia"
+   ]
+  },
+  {
+   "unit": "countries/MM",
+   "title": "Myanmar: Burma's long struggle",
+   "blocks": [
+    {
+     "p": "**The city of Bagan has over 2,000 Buddhist temples**, built mostly between the 1000s and 1200s by the first Burmese empire. Later kingdoms fought Siam and China. **Britain conquered Burma in the 1800s and ruled until 1948**."
+    },
+    {
+     "p": "**The military has ruled for most years since 1962**. **Aung San Suu Kyi**, daughter of the independence hero, led the democracy movement and **won the Nobel Peace Prize in 1991**. A partial opening came in the 2010s, but **in 2017 a military crackdown on the Rohingya Muslim minority drove over 700,000 to Bangladesh**, and **a 2021 coup** brought back full military rule and civil war. **Burmese is official**. **Jade and gas are key exports**, and many people wear **thanaka, a yellow paste made from bark, on their faces**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Myanmar"
+   ]
+  },
+  {
+   "unit": "countries/NP",
+   "title": "Nepal: between the giants",
+   "blocks": [
+    {
+     "p": "**Lumbini, the birthplace of the Buddha, is in Nepal**. For centuries the Kathmandu Valley was ruled by Newar kings who built its temples. **Nepal was unified in 1768 by the Gorkha king Prithvi Narayan Shah and was never colonised**, though it fought Britain. Gurkha soldiers still serve in the British and Indian armies."
+    },
+    {
+     "p": "After a Maoist insurgency, **Nepal abolished its monarchy in 2008**. **In 2025 youth-led \"Gen Z\" protests toppled the government**. **Nepali is official**. **Trekking tourism and money from workers abroad are key** to the economy. **Nepal lies between India and China**, includes Mount Everest, and **its flag is the only non-rectangular national flag**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nepal"
+   ]
+  },
+  {
+   "unit": "countries/KP",
+   "title": "North Korea: the hermit kingdom",
+   "blocks": [
+    {
+     "p": "After Japan's rule ended in 1945, Korea was split between Soviet and US zones. **Kim Il Sung founded North Korea in 1948**, and in 1950 he invaded the South, starting the Korean War, which ended in a ceasefire in 1953. Since then **three generations of Kims have ruled**: Kim Il Sung, Kim Jong Il and Kim Jong Un. **A famine in the 1990s killed hundreds of thousands**. **North Korea has tested nuclear weapons since 2006** and **is under heavy sanctions**. **Korean is the official language**, and the regime stages **mass games, gymnastics displays involving thousands of performers**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/North_Korea"
+   ]
+  },
+  {
+   "unit": "countries/OM",
+   "title": "Oman: a seafaring sultanate",
+   "blocks": [
+    {
+     "p": "Oman's sailors traded across the Indian Ocean for thousands of years, and **frankincense trees grow in its southern Dhofar region**, the source of a precious ancient trade. Omanis expelled the Portuguese in 1650 and built **a seafaring empire that ruled Zanzibar and parts of East Africa**. **Oman is the only country where most Muslims follow Ibadi Islam**. **Arabic is official**, and **oil and gas dominate** the economy. Under Sultan Qaboos (1970–2020) Oman modernised and became known as **a neutral mediator between rivals**, such as Iran and the US."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oman"
+   ]
+  },
+  {
+   "unit": "countries/PK",
+   "title": "Pakistan: land of the Indus",
+   "blocks": [
+    {
+     "p": "**Mohenjo-daro, one of the great Indus Valley cities, is in Pakistan**, and the region later was home to the Buddhist kingdom of Gandhara. Islam arrived in the 700s, and the Mughals ruled from Lahore and Delhi. Under British rule, Muslim leaders led by Muhammad Ali Jinnah sought a separate state, and **Pakistan was created in 1947 as a home for South Asian Muslims**. **East Pakistan broke away to become Bangladesh in 1971**."
+    },
+    {
+     "p": "**Urdu and English are official, but Punjabi is the most spoken language**. **Textiles and cotton are the main exports**. **Pakistan disputes Kashmir with India**, and both are nuclear powers, while **it is a close ally of China**. **K2, the world's second-highest mountain, is in Pakistan**. Musically, **Nusrat Fateh Ali Khan made Sufi qawwali famous worldwide**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pakistan"
+   ]
+  },
+  {
+   "unit": "countries/PS",
+   "title": "Palestine: a land of many peoples",
+   "blocks": [
+    {
+     "p": "**The land has been home to many peoples, including Canaanites and Philistines**, from whom the name Palestine comes. **Jericho is one of the oldest inhabited cities in the world**. Romans, Byzantines, Arabs, Crusaders and Ottomans ruled it, and after the First World War, Britain."
+    },
+    {
+     "p": "When Israel was founded in 1948, **hundreds of thousands of Palestinians fled or were expelled, an event Palestinians call the Nakba**, \"catastrophe\". **In 1967 Israel occupied the West Bank and Gaza**. **The economy is limited by occupation and conflict**, and the war that began in 2023 devastated Gaza. **Most UN members recognise Palestine, and several Western countries did so in 2024–2025**. **Arabic is official**, and **Palestinian embroidery, tatreez, is UNESCO-listed**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/State_of_Palestine"
+   ]
+  },
+  {
+   "unit": "countries/PH",
+   "title": "Philippines: an Asian nation shaped by Spain and the US",
+   "blocks": [
+    {
+     "p": "**Spain ruled the Philippines for over 300 years**, from 1565, **naming it after King Philip II**. That is why **the Philippines is one of two mainly Catholic countries in Asia** (with Timor-Leste). Filipinos revolted in 1896, but **the US took over in 1898 and ruled until 1946**, with Japanese occupation during World War II."
+    },
+    {
+     "p": "**Filipino and English are both official**. **Money sent home by millions of overseas workers is vital** to the economy. **The Philippines disputes territory in the South China Sea with China**. Filipinos love **karaoke**, and **adobo, meat stewed in vinegar and soy, is the national dish**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Philippines"
+   ]
+  },
+  {
+   "unit": "countries/QA",
+   "title": "Qatar: from pearls to gas",
+   "blocks": [
+    {
+     "p": "**Qatar's economy was based on pearl diving until oil** was found in 1939. It was a British protectorate until 1971. Then gas changed everything: **Qatar has huge gas reserves and is among the richest countries per person**. **Arabic is official**. Qatar built influence through **hosting talks between rivals** and through **Al Jazeera**, the TV network it founded. **Its neighbours, led by Saudi Arabia, blockaded it from 2017 to 2021**. **Qatar hosted the 2022 FIFA World Cup**, the first in the Middle East."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Qatar"
+   ]
+  },
+  {
+   "unit": "countries/SA",
+   "title": "Saudi Arabia: the birthplace of Islam",
+   "blocks": [
+    {
+     "p": "**The Prophet Muhammad was born in Mecca around 570**, and Islam spread from Arabia across the world. **Every year millions perform the Hajj pilgrimage in Mecca**. In the 1700s the Al Saud family allied with the preacher Muhammad ibn Abd al-Wahhab, and after decades of conquests **Ibn Saud founded the Kingdom of Saudi Arabia in 1932**. Oil was found in 1938, and **Saudi Arabia became a leading oil exporter**. **Arabic is official**. **It leads the Sunni Gulf states in a rivalry with Iran**. Much of it is desert: **Saudi Arabia has no permanent rivers**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saudi_Arabia"
+   ]
+  },
+  {
+   "unit": "countries/SG",
+   "title": "Singapore: from swamp to city-state",
+   "blocks": [
+    {
+     "p": "**Stamford Raffles founded a British trading port at Singapore in 1819**, and it grew into a major hub of the empire. Japan occupied it in World War II. Singapore joined Malaysia in 1963, but **it left Malaysia in 1965**, becoming an independent city-state with no natural resources. **Lee Kuan Yew led Singapore's rise** as prime minister for 31 years, and **it became one of the richest countries per person**. **English, Malay, Mandarin and Tamil are all official**. **Singapore's hawker culture, its street-food centres, is UNESCO-listed**, and it is famously strict: **selling chewing gum has been banned since 1992**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Singapore"
+   ]
+  },
+  {
+   "unit": "countries/KR",
+   "title": "South Korea: miracle on the Han",
+   "blocks": [
+    {
+     "p": "Korea was united by the Silla kingdom in the 600s, and **the Joseon dynasty ruled from 1392 to 1897**. **In 1443 King Sejong created Hangul, one of the most scientific alphabets** ever designed. **Japan ruled Korea from 1910 to 1945**, and after liberation the peninsula was split. **The Korean War (1950–1953)** left it divided."
+    },
+    {
+     "p": "South Korea was one of the world's poorest countries, but it industrialised at astonishing speed, the **\"Miracle on the Han\"**, becoming **a top economy with Samsung and Hyundai**, and a democracy from 1987. **About 28,500 US troops are stationed in South Korea**. **K-pop, K-dramas and kimchi are global**, with **BTS and \"Squid Game\"** becoming worldwide hits. **Until 2023, Koreans counted age differently, being one year old at birth**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_Korea"
+   ]
+  },
+  {
+   "unit": "countries/LK",
+   "title": "Sri Lanka: the teardrop island",
+   "blocks": [
+    {
+     "p": "**Anuradhapura was the capital of a great Buddhist kingdom** for over a thousand years, from the 300s BC. **Portugal, the Netherlands and Britain ruled the island, called Ceylon**, in turn. **Independence came in 1948**, and **in 1960 Sirimavo Bandaranaike became the world's first female prime minister**. **Sinhala and Tamil are both official**. Tensions between the Sinhalese majority and the Tamil minority led to **a civil war with the Tamil Tigers from 1983 to 2009**. **Tea, garments and tourism are key**; **Ceylon tea is famous**. **An economic collapse in 2022 caused mass protests** that ousted the president."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sri_Lanka"
+   ]
+  },
+  {
+   "unit": "countries/SY",
+   "title": "Syria: ancient cities and a long war",
+   "blocks": [
+    {
+     "p": "**Damascus and Aleppo are among the oldest continuously inhabited cities in the world**. Syria was part of many empires, and Damascus was the capital of the Umayyad caliphate in the 600s and 700s. **Damascus became famous for its steel and silk**. The desert city of **Palmyra** flourished in Roman times; its ruins **were damaged by ISIS** in 2015."
+    },
+    {
+     "p": "Ottoman rule ended in 1918, France ruled until 1946, and **the Assad family ruled from 1971 until Bashar al-Assad was overthrown in December 2024**. **The civil war since 2011 devastated the economy**, and **over half the population was displaced**. **Arabic is official**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Syria"
+   ]
+  },
+  {
+   "unit": "countries/TW",
+   "title": "Taiwan: an island democracy",
+   "blocks": [
+    {
+     "p": "**Taiwan's Indigenous peoples are Austronesian, and their ancestors may have spread across the Pacific from here**. **The Dutch ruled parts of the island in the 1600s, then Qing China, then Japan from 1895 to 1945**. **After losing China's civil war, the Nationalists retreated to Taiwan in 1949**, keeping the name Republic of China. **Martial law ended in 1987, and Taiwan became a democracy**. **Mandarin is official, and Taiwanese Hokkien is widely spoken**. **TSMC makes most of the world's most advanced chips**. **Only about a dozen countries officially recognise Taiwan, though many have unofficial ties**. **It was the first in Asia to legalise same-sex marriage, in 2019**, and **bubble tea was invented here in the 1980s**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taiwan"
+   ]
+  },
+  {
+   "unit": "countries/TJ",
+   "title": "Tajikistan: Persian in the Pamirs",
+   "blocks": [
+    {
+     "p": "**Tajiks speak a form of Persian**, unlike their Turkic-speaking neighbours, and the region was part of Persian empires and of the Silk Road. Russia took it in the 1800s, and it became a Soviet republic. After independence, **a civil war (1992–1997) killed tens of thousands**. **Tajik is a variant of Persian written in Cyrillic**. **Money sent home from workers in Russia is a large share of GDP**, one of the highest in the world. **Tajikistan borders Afghanistan**, and **about 93% of the country is mountains**, including the Pamirs."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tajikistan"
+   ]
+  },
+  {
+   "unit": "countries/TH",
+   "title": "Thailand: the land never colonised",
+   "blocks": [
+    {
+     "p": "Thai kingdoms grew from the 1200s: first **Sukhothai, then Ayutthaya, a great trading capital** until Burma destroyed it in 1767. The Chakri dynasty then founded Bangkok, and **Bangkok's full ceremonial name is one of the longest place names in the world**. By skilful diplomacy and giving up some territory, **Thailand was the only Southeast Asian country never colonised**. It became a constitutional monarchy in 1932, but **it has had more than a dozen coups since then**."
+    },
+    {
+     "p": "**Thai has its own script and five tones**. **Tourism and car manufacturing** power the economy, and **pad thai, tom yum and Buddhist temples** are famous."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thailand"
+   ]
+  },
+  {
+   "unit": "countries/TL",
+   "title": "Timor-Leste: Asia's youngest nation",
+   "blocks": [
+    {
+     "p": "**Portugal ruled East Timor for over 400 years**. When Portugal left in 1975, **Indonesia invaded and occupied it**, and up to a fifth of the population died. After a UN-run referendum in 1999, **it became independent in 2002**. **Tetum and Portuguese are both official**, and **it is one of two mainly Catholic countries in Asia**. **Oil and gas fund the state**. **Timor-Leste joined ASEAN in 2025**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/East_Timor"
+   ]
+  },
+  {
+   "unit": "countries/TM",
+   "title": "Turkmenistan: deserts and the door to hell",
+   "blocks": [
+    {
+     "p": "**Merv, on the Silk Road, was once one of the world's largest cities** before the Mongols destroyed it in 1221. Turkmen nomads were conquered by Russia in the 1880s. After independence in 1991, President Saparmurat Niyazov, \"Turkmenbashi\", built a bizarre personality cult and **even renamed months after himself and his family**. **Turkmenistan is one of the most closed countries in the world**. **Turkmen is official**. **It has huge gas reserves**, and **the Darvaza gas crater, the \"Door to Hell\", has burned since 1971**. **Akhal-Teke horses are a national symbol**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turkmenistan"
+   ]
+  },
+  {
+   "unit": "countries/TR",
+   "title": "Türkiye: between two continents",
+   "blocks": [
+    {
+     "p": "**Anatolia hosted Göbekli Tepe, a temple site about 11,600 years old**, as well as **the Hittites and Troy**. Greeks, Persians, Romans and the Byzantine Empire followed, with Constantinople as its capital. Turkic peoples arrived from Central Asia in the 1000s, and **the Ottomans took Constantinople in 1453 and ruled a huge empire until 1922**."
+    },
+    {
+     "p": "**Mustafa Kemal Atatürk founded the Republic of Turkey in 1923** and transformed it into a secular state, and **in 1928 Turkish switched from the Arabic to the Latin alphabet**. **Istanbul spans Europe and Asia**. **Turkey is in NATO, but its EU membership talks have stalled**. **It has a large economy but high inflation in recent years**. **Turkish coffee, kebabs and hammams** are famous."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turkey"
+   ]
+  },
+  {
+   "unit": "countries/AE",
+   "title": "United Arab Emirates: a federation in the desert",
+   "blocks": [
+    {
+     "p": "The coast of the Gulf was home to small sheikhdoms living from pearling and trade, called **the Trucial States** after truces signed with Britain. **In 1971 seven emirates united** to form the UAE, including Abu Dhabi and Dubai. **Oil, trade and tourism are key**, and Dubai turned itself into a global hub: **Dubai's Burj Khalifa is the world's tallest building**. **About 90% of residents are foreigners**. **Arabic is official**. **In 2020 the UAE normalised relations with Israel** in the Abraham Accords."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/United_Arab_Emirates"
+   ]
+  },
+  {
+   "unit": "countries/UZ",
+   "title": "Uzbekistan: jewels of the Silk Road",
+   "blocks": [
+    {
+     "p": "**Samarkand, Bukhara and Khiva were jewels of the Silk Road**, with turquoise domes and madrasas. In the 1300s **Timur (Tamerlane) built an empire from Samarkand** that stretched from Turkey to India. Russia conquered the region in the 1800s, and the Soviets turned it into a vast **cotton** plantation, which drained the Aral Sea. **Uzbek is a Turkic language**. **Gas and gold are now key exports**. After a long dictatorship, **reforms since 2016 opened the country**. **Uzbekistan is doubly landlocked**, and **plov (pilaf) is the national dish**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Uzbekistan"
+   ]
+  },
+  {
+   "unit": "countries/VN",
+   "title": "Vietnam: a thousand years of resistance",
+   "blocks": [
+    {
+     "p": "**China ruled Vietnam for about 1,000 years**, until 938, leaving a deep cultural influence. Vietnamese dynasties then expanded south. France colonised Vietnam in the 1800s. Under Ho Chi Minh, **Vietnam defeated France at Dien Bien Phu in 1954**, and the country was split. **In 1975 the communist North defeated the US-backed South**, ending the Vietnam War. Reforms from 1986 opened the economy, and **Vietnam is now a fast-growing manufacturer** and **the world's second-largest coffee producer**. **Vietnamese is written in a Latin script with accents**. **It disputes the South China Sea with China**. **Pho and banh mi** are famous."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vietnam"
+   ]
+  },
+  {
+   "unit": "countries/YE",
+   "title": "Yemen: Sheba and the coffee coast",
+   "blocks": [
+    {
+     "p": "**The Kingdom of Saba, the biblical Sheba, was based in Yemen**, growing rich from frankincense and myrrh. Later, **the port of Mocha became famous for coffee** in the 1600s. Yemen was long divided: **North and South Yemen united in 1990**. **A war since 2014 involves the Houthi movement and a Saudi-led coalition**, causing one of the world's worst humanitarian crises. **Yemen is the poorest Arab country**. **Arabic is official**. **On the island of Socotra, dragon's blood trees grow nowhere else**."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yemen"
+   ]
+  }
+ ]
+}

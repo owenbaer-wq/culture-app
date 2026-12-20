@@ -1,0 +1,359 @@
+{
+ "schema": "reading-v1",
+ "readings": [
+  {
+   "unit": "religions/overview",
+   "title": "Religions: the big picture",
+   "blocks": [
+    {
+     "p": "Most people on Earth follow a religion. **About 2.3 billion people are Christian, 2 billion Muslim, 1.2 billion Hindu and 0.3 billion Buddhist, while about 1.9 billion are unaffiliated**, a group that includes atheists, agnostics and people who are simply not attached to any faith. Hundreds of millions more follow folk religions, Sikhism, Judaism and others."
+    },
+    {
+     "p": "The shape of the future depends partly on demography. **Islam is the fastest-growing major religion, mainly because Muslims are younger and have more children on average**, not mainly because of conversions."
+    },
+    {
+     "p": "It helps to see religions in families. **Judaism, Christianity and Islam are the Abrahamic religions**: they **trace their roots to Abraham and worship one God**, and they share prophets and stories. **Hinduism, Buddhism, Jainism and Sikhism are the Dharmic religions**, which **began in India and share ideas like karma and rebirth**. A third cluster, the East Asian traditions such as Confucianism, Taoism and Shinto, often blend with each other and with Buddhism, so many people take part in more than one."
+    }
+   ]
+  },
+  {
+   "unit": "religions/hinduism",
+   "title": "Hinduism",
+   "blocks": [
+    {
+     "p": "**Hinduism is the oldest of the major religions, with roots over 3,500 years old in the Vedas**, hymns composed in Sanskrit, and **it has no single founder** or single holy book. It is really a family of traditions that grew over millennia in India."
+    },
+    {
+     "p": "Several **key ideas** run through it. **Dharma** is duty, the right way to live for your place in life. **Karma** is action and its effects, which carry into future lives. **Samsara** is the cycle of birth, death and rebirth, and **moksha** is liberation from that cycle."
+    },
+    {
+     "p": "Hindus **worship many deities, such as Vishnu, Shiva and the goddess Devi**, but these are **often seen as forms of one ultimate reality, Brahman**. Vishnu appears on Earth as avatars such as Rama and Krishna, whose stories are told in the great epics, the Ramayana and the Mahabharata, which includes the Bhagavad Gita."
+    },
+    {
+     "p": "The best-known **festival is Diwali, the festival of lights, which celebrates the victory of good over evil**, with lamps, sweets and fireworks. Most of the world's 1.2 billion Hindus live in India and Nepal."
+    }
+   ]
+  },
+  {
+   "unit": "religions/judaism",
+   "title": "Judaism",
+   "blocks": [
+    {
+     "p": "**Judaism was among the first monotheistic religions, about 3,000 years old**, centred on the covenant between one God and the people of Israel. **The Torah, the first five books of the Hebrew Bible, contains its laws** and stories, from Creation to Moses. Later rabbis wrote the Talmud, a vast commentary on how to live by those laws."
+    },
+    {
+     "p": "The Jewish kingdoms of ancient Israel were conquered by Babylon, Persia, Greece and Rome. **After Rome destroyed the Temple in Jerusalem in 70 AD, Jews spread worldwide** in the diaspora, keeping their faith through synagogues, study and festivals like Passover and Yom Kippur, despite centuries of persecution culminating in the Holocaust."
+    },
+    {
+     "p": "Judaism is **small but influential**: **there are about 15 million Jews, mostly in Israel and the US**. Yet it is the root of both Christianity and Islam, and its idea of one God and of ethical law shaped much of the world."
+    }
+   ]
+  },
+  {
+   "unit": "religions/buddhism",
+   "title": "Buddhism",
+   "blocks": [
+    {
+     "p": "**Siddhartha Gautama was born a prince in today's Nepal around the 400s BC**. Troubled by old age, sickness and death, he left his palace to seek answers, and after meditating he **became the Buddha, the \"awakened one\"**."
+    },
+    {
+     "p": "He taught **the Four Noble Truths: life involves suffering; suffering comes from craving; it can end; and the Eightfold Path leads there**, through right understanding, speech, action, mindfulness and meditation. The goal is nirvana, the end of craving and of rebirth."
+    },
+    {
+     "p": "Monks and traders carried his teaching along trade routes, and **Buddhism spread across Asia**. Strangely, **it almost vanished in India**, its birthplace, **but thrives in Thailand, Sri Lanka, Japan** and beyond. There are **two main schools: Theravada, common in Southeast Asia, and Mahayana, in East Asia**, with Tibetan Buddhism often counted as a third."
+    }
+   ]
+  },
+  {
+   "unit": "religions/christianity",
+   "title": "Christianity",
+   "blocks": [
+    {
+     "p": "**Christianity is based on the life and teachings of Jesus of Nazareth, a Jewish preacher crucified around 30 AD**. His followers believed he rose from the dead and was the Son of God. Apostles like Paul spread the faith across the Roman Empire, despite persecution, until **Rome made it the state religion in 380**."
+    },
+    {
+     "p": "Over time Christianity divided. **The Great Schism of 1054 split the Catholic West from the Orthodox East**, and in the 1500s **the Reformation created Protestantism**, which itself split into many churches."
+    },
+    {
+     "p": "Christianity is the world's largest religion, and its centre has shifted: **most Christians now live in Africa, Latin America and Asia**, not Europe."
+    }
+   ]
+  },
+  {
+   "unit": "religions/islam",
+   "title": "Islam",
+   "blocks": [
+    {
+     "p": "**Islam began with Muhammad in Mecca in the 610s**, when, Muslims believe, the angel Gabriel began revealing **the Quran, God's word**, to him. Persecuted, Muhammad moved to Medina in 622, the start of the Islamic calendar, and by his death in 632 most of Arabia was Muslim."
+    },
+    {
+     "p": "Islam is built on **the Five Pillars: the declaration of faith, prayer five times a day, charity, fasting in Ramadan, and pilgrimage to Mecca (the Hajj)**. **A dispute over who should succeed Muhammad produced the Sunni branch, about 85–90% of Muslims, and the Shia**."
+    },
+    {
+     "p": "Islam spread from Spain to China, and today **Indonesia has the most Muslims of any country**. **Most Muslims are not Arab**: large populations live in South Asia, Africa and Southeast Asia."
+    }
+   ]
+  },
+  {
+   "unit": "religions/sikhism",
+   "title": "Sikhism and other faiths",
+   "blocks": [
+    {
+     "p": "**Guru Nanak founded Sikhism in the Punjab around 1500**, teaching devotion to one God, equality of all people and honest work. Nine gurus followed him, and the scripture, the Guru Granth Sahib, is now the faith's eternal guru. **Sikhism has about 26 million followers**. Its holiest shrine, **the Golden Temple in Amritsar, serves free meals to up to 100,000 people a day**, whatever their faith."
+    },
+    {
+     "p": "**Zoroastrianism, one of the oldest monotheistic faiths, comes from ancient Persia**, where it was the religion of the great empires. Its ideas of good and evil, judgement and heaven may have influenced Judaism and Christianity. Today it survives mainly among **the Parsis in India**."
+    },
+    {
+     "p": "**Jainism**, which arose in India in the same era as Buddhism, **teaches extreme nonviolence**; **some Jain monks sweep the ground in front of them to avoid harming insects**."
+    }
+   ]
+  },
+  {
+   "unit": "religions/east-asian",
+   "title": "East Asian traditions",
+   "blocks": [
+    {
+     "p": "**Confucius (551–479 BC) taught respect, family duty and good government**, believing that if rulers were virtuous and people honoured their roles, society would be harmonious. His ideas shaped China, Korea, Japan and Vietnam for over 2,000 years, more as a way of life than a religion."
+    },
+    {
+     "p": "**Taoism teaches living in harmony with the Tao, \"the way\"**, the natural flow of the universe, through simplicity and not forcing things. It gave China yin and yang, tai chi and much folk religion."
+    },
+    {
+     "p": "**In Japan, Shinto honours kami, spirits found in nature**, ancestors and places, worshipped at shrines with torii gates. Most Japanese also follow Buddhist customs, often marrying with Shinto rites and holding Buddhist funerals."
+    }
+   ]
+  },
+  {
+   "unit": "philosophy/greeks",
+   "title": "The ancient Greeks",
+   "blocks": [
+    {
+     "p": "Western philosophy began in Greece, when thinkers tried to explain the world by reason rather than myth. Its first great figure, **Socrates, questioned everything and wrote nothing**: he wandered Athens asking people to define justice or courage, and showed them how little they knew. **Athens executed him in 399 BC**, but he left a famous line: **\"the unexamined life is not worth living\"**."
+    },
+    {
+     "p": "His student **Plato** wrote dialogues starring Socrates. In **the Allegory of the Cave, prisoners see only shadows on a wall and take them for reality**; philosophy is the climb out into the sunlight. **Plato founded the Academy** in Athens, one of the first schools of higher learning."
+    },
+    {
+     "p": "Plato's student **Aristotle studied almost everything: logic, biology, ethics, politics and poetry**, and **he tutored Alexander the Great**. His works dominated European and Islamic thought for nearly 2,000 years."
+    },
+    {
+     "p": "Later, **the Stoics, such as the Roman emperor Marcus Aurelius, taught people to focus only on what they can control** and accept the rest calmly, a philosophy still popular today."
+    }
+   ]
+  },
+  {
+   "unit": "philosophy/eastern",
+   "title": "Eastern philosophy",
+   "blocks": [
+    {
+     "p": "In China, **Confucius emphasised virtue, ritual and social harmony**: a good society comes from good people fulfilling their roles, from ruler to child. His conversations were collected in the Analects."
+    },
+    {
+     "p": "**Laozi's Tao Te Ching teaches simplicity and going with the flow** of the Tao. Its paradoxes, such as water overcoming stone by yielding, offered a counterweight to Confucian order."
+    },
+    {
+     "p": "In India, **the Buddha taught that clinging causes suffering**, and that by letting go of craving and the illusion of a fixed self, we can be free. Indian philosophy also produced schools of logic and the Hindu Vedanta tradition."
+    }
+   ]
+  },
+  {
+   "unit": "philosophy/medieval",
+   "title": "Medieval thinkers",
+   "blocks": [
+    {
+     "p": "Medieval philosophers tried to bring faith and reason together. **St Augustine (354–430) blended Christianity with Plato's ideas**, writing about sin, grace and time in his Confessions and City of God."
+    },
+    {
+     "p": "When much of Greek learning was lost in Western Europe, **Islamic philosophers such as Avicenna (Ibn Sina) and Averroes (Ibn Rushd) preserved and extended Aristotle**. Avicenna was also a great physician, and Averroes' commentaries reached Europe through Latin translations."
+    },
+    {
+     "p": "That revived Aristotle in the West. **Thomas Aquinas (1225–1274) combined Aristotle with Christian theology**, arguing that reason and faith could not truly conflict, and offering arguments for God's existence. His system became central to Catholic thought."
+    }
+   ]
+  },
+  {
+   "unit": "philosophy/enlightenment",
+   "title": "The Enlightenment",
+   "blocks": [
+    {
+     "p": "In the 1600s and 1700s philosophers set out to rebuild knowledge on reason. **René Descartes doubted everything he could, and found one thing he could not doubt: \"I think, therefore I am\" (1637)**."
+    },
+    {
+     "p": "Political thinkers asked where power comes from. **John Locke argued for natural rights to life, liberty and property**, and that governments exist to protect them, ideas that echo in the US Declaration of Independence. **Rousseau's \"social contract\" said legitimate power comes from the people's general will**, and **it influenced the French Revolution**."
+    },
+    {
+     "p": "Others questioned how much we can know. **David Hume questioned cause and effect**, saying we only see one event follow another, never the connection itself. **Immanuel Kant** answered him with a new theory of mind, and in ethics proposed **the categorical imperative: act only by rules you could will everyone to follow**."
+    }
+   ]
+  },
+  {
+   "unit": "philosophy/modern",
+   "title": "Modern thought",
+   "blocks": [
+    {
+     "p": "In the 1800s, **Jeremy Bentham and John Stuart Mill founded utilitarianism: the right act is the one that creates the greatest happiness for the greatest number**. **Karl Marx argued that history is a story of class struggle**, and predicted workers would overthrow capitalism."
+    },
+    {
+     "p": "**Friedrich Nietzsche declared \"God is dead\"**, meaning that belief in God no longer anchored European values, and he urged people to create their own. In the 20th century **existentialists like Jean-Paul Sartre said \"existence precedes essence\"**: we are not born with a fixed nature but define ourselves through our choices."
+    },
+    {
+     "p": "Philosophy also turned to language. **Ludwig Wittgenstein wrote \"The limits of my language mean the limits of my world\"**, and argued that many philosophical puzzles come from misusing words."
+    }
+   ]
+  },
+  {
+   "unit": "music-history/early",
+   "title": "Early music",
+   "blocks": [
+    {
+     "p": "For most of history music was passed on by ear. In medieval Europe, **monks sang plainchant, or Gregorian chant**, a single melodic line in Latin, and to keep the repertoire consistent, **music notation developed from the 900s**, gradually becoming the five-line staff we use today."
+    },
+    {
+     "p": "Then composers began combining voices. **Polyphony, multiple melodies sung at once, developed at Notre-Dame in Paris around 1200**, with composers such as Léonin and Pérotin. Over the next centuries polyphony grew richer, through the Renaissance masses of Josquin and Palestrina."
+    }
+   ]
+  },
+  {
+   "unit": "music-history/baroque-classical",
+   "title": "Baroque and Classical",
+   "blocks": [
+    {
+     "p": "The Baroque era (about 1600–1750) brought opera, the concerto and ornate, energetic music. **Johann Sebastian Bach mastered counterpoint**, weaving independent lines together in fugues, cantatas and the Brandenburg Concertos. In Venice, **Vivaldi wrote \"The Four Seasons\"**, violin concertos that paint spring birdsong and winter storms."
+    },
+    {
+     "p": "The Classical era (about 1750–1820) favoured clarity and balance, and developed the symphony and the string quartet. Its great figure, **Mozart, wrote over 600 works before dying at 35**, including operas like The Magic Flute."
+    },
+    {
+     "p": "**Ludwig van Beethoven** bridged the Classical and Romantic eras. He went deaf, yet **composed while deaf, including the Ninth Symphony**, whose \"Ode to Joy\" is now the anthem of the European Union."
+    }
+   ]
+  },
+  {
+   "unit": "music-history/romantic",
+   "title": "The Romantic era",
+   "blocks": [
+    {
+     "p": "In the 1800s **Romantic composers emphasised emotion, nature and nationalism**, writing bigger, more personal music for larger orchestras. Many drew on folk songs to express national identity."
+    },
+    {
+     "p": "**Frédéric Chopin wrote poetic piano music**, nocturnes and mazurkas full of Polish feeling. In Russia, **Tchaikovsky wrote the ballets \"Swan Lake\" and \"The Nutcracker\"** and passionate symphonies. In Germany, **Richard Wagner's operas were enormous: his \"Ring\" cycle of four operas lasts about 15 hours**, and he even built his own theatre at Bayreuth to stage it."
+    }
+   ]
+  },
+  {
+   "unit": "music-history/jazz-blues",
+   "title": "Blues and jazz",
+   "blocks": [
+    {
+     "p": "**The blues grew from African American communities in the Mississippi Delta** around 1900, from work songs, spirituals and field hollers, with its typical twelve-bar form and \"blue\" notes."
+    },
+    {
+     "p": "**Jazz was born in New Orleans**, a port city mixing African, Caribbean and European traditions, and **Louis Armstrong made it famous** with his trumpet solos and voice. Jazz became the dance music of the 1920s and 30s swing era."
+    },
+    {
+     "p": "In the 1940s **Charlie Parker and Dizzy Gillespie created bebop**, fast, complex jazz for listening rather than dancing. The blues and jazz went on to shape almost all later popular music."
+    }
+   ]
+  },
+  {
+   "unit": "music-history/rock-pop",
+   "title": "Rock and pop",
+   "blocks": [
+    {
+     "p": "In the 1950s **Elvis Presley and Chuck Berry brought rock and roll** to a new teenage audience, combining rhythm and blues with country. In **1964 the Beatles conquered America** in the \"British Invasion\", followed by the Rolling Stones, and rock grew into a vast range of styles."
+    },
+    {
+     "p": "Technology kept reshaping pop. When **MTV launched in 1981, music videos became essential**, making stars like Michael Jackson and Madonna global icons."
+    }
+   ]
+  },
+  {
+   "unit": "music-history/hiphop-global",
+   "title": "Hip hop and global pop",
+   "blocks": [
+    {
+     "p": "**Hip hop began at a 1973 party in the Bronx, where DJ Kool Herc** extended the drum breaks of funk records for dancers. MCs rapped over the beats, and hip hop grew into the world's most popular genre."
+    },
+    {
+     "p": "Music became truly global: **reggae from Jamaica, K-pop from Korea, Afrobeats from Nigeria and reggaeton from Puerto Rico went worldwide**. And how we listen changed: **streaming became the main way people listen to music in the late 2010s**."
+    }
+   ]
+  },
+  {
+   "unit": "science-history/ancient-science",
+   "title": "Ancient science",
+   "blocks": [
+    {
+     "p": "Science has ancient roots. **The Babylonians used base-60 maths, which is why we have 60 minutes in an hour and 360 degrees in a circle**. They also tracked the planets with remarkable precision."
+    },
+    {
+     "p": "The Greeks sought natural explanations. **Around 240 BC Eratosthenes measured Earth's circumference using the shadows of the Sun in two Egyptian cities**, getting remarkably close. **Archimedes discovered the principle of buoyancy, and supposedly shouted \"Eureka!\" in his bath**."
+    },
+    {
+     "p": "In India, **mathematicians, notably Brahmagupta in 628, treated zero as a number** with its own rules, part of the decimal system later carried by Arab scholars to Europe."
+    }
+   ]
+  },
+  {
+   "unit": "science-history/scientific-revolution",
+   "title": "The Scientific Revolution",
+   "blocks": [
+    {
+     "p": "**In 1543 Copernicus put the Sun, not Earth, at the centre** of the known universe. Decades later, **Galileo's telescope found Jupiter's moons**, evidence that not everything circles Earth, and **the Church put him on trial in 1633**, forcing him to recant."
+    },
+    {
+     "p": "**Isaac Newton's 1687 Principia explained gravity and the laws of motion**, showing the same rules govern apples and planets. Meanwhile, **Antonie van Leeuwenhoek first saw bacteria through his microscopes in the 1670s**, revealing a hidden living world. Together they created the modern method of testing ideas by observation and experiment."
+    }
+   ]
+  },
+  {
+   "unit": "science-history/19th-century",
+   "title": "19th-century breakthroughs",
+   "blocks": [
+    {
+     "p": "The 1800s explained life, disease and matter. **Charles Darwin's 1859 \"On the Origin of Species\" explained evolution by natural selection**. **Louis Pasteur and Robert Koch proved that germs cause disease**, leading to vaccines, hygiene and antiseptic surgery."
+    },
+    {
+     "p": "In chemistry, **Dmitri Mendeleev's periodic table of 1869 even predicted elements not yet discovered**. In physics, **Michael Faraday and James Clerk Maxwell explained electromagnetism**, showing that light is an electromagnetic wave, and laying the foundations for electric power and radio."
+    }
+   ]
+  },
+  {
+   "unit": "science-history/20th-century",
+   "title": "20th-century science",
+   "blocks": [
+    {
+     "p": "**Albert Einstein's theories of relativity, in 1905 and 1915, reshaped our ideas of space and time**, while quantum physics explained the atom. **Marie Curie, a pioneer of radioactivity, won Nobel Prizes in two different sciences**, physics and chemistry."
+    },
+    {
+     "p": "In medicine, **Alexander Fleming discovered penicillin in 1928**, the first antibiotic. In **1953 the double-helix structure of DNA was found by Watson and Crick, using Rosalind Franklin's X-ray data**, opening modern genetics. And **evidence in the 1960s confirmed the Big Bang: the universe began about 13.8 billion years ago**."
+    }
+   ]
+  },
+  {
+   "unit": "science-history/inventions",
+   "title": "Inventions that changed life",
+   "blocks": [
+    {
+     "p": "**The wheel appeared in Mesopotamia around 3500 BC**, at first for pottery and then for carts. **Gutenberg's printing press, around 1440**, made knowledge cheap. **James Watt's improved steam engine of 1769 powered the Industrial Revolution**."
+    },
+    {
+     "p": "The late 1800s brought electricity into daily life: **Alexander Graham Bell patented the telephone in 1876**, and **Thomas Edison and Joseph Swan made practical light bulbs around 1879**. In the 20th century the computer arrived: **ARPANET, the ancestor of the internet, began in 1969, and the World Wide Web came in 1991**."
+    }
+   ]
+  },
+  {
+   "unit": "science-history/space",
+   "title": "The space age",
+   "blocks": [
+    {
+     "p": "The Cold War drove the race to space. **The USSR launched Sputnik, the first satellite, in 1957**, and **Yuri Gagarin became the first human in space in 1961**. The US answered with the Apollo programme, and **Apollo 11 landed on the Moon on 20 July 1969**."
+    },
+    {
+     "p": "Since then, robots have explored every planet, and space telescopes have looked back in time: **Hubble (1990) and James Webb (2021) revealed deep space**, including some of the first galaxies."
+    }
+   ]
+  }
+ ]
+}

@@ -20,12 +20,25 @@ export interface Card {
   category?: string
   as_of?: string
   // ---- app-only fields (generated questions) ----
-  image?: string // image shown above the question (e.g. a flag)
+  image?: string // image shown above the question (e.g. a flag), or a picture on a fact card (e.g. an artwork)
+  image_credit?: string
   optionImages?: string[] // options are images (same order as options)
   accept?: string[] // extra accepted answers for typed mode
   typedPool?: string // 'capitals' | 'countries' : enables typed-answer mode once well known
   countryLink?: string // ISO2 to show mini map / flag
   lowWeight?: boolean // 50/50 style questions: never rated Easy
+}
+
+/** A short written lesson ("the story") read before a unit's cards. */
+export type ReadingBlock =
+  | { h: string }
+  | { p: string } // **bold** marks facts that also have a card
+  | { img: string; caption?: string; credit?: string; link?: string }
+export interface Reading {
+  unit: string // unit key, e.g. "countries/FR" or "art-history/renaissance"
+  title?: string
+  blocks: ReadingBlock[]
+  sources?: string[]
 }
 
 export interface Unit {
@@ -36,6 +49,7 @@ export interface Unit {
   order: number
   cards: Card[]
   country?: string
+  reading?: Reading
 }
 
 export interface Course {

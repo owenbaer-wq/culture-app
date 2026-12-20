@@ -1466,3 +1466,151 @@ h3 {
   top: auto;
   bottom: calc(var(--tabbar-h) + var(--safe-b) + 10px);
 }
+
+/* ---------- game setup ---------- */
+.setup .list-head {
+  margin-top: 14px;
+}
+.setup .set-row {
+  margin-top: 10px;
+}
+.setup-go {
+  position: sticky;
+  bottom: 0;
+  padding: 14px 0 6px;
+  background: linear-gradient(transparent, var(--bg) 30%);
+}
+.btn.wide {
+  width: 100%;
+}
+.btn:disabled {
+  opacity: 0.5;
+}
+.worldmap .land.hl,
+.worldmap .marker.hl {
+  stroke: var(--text);
+  stroke-width: 2.2;
+  stroke-opacity: 1;
+}
+.mq-prompt.flag {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.mq-flag {
+  height: 84px;
+  max-width: 70vw;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 1px 6px rgb(0 0 0 / 0.25);
+}
+
+/* ---------- readings ---------- */
+.reading {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 8px 20px 24px;
+  font-size: 17.5px;
+  line-height: 1.6;
+}
+.reading-meta {
+  color: var(--muted);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 6px;
+}
+.reading-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 6px 0 4px;
+}
+.reading-head h1 {
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0;
+}
+.reading-flag {
+  height: 34px;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.25);
+}
+.reading-tip {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+  border-left: 3px solid var(--accent);
+  padding-left: 10px;
+  margin: 10px 0 16px;
+}
+.reading h2 {
+  font-size: 20px;
+  margin: 26px 0 6px;
+}
+.reading p {
+  margin: 0 0 14px;
+}
+.reading .keyfact {
+  font-weight: 650;
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  border-radius: 4px;
+  padding: 0 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.reading figure {
+  margin: 18px -6px 20px;
+}
+.reading figure img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 10px;
+  background: var(--surface2);
+  display: block;
+}
+.reading figcaption {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--muted);
+  margin-top: 6px;
+  padding: 0 6px;
+}
+.reading figcaption .credit {
+  font-size: 12px;
+  opacity: 0.8;
+}
+.reading-sources {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 22px;
+  line-height: 1.5;
+}
+.reading-sources a,
+.reading figcaption a {
+  color: inherit;
+}
+.reading-end {
+  margin-top: 24px;
+}
+.fact-foot .link {
+  font-size: 14px;
+}
+.fact-img {
+  margin: 8px 0 10px;
+}
+.fact-img img {
+  display: block;
+  max-width: 100%;
+  max-height: 34vh;
+  border-radius: 10px;
+  object-fit: contain;
+  background: var(--surface2);
+}
+.fact-img figcaption {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 3px;
+}

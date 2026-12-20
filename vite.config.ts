@@ -16,6 +16,7 @@ function dataManifest(): Plugin {
         : []
     const lessons = list('country_lessons')
     const topics = list('topics')
+    const readings = list('readings')
     const hash = crypto.createHash('sha1')
     const walk = (d: string) => {
       for (const f of fs.readdirSync(d).sort()) {
@@ -36,6 +37,7 @@ function dataManifest(): Plugin {
       map_detail: 'maps/countries-50m.json',
       lessons,
       topics,
+      readings,
     }
     const out = path.join(dataDir, 'index.json')
     const next = JSON.stringify(manifest, null, 1)
@@ -76,6 +78,14 @@ export default defineConfig({
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         cleanupOutdatedCaches: true,
         navigateFallback: 'index.html',
+        // Artwork pictures in the readings come from Wikimedia Commons: keep them once seen, for offline use.
+        runtimeCaching: [
+          {
+            urlPattern: /^https:\/\/(upload|thumb)\.wikimedia\.org\//,
+            handler: 'CacheFirst',
+            options: { cacheName: 'artwork-images', expiration: { maxEntries: 500, maxAgeSeconds: 365 * 86400 }, cacheableResponse: { statuses: [0, 200] } },
+          },
+        ],
       },
     }),
   ],
